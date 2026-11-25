@@ -8,15 +8,15 @@ export const usageNumeriques = [
     ecv: [
       {
         id: 41,
-        value: 0.0001948493333333349,
+        value: 0.000656885815,
       },
       {
         id: 42,
-        value: 0.0000021376909460855997,
+        value: 0.0000013419446779144,
       },
       {
         id: 43,
-        value: 0.0006392477565,
+        value: 0.0000294028229327329,
       },
     ],
   },
@@ -46,7 +46,7 @@ export const usageNumeriques = [
     ecv: [
       {
         id: 43,
-        value: 0.000931875,
+        value: 0.0006094622738864915,
       },
     ],
   },
@@ -87,15 +87,15 @@ export const usageNumeriques = [
     ecv: [
       {
         id: 41,
-        value: 0.0029965,
+        value: 0.006915,
       },
       {
         id: 42,
-        value: 0.007986198861,
+        value: 0.004679344343263336,
       },
       {
         id: 43,
-        value: 0.002157695,
+        value: 0.0022117731487499084,
       },
     ],
     unit: 'param',
@@ -106,15 +106,15 @@ export const usageNumeriques = [
     ecv: [
       {
         id: 41,
-        value: 0.002305,
+        value: 0.0031809000000000004,
       },
       {
         id: 42,
-        value: 0.015972397722,
+        value: 0.009358688686526673,
       },
       {
         id: 43,
-        value: 0.003996425,
+        value: 0.004656280974127096,
       },
     ],
     unit: 'param',

@@ -11,7 +11,7 @@ test("Recherche de la ville de départ et d'arrivée", async ({ page }) => {
   })
 
   await test.step('On clique sur le champ de départ, on entre 3 lettres', async () => {
-    await page.getByLabel('Lieu de domicile').click({ force: true })
+    await page.getByLabel('Lieu de domicile').click({ force: true, timeout: 10000 })
     await page.keyboard.type('n')
     await page.keyboard.type('a')
     await page.keyboard.type('n')

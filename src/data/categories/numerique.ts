@@ -51,7 +51,7 @@ export const numeriques = [
       },
     ],
     usage: {
-      peryear: 0.2526498975,
+      peryear: 0.4199894400000001,
       defaultyears: 2.5,
     },
     end: 0.865,
@@ -71,7 +71,7 @@ export const numeriques = [
       },
     ],
     usage: {
-      peryear: 2.9025712500000003,
+      peryear: 13.8568751475,
       defaultyears: 6,
     },
     end: 4.204,
@@ -91,7 +91,7 @@ export const numeriques = [
       },
     ],
     usage: {
-      peryear: 5.047949999999999,
+      peryear: 24.0989133,
       defaultyears: 6,
     },
     end: 4.204,
@@ -101,7 +101,7 @@ export const numeriques = [
     slug: 'ecran',
     category: 1,
     usage: {
-      peryear: 1.7415427500000003,
+      peryear: 1.799594175,
       defaultyears: 7,
     },
     end: 4.898,
@@ -120,7 +120,7 @@ export const numeriques = [
     slug: 'tabletteclassique',
     category: 1,
     usage: {
-      peryear: 0.18929812499999998,
+      peryear: 0.2788992375000001,
       defaultyears: 3,
     },
     end: 2.624,
@@ -150,7 +150,7 @@ export const numeriques = [
       },
     ],
     usage: {
-      peryear: 4.374890000000001,
+      peryear: 10.0959,
       defaultyears: 7,
     },
     end: 14.048,
@@ -170,7 +170,7 @@ export const numeriques = [
       },
     ],
     usage: {
-      peryear: 1.01800325,
+      peryear: 1.4048444849999997,
       defaultyears: 5,
     },
     end: 2.206,

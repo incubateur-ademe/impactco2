@@ -45,14 +45,14 @@
   },
   "game-of-thrones": {
     "category": 13,
-    "value": 13.140393860999994,
+    "value": 13.806117492013255,
     "fr": "Épisode[s] de ;Game of Thrones en streaming",
     "en": "Game of Thrones streaming=episode[s] of ",
     "es": "Episodio[s] de ;Game of Thrones streaming"
   },
   "friends": {
     "category": 13,
-    "value": 1109.7999424385332,
+    "value": 1194.6893669755455,
     "fr": "Intégrale[s] de Friends en streaming",
     "en": "Complete Friends TV show streaming",
     "es": "Programa de TV completo de Friends streaming"
@@ -80,14 +80,14 @@
   },
   "harry-potter": {
     "category": 13,
-    "value": 251.61897067560002,
+    "value": 270.5999028434598,
     "fr": "Marathon[s] des films Harry Potter en streaming",
     "en": "Marathon[s] of Harry Potter films in streaming",
     "es": "Maratón[es] de películas de Harry Potter en streaming"
   },
   "email": {
     "category": 10,
-    "value": 0.8362347807794206,
+    "value": 0.6876305826106472,
     "fr": "email[s]",
     "en": "email[s]",
     "es": "Correo[s] electrónico[s]"
@@ -101,7 +101,7 @@
   },
   "stockagedonnee": {
     "category": 10,
-    "value": 0.931875,
+    "value": 0.6094622738864914,
     "fr": "Go de données (1 an de stockage dans le cloud)",
     "en": "GB of data (1 year of cloud storage)",
     "es": "GB de datos (1 año de almacenamiento en la nube)"
@@ -115,14 +115,14 @@
   },
   "streamingvideo": {
     "category": 10,
-    "value": 13.140393861,
+    "value": 13.806117492013247,
     "fr": "Heure[s] de ;streaming vidéo",
     "en": "Hour[s] of ;video streaming",
     "es": "Horas de ;transmisión de vídeo"
   },
   "visioconference": {
     "category": 10,
-    "value": 22.273822722,
+    "value": 17.19586966065377,
     "fr": "Heure[s] de ;visioconférence",
     "en": "Hour[s] of ;video conferencing",
     "es": "Horas de ;videoconferencia"
@@ -1060,49 +1060,49 @@
   },
   "smartphone": {
     "category": 1,
-    "value": 56897.62474375,
+    "value": 57315.9736,
     "fr": "smartphone[s]",
     "en": "smartphone[s]",
     "es": "smartphone[s]"
   },
   "ordinateurfixeparticulier": {
     "category": 1,
-    "value": 408172.42750000005,
+    "value": 473898.25088500004,
     "fr": "ordinateur[s] fixe[s] sans écran (particulier)",
     "en": "desktop computer[s] without screen (personal)",
     "es": "Ordenadores de sobremesa"
   },
   "ordinateurfixeprofessionnel": {
     "category": 1,
-    "value": 421044.69999999995,
+    "value": 535350.4798,
     "fr": "ordinateur[s] fixe[s] sans écran (professionnel)",
     "en": "desktop computer[s] without screen (office)",
     "es": "Ordenadores de sobremesa (ofimáticos)"
   },
   "ecran": {
     "category": 1,
-    "value": 83506.79924999998,
+    "value": 83913.15922499998,
     "fr": "écran[s] d'ordinateur",
     "en": "computer screen[s]",
     "es": "pantalla[s] de computadora"
   },
   "tabletteclassique": {
     "category": 1,
-    "value": 62050.894375,
+    "value": 62319.697712500005,
     "fr": "tablette[s]",
     "en": "tablet[s]",
     "es": "Tableta[s]"
   },
   "television": {
     "category": 1,
-    "value": 732594.23,
+    "value": 772641.3,
     "fr": "télévision[s] ",
     "en": "television[s]",
     "es": "Televisore[s]"
   },
   "ordinateurportable": {
     "category": 1,
-    "value": 158497.01625,
+    "value": 160431.22242499999,
     "fr": "ordinateur[s] portable[s]",
     "en": "laptop[s]",
     "es": "Ordenadores portátiles"
