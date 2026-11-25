@@ -48,6 +48,10 @@ const ecvs = [
   },
 ]
 
+const splitDevices: Record<string, string[]> = {
+  'ordinateur et écran': ['ordinateur fixe', 'écran'],
+}
+
 const UsageNumeriqueEquivalentSimulator = ({ slug }: { slug: 'visio' | 'email' | 'streaming' }) => {
   const { engine } = useUsageNumeriqueContext()
   const {
@@ -58,21 +62,30 @@ const UsageNumeriqueEquivalentSimulator = ({ slug }: { slug: 'visio' | 'email' |
 
   const values = usageNumeriqueConfig[slug]
   const device = (situation[values.device] as string).replace(/'/g, '')
+  const devices = splitDevices[device]
 
-  const [life, setLife] = useState(evaluateNumber(engine, `${device} . durée de vie`))
-  const [usage, setUsage] = useState(evaluateNumber(engine, `${device} . profil utilisation`))
+  const [life, setLife] = useState(evaluateNumber(engine, `${devices ? devices[0] : device} . durée de vie`))
+  const [usage, setUsage] = useState(evaluateNumber(engine, `${devices ? devices[0] : device} . profil utilisation`))
 
   useEffect(() => {
     if (life > 0) {
       track(getName('fr', equivalents[slug]), `Input ${slug} durée de vie`, life.toString())
-      setSituation({ ...situation, [`${device} . durée de vie`]: life.toString() })
+      if (devices)
+        devices.forEach((device) => {
+          setSituation({ ...situation, [`${device} . durée de vie`]: life.toString() })
+        })
+      else setSituation({ ...situation, [`${device} . durée de vie`]: life.toString() })
     }
   }, [life])
 
   useEffect(() => {
     if (usage > 0) {
       track(getName('fr', equivalents[slug]), `Input ${slug} profil utilisation`, usage.toString())
-      setSituation({ ...situation, [`${device} . profil utilisation`]: usage.toString() })
+      if (devices)
+        devices.forEach((device) => {
+          setSituation({ ...situation, [`${device} . profil utilisation`]: usage.toString() })
+        })
+      else setSituation({ ...situation, [`${device} . profil utilisation`]: usage.toString() })
     }
   }, [usage])
 
@@ -187,10 +200,12 @@ const UsageNumeriqueEquivalentSimulator = ({ slug }: { slug: 'visio' | 'email' |
               id='appareil'
               value={situation[values.device] as string}
               onChange={(event) => {
-                track(getName('fr', equivalents[slug]), `Select ${slug} appareil`, event.target.value)
-                setSituation({ ...situation, [values.device]: event.target.value })
-                setLife(evaluateNumber(engine, `${event.target.value.replace(/'/g, '')} . durée de vie`))
-                setUsage(evaluateNumber(engine, `${event.target.value.replace(/'/g, '')} . profil utilisation`))
+                const value = event.target.value.replace(/'/g, '')
+                track(getName('fr', equivalents[slug]), `Select ${slug} appareil`, value)
+                setSituation({ ...situation, [values.device]: value })
+                const splitDevice = splitDevices[value]
+                setLife(evaluateNumber(engine, `${splitDevice ? splitDevice[0] : value} . durée de vie`))
+                setUsage(evaluateNumber(engine, `${splitDevice ? splitDevice[0] : value} . profil utilisation`))
               }}>
               {values.appareils.map((option) => (
                 <option key={option} value={`'${option}'`}>
