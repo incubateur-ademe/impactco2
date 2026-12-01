@@ -1,7 +1,15 @@
+.actions,
 .category {
   padding: 2rem 1.5rem;
-  max-height: 19.5rem;
   overflow: hidden;
+}
+
+.category {
+  max-height: 19.5rem;
+}
+
+.actions {
+  max-height: 27rem;
 }
 
 .displayAll {
