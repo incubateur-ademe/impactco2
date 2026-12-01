@@ -21,7 +21,7 @@ const Outils = () => {
               title: 'Nos Gestes Climat',
               description: 'Lancer une campagne de sensibilisation Nos Gestes Climat au sein de votre organisation',
               linkLabel: 'Découvrir',
-              link: 'https://nosgestesclimat.fr/?utm_source=relais_ico2&utm_medium=link&utm_campaign=integration',
+              link: 'https://nosgestesclimat.fr/?utm_source=relais_ico2&utm_medium=link&utm_campaign=integration&utm_content=catalogue',
             },
           ]}
         />

@@ -1,5 +1,5 @@
 'use client'
-
+import classNames from 'classnames'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import useParamContext from 'src/providers/ParamProvider'
@@ -15,19 +15,21 @@ const Feature = ({
   slug,
   tracking,
   name,
+  secondary,
 }: {
   info: OverScreenInfo
   tracking: string
   name: string
   slug: string
   type: string
+  secondary?: boolean
 }) => {
   const { setOverscreen } = useParamContext()
   const { trackOnce } = useTrackingContext()
   const t = useTranslations('overscreen')
   return (
     <button
-      className={styles.button}
+      className={classNames(styles.button, { [styles.secondary]: secondary })}
       onClick={() => {
         track(tracking, name, `${tracking}_${name}`.replace(/ /g, '_').toLowerCase())
         trackOnce(name)

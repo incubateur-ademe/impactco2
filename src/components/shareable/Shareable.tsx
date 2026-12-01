@@ -204,11 +204,20 @@ const Shareable = ({
         </div>
         {secondary === undefined && (
           <>
-            {showButtons &&
-            hideActions !== slug &&
+            {hideActions !== slug &&
             overScreens &&
-            ('hypothesis' in overScreens || 'data' in overScreens || 'faq' in overScreens) ? (
+            ('data' in overScreens || 'faq' in overScreens || (language !== 'es' && 'actions' in overScreens)) ? (
               <div className={classNames('no-screenshot', styles.ressources)}>
+                {language !== 'es' && 'actions' in overScreens && (
+                  <Feature
+                    slug={slug}
+                    type='actions'
+                    info={overScreens.actions}
+                    name='Actions'
+                    tracking={tracking}
+                    secondary
+                  />
+                )}
                 {'data' in overScreens && (
                   <Feature
                     slug={slug}
@@ -216,15 +225,6 @@ const Shareable = ({
                     tracking={tracking}
                     name='Comprendre les données'
                     info={overScreens.data}
-                  />
-                )}
-                {'hypothesis' in overScreens && (
-                  <Feature
-                    slug={slug}
-                    type='hypothesis'
-                    info={overScreens.hypothesis}
-                    name='Aller plus loin'
-                    tracking={tracking}
                   />
                 )}
                 {'faq' in overScreens && (

@@ -1,0 +1,40 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.listItem {
+  &:focus {
+    outline: none;
+  }
+}
+
+.displayAll {
+  margin-top: 0.5rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0.5rem 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  margin-top: 0.25rem;
+  background: transparent;
+  gap: 0.75rem;
+  color: var(--primary-50);
+
+  &:hover {
+    color: var(--primary-70);
+  }
+
+  svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+.hidden {
+  display: none;
+}

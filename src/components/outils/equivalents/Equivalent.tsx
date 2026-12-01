@@ -12,15 +12,17 @@ const Equivalent = ({
   category,
   equivalent,
   simulator,
+  tracking,
 }: {
   category: Category
   equivalent: ComputedEquivalent
   simulator?: ReactNode
+  tracking: string
 }) => {
   const overScreens = useMemo(() => overScreenEquivalentValues(equivalent), [equivalent])
 
   return (
-    <Shareable slug={equivalent.slug} tracking={getName('fr', equivalent)} overScreens={overScreens}>
+    <Shareable slug={equivalent.slug} tracking={tracking} overScreens={overScreens}>
       {simulator || <EquivalentSimulator category={category} equivalent={equivalent} />}
     </Shareable>
   )
