@@ -12,11 +12,11 @@ const EquivalentIcon = ({
   alt?: string
   customTheme?: string | null
 }) => {
-  const [slug] = equivalent.slug.split('+')
+  const [slug, carpool] = equivalent.slug.split('+')
 
   return (
     <img
-      src={getEquivalentIcon(slug, equivalent.carpool, customTheme)}
+      src={getEquivalentIcon(slug, equivalent.carpool || carpool ? parseInt(carpool) : undefined, customTheme)}
       width={(height || 1) * 16}
       height={(height || 1) * 16}
       alt={alt || ''}
