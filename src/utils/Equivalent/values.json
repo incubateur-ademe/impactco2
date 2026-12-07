@@ -136,63 +136,63 @@
   },
   "chauffagegaz": {
     "category": 8,
-    "value": 17837.07829782186,
+    "value": 20648.824151700428,
     "fr": "année[s] de chauffage par m² avec ;Chaudière à gaz",
     "en": "year[s] of heating per m² with ;Gas boiler",
     "es": "Años de calefacción por m² con ;caldera de gas"
   },
   "chauffagefioul": {
     "category": 8,
-    "value": 34971.17557474335,
+    "value": 35106.25335689478,
     "fr": "année[s] de chauffage par m² avec ;Chaudière au fioul",
     "en": "year[s] of heating per m² with ;Oil boiler",
     "es": "Años de calefacción por m² con ;Caldera de fuel"
   },
   "chauffageelectrique": {
     "category": 8,
-    "value": 2144.625500776598,
+    "value": 1989.6979292236201,
     "fr": "année[s] de chauffage par m² avec ;Chaudière ou convecteur électrique",
     "en": "year[s] of heating per m² with ;Electric boiler or heater",
     "es": "Años de calefacción por m² con ;Caldera o convector eléctrico"
   },
   "pompeachaleur": {
     "category": 8,
-    "value": 1208.7042251822927,
+    "value": 918.3404504008973,
     "fr": "année[s] de chauffage par m² avec ;Pompe à chaleur",
     "en": "year[s] of heating per m² with ;Heat pump",
     "es": "Años de calefacción por m² con ;Bomba de calor"
   },
   "poeleagranule": {
     "category": 8,
-    "value": 5916.95473372542,
+    "value": 3691.3233328274637,
     "fr": "année[s] de chauffage par m² avec ;Poêle à granulés",
     "en": "year[s] of heating per m² with ;Pellet stove",
     "es": "Años de calefacción por m² con ;Estufa de pellets"
   },
   "poeleabois": {
     "category": 8,
-    "value": 8505.62242973029,
+    "value": 5306.277290939478,
     "fr": "année[s] de chauffage par m² avec ;Poêle à bûches",
     "en": "year[s] of heating per m² with ;Wood stove",
     "es": "Años de calefacción por m² con ;Estufa de leña"
   },
   "chaudiereagranule": {
     "category": 8,
-    "value": 3964.948281371474,
+    "value": 3114.554062073172,
     "fr": "année[s] de chauffage par m² avec ;Chaudière à granulés",
     "en": "year[s] of heating per m² with ;Pellet boiler",
     "es": "Años de calefacción por m² con ;Caldera de pellets"
   },
   "chaudiereabois": {
     "category": 8,
-    "value": 5699.613154471493,
+    "value": 3691.3233328274637,
     "fr": "année[s] de chauffage par m² avec ;Chaudière à bûches",
     "en": "year[s] of heating per m² with ;Wood boiler",
     "es": "Años de calefacción por m² con ;Caldera de leña"
   },
   "reseaudechaleur": {
     "category": 8,
-    "value": 11077.353589467888,
+    "value": 13618.590800431353,
     "fr": "année[s] de chauffage par m² via ;Réseau de chaleur",
     "en": "year[s] of heating per m² via ;District heating",
     "es": "Años de calefacción por m² a través de ;Red de calor"
