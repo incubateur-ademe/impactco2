@@ -181,8 +181,8 @@ importers:
         specifier: ^4.19.1
         version: 4.19.1(publicodes@1.10.4)
       '@incubateur-ademe/publicodes-empreinte-carbone-chauffage':
-        specifier: ^1.1.1
-        version: 1.1.1(publicodes@1.10.4)
+        specifier: ^1.2.0
+        version: 1.2.0(publicodes@1.10.4)
       '@incubateur-ademe/publicodes-impact-livraison':
         specifier: ^0.7.0
         version: 0.7.0(publicodes@1.10.4)
@@ -2038,8 +2038,8 @@ packages:
     peerDependencies:
       publicodes: ^1.8.5
 
-  '@incubateur-ademe/publicodes-empreinte-carbone-chauffage@1.1.1':
-    resolution: {integrity: sha512-ZC2kGjZagNUh9gmJU0Rs1HV1ZREyl0mlJiJxbkzyeSKFmjAPfbgzoS9Pcrp59orGBtEURj2t21IhPBe1TqOBoA==}
+  '@incubateur-ademe/publicodes-empreinte-carbone-chauffage@1.2.0':
+    resolution: {integrity: sha512-wbu1uw1KUX3q8OKjzsLieYnqmP0nV5XRiFEN4Yf3CY8/WTMOLouy0HwbVXvhNmKv2Sf0bE6a/BG7nU7spIhGQw==}
     peerDependencies:
       publicodes: ^1.8.5
 
@@ -10082,7 +10082,7 @@ snapshots:
     dependencies:
       publicodes: 1.10.4
 
-  '@incubateur-ademe/publicodes-empreinte-carbone-chauffage@1.1.1(publicodes@1.10.4)':
+  '@incubateur-ademe/publicodes-empreinte-carbone-chauffage@1.2.0(publicodes@1.10.4)':
     dependencies:
       publicodes: 1.10.4
 
