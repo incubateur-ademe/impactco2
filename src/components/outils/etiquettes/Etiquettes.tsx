@@ -11,8 +11,12 @@ import styles from './Etiquettes.module.css'
 
 const Etiquettes = () => {
   const screenshotRef = useRef<HTMLDivElement>(null)
-  const { setOverscreen, comparateur } = useParamContext()
+  const { setOverscreen, comparateur, theme, language } = useParamContext()
   const [equivalents, setEquivalents] = useState(comparateur.equivalents)
+  const [weight, setWeight] = useState(comparateur.baseValue)
+  const [format, setFormat] = useState('static')
+  const [integrationTheme, setIntegrationTheme] = useState(theme)
+  const [integrationLanguage, setIntegrationLanguage] = useState(language)
 
   useEffect(() => {
     setEquivalents(comparateur.equivalents)
@@ -26,7 +30,20 @@ const Etiquettes = () => {
       },
       integrer: {
         title: 'integrate-new',
-        children: <EtiquetteIntegrate equivalents={equivalents} setEquivalents={setEquivalents} />,
+        children: (
+          <EtiquetteIntegrate
+            equivalents={equivalents}
+            setEquivalents={setEquivalents}
+            weight={weight}
+            setWeight={setWeight}
+            format={format}
+            setFormat={setFormat}
+            theme={integrationTheme}
+            setTheme={setIntegrationTheme}
+            language={integrationLanguage}
+            setLanguage={setIntegrationLanguage}
+          />
+        ),
       },
       equivalents: {
         title: 'equivalent-choose',
@@ -44,7 +61,19 @@ const Etiquettes = () => {
         onClose: () => setOverscreen('etiquette', 'integrer'),
       },
     }),
-    [setOverscreen, equivalents, setEquivalents]
+    [
+      setOverscreen,
+      equivalents,
+      setEquivalents,
+      weight,
+      setWeight,
+      format,
+      setFormat,
+      integrationTheme,
+      setIntegrationTheme,
+      integrationLanguage,
+      setIntegrationLanguage,
+    ]
   )
 
   return (

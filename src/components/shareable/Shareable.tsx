@@ -60,6 +60,7 @@ const Shareable = ({
   const overscreenRef = useRef<HTMLDialogElement>(null)
   const shareableRef = useRef<HTMLDivElement>(null)
   const hadOverscreenRef = useRef(false)
+  const previousOverscreenRef = useRef<string | undefined>(undefined)
   const t = useTranslations('overscreen')
   const tModal = useTranslations('modal')
   const { theme, hideActions, overscreen, setOverscreen, language, setLanguage } = useParamContext()
@@ -89,12 +90,18 @@ const Shareable = ({
   )
 
   useEffect(() => {
+    const activeOverscreen = overscreen[slug]
+    const overscreenChanged = previousOverscreenRef.current !== activeOverscreen
+    previousOverscreenRef.current = activeOverscreen
+
     if (overScreenToDisplay && overscreenRef.current) {
       hadOverscreenRef.current = true
       const modalElement = overscreenRef.current
-      modalElement.focus()
-      const modalTop = modalElement.getBoundingClientRect().top + window.scrollY
-      window.scrollTo({ top: Math.max(modalTop - 24, 0), behavior: 'smooth' })
+      if (overscreenChanged) {
+        modalElement.focus()
+        const modalTop = modalElement.getBoundingClientRect().top + window.scrollY
+        window.scrollTo({ top: Math.max(modalTop - 24, 0), behavior: 'smooth' })
+      }
 
       //add any focusable HTML element you want to include to this string
       const focusableElements = modalElement.querySelectorAll(
@@ -124,7 +131,7 @@ const Shareable = ({
       const shareableTop = shareableElement.getBoundingClientRect().top + window.scrollY
       window.scrollTo({ top: Math.max(shareableTop - 24, 0), behavior: 'smooth' })
     }
-  }, [overscreenRef, overScreenToDisplay, onClose, overscreen])
+  }, [overScreenToDisplay, onClose, overscreen])
 
   return (
     <div
