@@ -47,7 +47,7 @@ export default async function EventDetailPage({ params }: Props) {
     <>
       <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(toolsJsonLd['kit-rse']) }} />
       <EventPage event={event} />
-      <Suggestion fromLabel='Événement calendrier' simulatorName='du calendrier Kit RSE' />
+      <Suggestion noRDV fromLabel='Événement calendrier' simulatorName='du calendrier Kit RSE' />
     </>
   )
 }

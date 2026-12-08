@@ -26,7 +26,7 @@ const CalendrierPage = async () => {
       <ViewCalendar />
       <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(toolsJsonLd['kit-rse']) }} />
       <Calendar upcoming={upcoming} past={past} />
-      <Suggestion fromLabel='Kit RSE Calendrier' simulatorName='du calendrier Kit RSE' />
+      <Suggestion fromLabel='Kit RSE Calendrier' simulatorName='du calendrier Kit RSE' noRDV />
     </>
   )
 }
