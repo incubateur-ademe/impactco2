@@ -33,7 +33,7 @@ const KitRSEPage = async () => {
       {jsonLd && <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />}
       <RedirectCalendar />
       <Outil tool={rseTool} />
-      <Suggestion fromLabel={rseTool.title} simulatorName={`de l'outil ${rseTool.title}`} />
+      <Suggestion fromLabel={rseTool.title} simulatorName={`de l'outil ${rseTool.title}`} noRDV />
     </>
   )
 }
