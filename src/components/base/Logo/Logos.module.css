@@ -3,9 +3,11 @@
   position: relative;
   text-decoration: none;
   display: flex;
+  flex-wrap: wrap;
   gap: 1.75rem;
   padding: 0.75rem;
   align-items: center;
+  justify-content: center;
 
   @media screen and (max-width: 29.875rem) {
     padding: 0.5rem 0.75rem;

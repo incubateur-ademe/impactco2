@@ -4,7 +4,7 @@
   border-top: solid 2px var(--primary-30);
 
   @media screen and (max-width: 29.875rem) {
-    padding: 2rem 0.5rem;
+    padding: 2rem 0.5rem 0.5rem 0.5rem;
   }
 }
 
@@ -47,4 +47,8 @@
   border-radius: 0.75rem;
   background: var(--primary-20);
   padding: 1.25rem 1.5rem;
+
+  @media screen and (max-width: 29.875rem) {
+    padding: 1.25rem 0.5rem 0.5rem 0.5rem;
+  }
 }
