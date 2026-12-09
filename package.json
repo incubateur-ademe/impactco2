@@ -101,7 +101,7 @@
     "@babel/runtime": "^8.1.2",
     "@eslint/eslintrc": "^3.3.7",
     "@incubateur-ademe/nosgestesclimat": "^4.19.1",
-    "@incubateur-ademe/publicodes-empreinte-carbone-chauffage": "^1.1.1",
+    "@incubateur-ademe/publicodes-empreinte-carbone-chauffage": "^1.2.0",
     "@incubateur-ademe/publicodes-impact-livraison": "^0.7.0",
     "@next/bundle-analyzer": "^16.4.6",
     "@playwright/test": "^1.65.1",
