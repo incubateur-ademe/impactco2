@@ -1,5 +1,5 @@
 import classNames from 'classnames'
-import React, { Fragment, useMemo } from 'react'
+import { Fragment, useMemo } from 'react'
 import { computedEquivalents } from 'src/providers/equivalents'
 import { ComputedEquivalent } from 'types/equivalent'
 import EquivalentIcon from 'components/base/EquivalentIcon'
@@ -52,9 +52,7 @@ const InfographySimulator = ({ equivalents, className }: { equivalents: string[]
           })}
       </div>
       <p className={styles.disclaimer}>Comparaison basée sur la quantité de kg CO2e émise.</p>
-      <div className={styles.logos}>
-        <Logos small />
-      </div>
+      <Logos small />
     </div>
   )
 }
