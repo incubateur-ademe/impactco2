@@ -1,7 +1,7 @@
 import dynamic from 'next/dynamic'
 import { Category } from 'types/category'
 import { OverScreenInfo } from 'types/overscreen'
-import Resource from 'components/base/Resource'
+import Actions from 'src/components/outils/equivalents/actions/Actions'
 import ComparisonOverscreen from 'components/comparateur/overscreens/ComparisonOverscreen'
 import FaqsOverscreen from 'components/faq/FaqsOverscreen'
 import AlimentationIntegrate from '../AlimentationIntegrate'
@@ -10,7 +10,6 @@ import LivraisonIntegrate from '../LivraisonIntegrate'
 import Share from '../Share'
 import TransportIntegrate from '../TransportIntegrate'
 import TransportShare from '../TransportShare'
-import styles from './Values.module.css'
 
 const FruitsEtLegumesData = dynamic(() => import('../Data/FruitsEtLegumesData'))
 const LivraisonData = dynamic(() => import('../Data/LivraisonData'))
@@ -32,6 +31,12 @@ export const overScreenCategoryValues: (category: Category) => Record<string, Ov
         />
       ),
     },
+    actions: {
+      image: '/images/icn-actions.svg',
+      title: 'actions',
+      children: <Actions overscreen tracking={category.name} category={category.name} />,
+      fullHeight: true,
+    },
   }
   if (category.slug === 'chauffage') {
     return {
@@ -49,78 +54,17 @@ export const overScreenCategoryValues: (category: Category) => Record<string, Ov
   if (category.slug === 'teletravail') {
     return {
       ...values,
-      hypothesis: {
-        image: '/images/icn-next-actions.svg',
-        title: 'next-actions',
-        children: (
-          <div className={styles.ressourceContainer}>
-            <Resource
-              image='/images/ecoresponsable.png'
-              text='ecoresponsable'
-              href='https://librairie.ademe.fr/consommer-autrement/5225-ecoresponsable-au-bureau-9791029718960.html'
-              withLink='ADEME'
-              tracking='Télétravail'
-            />
-            <Resource
-              image='/images/leger.png'
-              text='leger'
-              href='https://librairie.ademe.fr/consommer-autrement/249-comment-teletravailler-leger-.html'
-              withLink='ADEME'
-              tracking='Télétravail'
-            />
-            <Resource
-              image='/images/agir.png'
-              text='agir-tt'
-              href='https://agirpourlatransition.ademe.fr/particuliers/maison/teletravail-ca-change-quoi-planete'
-              withLink='ADEME'
-              tracking='Télétravail'
-            />
-            <Resource
-              image='/images/ngc.png'
-              text='ngc'
-              href='https://nosgestesclimat.fr/'
-              withLink='Nos Gestes Climat'
-              tracking='Télétravail'
-              imgSize='4.5rem'
-            />
-          </div>
-        ),
+      actions: {
+        image: '/images/icn-actions.svg',
+        title: 'actions',
+        children: <Actions overscreen tracking='Télétravail' category='Télétravail' />,
+        fullHeight: true,
       },
     }
   }
   if (category.slug === 'fruitsetlegumes') {
     return {
       ...values,
-      hypothesis: {
-        image: '/images/icn-next-actions.svg',
-        title: 'next-actions',
-        children: (
-          <div className={styles.ressourceContainer}>
-            <Resource
-              image='/images/category-fruitsetlegumes.png'
-              text='calendar'
-              href='https://librairie.ademe.fr/consommer-autrement/5784-a-chaque-mois-ses-fruits-et-legumes-.html'
-              withLink='ADEME'
-              tracking='fruitsetlegumes'
-            />
-            <Resource
-              image='/images/agir.png'
-              text='alimentation-responsable'
-              href='https://agirpourlatransition.ademe.fr/particuliers/conso/alimentation'
-              withLink='Agir pour la transition'
-              tracking='fruitsetlegumes'
-            />
-            <Resource
-              image='/images/ngc.png'
-              text='ngc'
-              href='https://nosgestesclimat.fr/'
-              withLink='Nos Gestes Climat'
-              tracking='fruitsetlegumes'
-              imgSize='4.5rem'
-            />
-          </div>
-        ),
-      },
       data: {
         image: '/images/icn-understand.svg',
         title: 'understand',
@@ -172,6 +116,7 @@ export const overScreenCategoryValues: (category: Category) => Record<string, Ov
   }
   if (category.slug === 'livraison') {
     return {
+      ...values,
       integrer: {
         title: 'integrate-new',
         children: <LivraisonIntegrate />,
@@ -187,57 +132,6 @@ export const overScreenCategoryValues: (category: Category) => Record<string, Ov
           />
         ),
       },
-      hypothesis: {
-        image: '/images/icn-next-actions.svg',
-        title: 'next-actions',
-        children: (
-          <div className={styles.ressourceContainer}>
-            <Resource
-              image='/images/tools-transport.svg'
-              text='ico2-transport'
-              href='https://impactco2.fr/outils/transport'
-              withLink='Impact Transport'
-              tracking='Livraison'
-            />
-            <Resource
-              image='/images/ngc.png'
-              text='ngc'
-              href='https://nosgestesclimat.fr/'
-              withLink='Nos Gestes Climat'
-              tracking='Livraison'
-              imgSize='4.5rem'
-            />
-            <Resource
-              image='/images/commerce.png'
-              text='commerce'
-              href='https://infos.ademe.fr/article-magazine/limpact-environnemental-du-commerce-en-ligne/'
-              withLink='Infographie ADEME'
-              tracking='Livraison'
-            />
-            <Resource
-              image='/images/agir.png'
-              text='agir-livraison'
-              href='https://agirpourlatransition.ademe.fr/particuliers/conso'
-              withLink='Agir pour la transition'
-              tracking='Livraison'
-            />
-            <Resource
-              image='/images/epargnonsnosressources.png'
-              text='epargnonsnosressources'
-              href='https://epargnonsnosressources.gouv.fr/evaluer-besoin-avant-achat/'
-              withLink='Épargnons nos ressources'
-              tracking='Livraison'
-            />
-            <Resource
-              image='/images/gagner-place.png'
-              text='gagner-place'
-              href='https://librairie.ademe.fr/consommer-autrement/8192-9957-comment-gagner-de-la-place-chez-soi--9791029725135.html#/43-type_de_produit-format_imprime'
-              withLink='La librairie ADEME'
-              tracking='Livraison'
-            />
-          </div>
-        ),
-      },
       data: {
         image: '/images/icn-understand.svg',
         title: 'understand',
@@ -247,6 +141,7 @@ export const overScreenCategoryValues: (category: Category) => Record<string, Ov
   }
   if (category.slug === 'alimentation') {
     return {
+      ...values,
       partager: {
         title: 'share',
         children: <Share category={category} tracking={category.name} extraKit='alimentation' />,
@@ -276,134 +171,15 @@ export const overScreenCategoryValues: (category: Category) => Record<string, Ov
         noHeaderSeparator: true,
         bottomButtonLabel: 'backToResults',
       },
-    }
-  }
-  if (category.slug === 'boisson') {
-    return {
-      ...values,
-      hypothesis: {
-        image: '/images/icn-next-actions.svg',
-        title: 'next-actions',
-        children: (
-          <div className={styles.ressourceContainer}>
-            <Resource
-              image='/images/agir.png'
-              text='alimentation-responsable'
-              href='https://agirpourlatransition.ademe.fr/particuliers/conso/alimentation'
-              withLink='Agir pour la transition'
-              tracking='Boisson'
-            />
-            <Resource
-              image='/images/ngc.png'
-              text='ngc'
-              href='https://nosgestesclimat.fr/'
-              withLink='Nos Gestes Climat'
-              tracking='Boisson'
-              imgSize='4.5rem'
-            />
-          </div>
-        ),
+      actions: {
+        image: '/images/icn-actions.svg',
+        title: 'actions',
+        children: <Actions overscreen tracking='Repas' category='Repas' />,
+        fullHeight: true,
       },
     }
   }
-  if (category.slug === 'electromenager') {
-    return {
-      ...values,
-      hypothesis: {
-        image: '/images/icn-next-actions.svg',
-        title: 'next-actions',
-        children: (
-          <div className={styles.ressourceContainer}>
-            <Resource
-              image='/images/agir.png'
-              text='gestes'
-              href='https://agirpourlatransition.ademe.fr/particuliers/maison/economies-denergie-deau'
-              withLink='Agir pour la transition'
-              tracking='Électroménager'
-            />
-            <Resource
-              image='/images/ngc.png'
-              text='ngc'
-              href='https://nosgestesclimat.fr/'
-              withLink='Nos Gestes Climat'
-              tracking='Électroménager'
-              imgSize='4.5rem'
-            />
-          </div>
-        ),
-      },
-    }
-  }
-  if (category.slug === 'habillement') {
-    return {
-      ...values,
-      hypothesis: {
-        image: '/images/icn-next-actions.svg',
-        title: 'next-actions',
-        children: (
-          <div className={styles.ressourceContainer}>
-            <Resource
-              image='/images/agir.png'
-              text='mode'
-              href='https://agirpourlatransition.ademe.fr/particuliers/conso/mode'
-              withLink='Agir pour la transition'
-              tracking='Habillement'
-            />
-            <Resource
-              image='/images/gagner-place.png'
-              text='gagner-place'
-              href='https://librairie.ademe.fr/consommer-autrement/8192-9957-comment-gagner-de-la-place-chez-soi--9791029725135.html#/43-type_de_produit-format_imprime'
-              withLink='La librairie ADEME'
-              tracking='Habillement'
-            />
-            <Resource
-              image='/images/ngc.png'
-              text='ngc'
-              href='https://nosgestesclimat.fr/'
-              withLink='Nos Gestes Climat'
-              tracking='Habillement'
-              imgSize='4.5rem'
-            />
-          </div>
-        ),
-      },
-    }
-  }
-  if (category.slug === 'mobilier') {
-    return {
-      ...values,
-      hypothesis: {
-        image: '/images/icn-next-actions.svg',
-        title: 'next-actions',
-        children: (
-          <div className={styles.ressourceContainer}>
-            <Resource
-              image='/images/agir.png'
-              text='habitation'
-              href='https://agirpourlatransition.ademe.fr/particuliers/maison/emmenagement'
-              withLink='Agir pour la transition'
-              tracking='Mobilier'
-            />
-            <Resource
-              image='/images/gagner-place.png'
-              text='gagner-place'
-              href='https://librairie.ademe.fr/consommer-autrement/8192-9957-comment-gagner-de-la-place-chez-soi--9791029725135.html#/43-type_de_produit-format_imprime'
-              withLink='La librairie ADEME'
-              tracking='Mobilier'
-            />
-            <Resource
-              image='/images/ngc.png'
-              text='ngc'
-              href='https://nosgestesclimat.fr/'
-              withLink='Nos Gestes Climat'
-              tracking='Mobilier'
-              imgSize='4.5rem'
-            />
-          </div>
-        ),
-      },
-    }
-  }
+
   if (category.slug === 'numerique') {
     return {
       ...values,

@@ -54,6 +54,9 @@
     "noResultAdditionalInfo": "Intentamos proporcionar respuestas a las preguntas más frecuentes, pero es posible que no hayamos considerado todos los casos posibles. Si crees que tu pregunta también puede ayudar a otros usuarios en su proceso, no dudes en <contact>contactarnos</contact> para hacérnoslo saber."
   },
   "quiz": {
+    "actions": "",
+    "hideAll-actions": "",
+    "displayAll-actions": "",
     "infography": "REVISA LOS ÓRDENES DE MAGNITUD",
     "hideAll": "Ocultar la lista de magnitudes",
     "displayAll": "Mostrar todas las magnitudes",
@@ -147,6 +150,7 @@
     "comparison": "Cambiar el modo de transporte comparado",
     "understand": "Entender los datos",
     "faq": "Preguntas frecuentes",
+    "actions": "",
     "download": "Descargar",
     "alimentationCategoryIntegrate": {
       "title": "Lista para mostrar por defecto",
@@ -791,32 +795,10 @@
     "requete": "consulta"
   },
   "ressources": {
-    "fast-fashion": "Entendiéndolo todo: los impactos de la moda y la moda rápida",
-    "tri": "Ordenar tus armarios para ganar espacio en casa",
-    "questions": "Hacerse las preguntas correctas antes de comprar: ¿realmente lo necesito?",
-    "deuxieme-vie": "Dar una segunda vida a la ropa y zapatos no utilizados",
     "ngc": "Estimar tu huella de carbono de consumo",
     "lvao": "Alarga la vida de tus objetos",
-    "agir-tt": "¿El teletrabajo, qué cambia para el planeta?",
-    "agir-alimentation": "Entendiéndolo todo: una dieta más sostenible",
-    "agir-livraison": "Infórmate para consumir de otra manera",
-    "epargnonsnosressources": "Evalúa tu necesidad real antes de comprar",
-    "gagner-place": "¿Ganar espacio en casa?",
-    "alimentation-responsable": "Infórmate para una alimentación más responsable",
-    "gestes": "Infórmate sobre los gestos cotidianos",
-    "mode": "Infórmate sobre la moda responsable",
-    "numerique-responsable": "Infórmate sobre el uso responsable del mundo digital",
-    "sobriete": "¿Cómo adoptar la sobriedad digital?",
-    "habitation": "Infórmate sobre la vivienda responsable",
-    "calendar": "Calendario de frutas y verduras de temporada",
-    "leger": "¿Cómo trabajar con bajo impacto?",
-    "ecoresponsable": "Eco-responsabilidad en el trabajo",
-    "ico2-transport": "Calcula el impacto de carbono de tus viajes",
     "ico2-fruitsetlegumes": "Descubre frutas y verduras de temporada y su impacto",
-    "ico2-repas": "Compara el impacto de carbono de las comidas",
-    "ico2-fiches-alimentation": "Descarga las fichas de Impacto Alimentación",
-    "fiches": "Descarga las fichas del quiz para imprimir",
-    "commerce": "Descubre el impacto ambiental del comercio en línea"
+    "fiches": "Descarga las fichas del quiz para imprimir"
   },
   "alimentation": {
     "title": "Descubrir <important>el impacto de carbono por 1 kg de alimentos.</important> presentados por...",
@@ -896,5 +878,20 @@
     "Manque de clarté": "La información no es clara",
     "Echec de recherche": "No encontré lo que buscaba",
     "Désintérêt": "No me interesa"
+  },
+  "actions": {
+    "title": "",
+    "subtitle": "",
+    "tons": "",
+    "description": "",
+    "you": "",
+    "calculate": "",
+    "test": "",
+    "understanding": "",
+    "act": "",
+    "benefits": "",
+    "also": "",
+    "hide": "",
+    "seeSolution": ""
   }
 }

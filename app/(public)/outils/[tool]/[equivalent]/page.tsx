@@ -1,5 +1,6 @@
 import { Metadata, ResolvingMetadata } from 'next'
 import { notFound } from 'next/navigation'
+import TranslationProvider from 'src/providers/TranslationProvider'
 import { Language } from 'types/equivalent'
 import { categories } from 'data/categories'
 import Equivalent from 'components/outils/equivalents/EquivalentPage'
@@ -62,8 +63,9 @@ const EquivalentPage = async (props: Props) => {
   if (!equivalent) {
     return notFound()
   }
+
   return (
-    <>
+    <TranslationProvider>
       <Equivalent
         category={category}
         equivalent={
@@ -79,7 +81,7 @@ const EquivalentPage = async (props: Props) => {
         simulator={equivalentsSimulators[equivalent.slug]}
       />
       <Suggestion fromLabel={getName('fr', equivalent)} simulatorName={`de l'objet ${category.name}`} />
-    </>
+    </TranslationProvider>
   )
 }
 

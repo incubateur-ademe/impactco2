@@ -13,6 +13,7 @@ import DropdownArrowDownIcon from 'components/base/icons/dropdown-arrow-down'
 import DropdownArrowUpIcon from 'components/base/icons/dropdown-arrow-up'
 import FullArrowLeftIcon from 'components/base/icons/full-arrow-left'
 import Question from './Question'
+import QuizActions from './QuizActions'
 import QuizInfography from './QuizInfography'
 import { questions } from './question.config'
 import shareableStyles from '../../shareable/Shareable.module.css'
@@ -159,6 +160,7 @@ const QuizSimulator = () => {
             </Button>
           </div>
           <QuizInfography />
+          <QuizActions />
           <div className={styles.ressources}>
             <p>{t('read-more')}</p>
             <Resource
@@ -192,7 +194,7 @@ const QuizSimulator = () => {
             <Resource
               image='/images/ngc.png'
               text='ngc'
-              href='https://nosgestesclimat.fr/'
+              href='https://nosgestesclimat.fr/?utm_source=relais_ico2&utm_medium=link&utm_campaign=integration&utm_content=quiz'
               withLink='Nos Gestes Climat'
               tracking='Quiz'
             />
