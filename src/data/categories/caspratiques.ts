@@ -216,7 +216,7 @@ export const casPratiques = [
   {
     slug: 'populationfrancaise',
     category: 13,
-    total: 624000000000,
+    total: 562569200000,
     sources: [
       {
         label: 'Nos Gestes Climat',
