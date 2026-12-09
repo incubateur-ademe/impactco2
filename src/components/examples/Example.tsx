@@ -1,8 +1,8 @@
 'use client'
 
+import Link from 'next/link'
 import { Example as ExampleType } from 'types/example'
 import { track } from 'utils/matomo'
-import Link from 'components/base/buttons/Link'
 import Tag from './Tag'
 import styles from './Example.module.css'
 

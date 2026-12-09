@@ -8,7 +8,7 @@
     "exemple": "Par exemple :",
     "Questions générales": "Questions générales",
     "Comprendre le calcul": "Comprendre le calcul",
-    "C'est étonnant !": "C'est étonnant !",
+    "C'est étonnant !": "C'est étonnant !",
     "Idées pour agir": "Idées pour agir",
     "À propos des outils": "À propos des outils",
     "Transport": {
@@ -62,19 +62,19 @@
     "title": "D’après vous, qu’est-ce qui a <important>le moins</important> d’impact sur le climat ?",
     "tag": "Choisissez votre réponse ci-dessous :",
     "ou": "ou",
-    "correct": "<important>Bien joué !</important> C’est exactement ça !",
+    "correct": "<important>Bien joué !</important> C’est exactement ça !",
     "missed": "<important>Raté...</important> C’était la réponse",
     "more": "Lire la suite",
     "less": "Réduire",
     "next": "Question suivante",
     "result": "Voir le score",
-    "finished": "C'est terminé !",
-    "score": "Vous avez obtenu <important>{score} / 10</important> {score, plural, =1 {bonne réponse} other {bonnes réponses}} !",
+    "finished": "C'est terminé !",
+    "score": "Vous avez obtenu <important>{score} / 10</important> {score, plural, =1 {bonne réponse} other {bonnes réponses}} !",
     "restart": "Recommencer",
     "read-more": "POUR ALLER PLUS LOIN",
     "boeuf-tgv": {
       "line-1": "Pour faire de longues distances, le TGV émet beaucoup moins de gaz à effet de serre que la voiture à moteur thermique ou l’avion. Par personne et par kilomètre, <important>le train pollue 8 fois moins que la voiture et 14 fois moins que l’avion.</important>",
-      "line-2": "La consommation de bœuf a un fort impact sur le climat. En effet, les émissions de gaz à effet de serre liées à un repas avec du bœuf correspondent aux émissions de 14 repas végétariens !"
+      "line-2": "La consommation de bœuf a un fort impact sur le climat. En effet, les émissions de gaz à effet de serre liées à un repas avec du bœuf correspondent aux émissions de 14 repas végétariens !"
     },
     "tablette-chaussures": {
       "line-1": "Le cycle de vie d’une tablette (de sa fabrication à sa fin de vie) génère <important>4x plus d’impacts</important> que celui d’une paire de chaussures en cuir.",
@@ -243,7 +243,7 @@
       "pasting": {
         "details-1": "<b>Vous n’avez plus qu’à ajouter ce bout de code dans votre interface d’édition de site web</b>, ",
         "details-2": "Si vous n’avez pas accès à l’interface d’édition de votre site, ou si vous rencontrez des difficultés, nous vous conseillons d’envoyer le bout de code aux personnes en charge de l’administration de votre site web.",
-        "thanks-title": "Une fois l’outil intégré, écrivez-nous ! ",
+        "thanks-title": "Une fois l’outil intégré, écrivez-nous ! ",
         "thanks": "Nous pourrons ainsi ajouter votre logo et un lien vers votre site dans notre <link>galerie des exemples</link>.",
         "write": "nous écrire"
       }
@@ -325,7 +325,7 @@
     "backToResults": "Revenir aux résultats"
   },
   "transport": {
-    "sorry": "Désolé !",
+    "sorry": "Désolé !",
     "notFound": "L’itinéraire demandé n’est pas compatible avec ce mode de transport",
     "otherComparison": "Voir une autre comparaison",
     "modify": "Modifier",
@@ -533,7 +533,7 @@
     }
   },
   "osez-changer": {
-    "title": "Comptez vos chaussures !",
+    "title": "Comptez vos chaussures !",
     "description": "En moyenne, les Français n’utilisent qu’un tiers des chaussures qu’ils possèdent. Et si on désencombrait les placards ?",
     "paire": "paire[s]",
     "new-paire": "paire[s] de chaussures neuves",

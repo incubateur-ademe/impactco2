@@ -6,6 +6,7 @@
   margin-bottom: 0.25rem;
 
   @media screen and (max-width: 29.875rem) {
+    gap: 1rem;
     img {
       height: 3.75rem;
     }
@@ -29,13 +30,11 @@
   color: var(--neutral-80);
   font-size: 1.25rem;
   font-weight: 700;
-  height: 2.75rem;
   line-height: 2.75rem;
 
   @media screen and (max-width: 29.875rem) {
     font-size: 1.125rem;
-    line-height: 2.5rem;
-    height: 2.5rem;
+    line-height: 1.5;
   }
 }
 
@@ -47,7 +46,7 @@
 
   @media screen and (max-width: 29.875rem) {
     font-size: 1.75rem;
-    line-height: 2.5rem;
+    line-height: 1.5;
   }
 }
 
