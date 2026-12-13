@@ -75,6 +75,18 @@ const images = process.env.NEXT_PUBLIC_IMAGE_URL?.startsWith('https')
       pathname: '/api/dynamics/**',
     }
 
+// Derrière le WAF de l'incubateur (waf-base, host_header: upstream), Next.js reçoit le Host de
+// Scalingo et non le domaine public : sans cette liste, il refuse toute Server Action dont
+// l'Origin est le domaine public. NEXT_PUBLIC_URL porte ce domaine (www.impactco2.fr redirige
+// vers impactco2.fr). Un autre domaine public servi par le WAF s'ajoute ici.
+const serverActionsAllowedOrigins = (() => {
+  try {
+    return process.env.NEXT_PUBLIC_URL ? [new URL(process.env.NEXT_PUBLIC_URL).host] : []
+  } catch {
+    return []
+  }
+})()
+
 const nextConfig = {
   transpilePackages: ['@tanstack/react-query', '@tanstack/query-core'],
   reactStrictMode: true,
@@ -83,6 +95,9 @@ const nextConfig = {
   },
   experimental: {
     cpus: process.env.CPUS ? parseInt(process.env.CPUS, 10) : undefined,
+    serverActions: {
+      allowedOrigins: serverActionsAllowedOrigins,
+    },
   },
   async headers() {
     return [
