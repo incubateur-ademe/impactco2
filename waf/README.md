@@ -25,9 +25,10 @@ Sans trafic réel, seules les règles que le code justifie sont posées. Les aut
 | paranoïa 1, seuil 5 | `config.conf`, 30001 | valeurs par défaut de la CRS, écrites pour être explicites | aucune |
 | `text/plain` admis avec l'en-tête `Next-Action` | `before.conf`, 31001 | les Server Actions appelées en JavaScript envoient leurs arguments en `text/plain`, que la règle 920420 refuse | `saveFeedback`, `fetchFaqsByTool`, `callGMap`, `nps.ts`, `getMatomoStats`, appelées depuis des composants client |
 | argument `source` retiré de 931100, 931120, 934110 et 934190 sous `/iframes/` | `before.conf`, 31010 | `source` porte l'URL de la page hôte : 931100 bloque une page adressée par une IP, 931120 une URL qui finit par `?`, 934110 et 934190 une page locale (`localhost`, `127.x`). Le serveur ne lit jamais cet argument | `iframe/index.js`, ligne 21 ; `integrabook/shared.js`, servi sur `http://localhost:8888` |
+| cookies PostHog (`ph_phc_*`) exclus de la CRS | `after.conf` | cookie des préprods voisines (tacct, NGC, qfdmod), renvoyé à `impactco2.incubateur.ademe.dev` par le domaine parent : 942290 bloquait toute la page (403 constaté le 13/12/2026) | impactco2 n'utilise pas PostHog et ne lit jamais ce cookie |
 | 1000 requêtes par IP sur 10 s, trois comptes séparés | `waf.yaml` | rafales d'un chargement de page à froid, API au volume inconnu | voir ci-dessous |
 
-Pas de règle 31002 (retrait de 922130 sur les requêtes `Next-Action`) : le site n'a aucune Server Action de formulaire. Pas d'exclusion de cookie : le code n'en pose aucun, et ceux de Matomo (`_pk_id.*`, `_pk_ses.*`) ne contiennent qu'identifiants et horodatages.
+Pas de règle 31002 (retrait de 922130 sur les requêtes `Next-Action`) : le site n'a aucune Server Action de formulaire. Les cookies de Matomo (`_pk_id.*`, `_pk_ses.*`), seuls posés par le site, ne contiennent qu'identifiants et horodatages.
 
 ## Débit
 
