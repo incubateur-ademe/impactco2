@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/incubateur-ademe/waf-base/main/policy/waf.schema.json
+version: 1
+rate_limits:
+  # Toutes les requêtes d'une même IP, hors zones ci-dessous. Un chargement de page à froid
+  # fait 30 à 90 requêtes (HTML de la préprod relevé le 13/12/2026, préchargements des liens
+  # compris). La fenêtre de 10 s laisse passer ces rafales, y compris derrière l'IP partagée
+  # d'une école ou d'une entreprise qui affiche le site ou un widget sur plusieurs postes.
+  # 1000 sur 10 s : le plafond par défaut de l'inventaire de waf-base (100 événements/s).
+  # Pour aller au-delà, ops relève d'abord ceilings.events_per_second de l'app dans
+  # l'inventaire : une valeur au-dessus du plafond empêche le WAF de démarrer.
+  default: { events: 1000, window: 10s }
+  zones:
+    # Chunks JS, CSS et polices de Next.js : 30 à 45 par chargement à froid. Servis en
+    # immutable, ils ne sont chargés qu'une fois par navigateur. Compte séparé, pour qu'une
+    # rafale de chargements ne consomme pas le budget des pages et de l'API.
+    - name: statiques
+      paths: ["/_next/static/"]
+      events: 1000
+      window: 10s
+      reason: "Chunks, CSS et polices de Next.js, 30 à 45 par chargement de page à froid"
+    # API publique (app/api : v1, getEmissionsPerDistance, stats, images dynamiques) :
+    # CORS *, clé Bearer facultative, appelée par des serveurs. Le volume des plus gros
+    # clients n'est pas connu, et le pic de 464 req/s du 10/12/2026 a pu venir d'une seule
+    # IP (ADR 0001 de waf-base) : 5000 sur 10 s, soit 500/s en moyenne. Demande
+    # ceilings.events_per_second de 500 au moins dans l'inventaire, pour la préprod comme
+    # pour la prod : en dessous, le WAF ne démarre pas.
+    - name: api
+      paths: ["/api/"]
+      events: 5000
+      window: 10s
+      reason: "API publique appelée de serveur à serveur, volume des clients inconnu, pic de 464 req/s le 10/12/2026"
