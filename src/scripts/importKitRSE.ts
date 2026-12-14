@@ -144,9 +144,8 @@ const downloadImages = async (recordMap: ExtendedRecordMap) => {
 
     if (block.type === 'page' && block.parent_table === 'collection') {
       mainImage = block.id
-      const metaImageInfos = block.properties?.['r=Em']?.[0][1][0][1] as string
-      metaImage = metaImageInfos?.split(':')[1] || ''
-      await downloadImage(recordMap, metaImage, metaImageInfos)
+      metaImage = block.properties?.['r=Em']?.[0][1][0][1] as string
+      await downloadImage(recordMap, metaImage?.split(':')[1] || '', metaImage)
     }
 
     await downloadImage(recordMap, block.id, source)
