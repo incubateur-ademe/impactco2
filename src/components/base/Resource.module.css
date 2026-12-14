@@ -16,6 +16,10 @@
       border-right: 2px solid var(--primary-30);
     }
   }
+
+  svg {
+    display: none;
+  }
 }
 
 .content {
