@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import { categories } from 'data/categories'
 import Equivalent from 'components/outils/equivalents/Equivalent'
 import { equivalentsSimulators } from 'components/outils/equivalents/simulators/equivalentsSimulators'
+import { getName } from 'src/utils/Equivalent/equivalent'
 
 export const dynamic = 'force-dynamic'
 
@@ -23,6 +24,7 @@ const page = async (props: Props) => {
   }
   return (
     <Equivalent
+      tracking={getName('fr', equivalent)}
       category={category}
       equivalent={
         carpool

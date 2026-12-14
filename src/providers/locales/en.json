@@ -54,6 +54,9 @@
     "noResultAdditionalInfo": "We try to provide answers to the most frequently asked questions, but we may not have considered all possible scenarios. If you think your question could also help other users in their process, please feel free to <contact>contact us</contact> to let us know."
   },
   "quiz": {
+    "actions": "REDUCE MY CARBON IMPACT",
+    "hideAll-actions": "Collapse the list of actions",
+    "displayAll-actions": "Show all actions",
     "infography": "REVIEW THE ORDERS OF MAGNITUDE",
     "hideAll": "Collapse the list of orders of magnitude",
     "displayAll": "Show all orders of magnitude",
@@ -147,6 +150,7 @@
     "comparison": "Change the compared mode of transport",
     "understand": "Understanding data",
     "faq": "Frequently Asked Questions",
+    "actions": "Reduce my carbon impact",
     "download": "Download",
     "alimentationCategoryIntegrate": {
       "title": "List to display by default",
@@ -791,32 +795,10 @@
     "requete": "request"
   },
   "ressources": {
-    "fast-fashion": "Understand everything: the impacts of fashion and fast fashion",
-    "tri": "Sort through your cupboards to make more space at home",
-    "questions": "Ask yourself the right questions before buying: Do I really need it?",
-    "deuxieme-vie": "Give a second life to unused clothes and shoes",
     "ngc": "Estimate your consumption carbon footprint",
     "lvao": "Extend the life of your objects",
-    "agir-tt": "What does telecommuting change for the planet?",
-    "agir-alimentation": "Understand everything: a more sustainable diet",
-    "agir-livraison": "Learn to consume differently",
-    "epargnonsnosressources": "Assess your real need before buying",
-    "gagner-place": "Make more space at home?",
-    "alimentation-responsable": "Learn about more responsible food choices",
-    "gestes": "Learn about everyday eco-friendly actions",
-    "mode": "Learn about responsible fashion",
-    "numerique-responsable": "Learn about responsible digital practices",
-    "sobriete": "How to adopt digital sobriety?",
-    "habitation": "Learn about responsible housing",
-    "calendar": "Seasonal fruits and vegetables calendar",
-    "leger": "How to work with a low impact?",
-    "ecoresponsable": "Eco-responsible at work",
-    "ico2-transport": "Calculate the carbon impact of your journeys",
     "ico2-fruitsetlegumes": "Discover seasonal fruits and vegetables and their impact",
-    "ico2-repas": "Compare the carbon impact of meals",
-    "ico2-fiches-alimentation": "Download Impact Alimentation sheets",
-    "fiches": "Download the printable quiz sheets",
-    "commerce": "See the environmental impact of online commerce"
+    "fiches": "Download the printable quiz sheets"
   },
   "alimentation": {
     "title": "Discover <important>the carbon impact for 1 kg of food</important> presented by...",
@@ -896,5 +878,20 @@
     "Manque de clarté": "The information is not clear",
     "Echec de recherche": "I did not find what I was looking for",
     "Désintérêt": "I am not interested"
+  },
+  "actions": {
+    "title": "Reduce my carbon impact",
+    "subtitle": "Do you know these actions to reduce your carbon footprint?",
+    "tons": "Tons of CO2e / year",
+    "description": "This is the average carbon footprint of a French citizen (SDES)",
+    "you": "And you?",
+    "calculate": "Have you already calculated your annual carbon footprint?",
+    "test": "Take the test",
+    "understanding": "I understand the issue",
+    "act": "I act",
+    "benefits": "I benefit",
+    "also": "Also to discover",
+    "hide": "Hide",
+    "seeSolution": "See the solution"
   }
 }

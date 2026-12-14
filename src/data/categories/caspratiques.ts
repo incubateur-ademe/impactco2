@@ -30,7 +30,7 @@ export const casPratiques = [
     sources: [
       {
         label: 'Nos Gestes Climat',
-        href: 'https://nosgestesclimat.fr',
+        href: 'https://nosgestesclimat.fr/?utm_source=relais_ico2&utm_medium=link&utm_campaign=integration&utm_content=empreinte_francais',
       },
     ],
   },
@@ -220,7 +220,7 @@ export const casPratiques = [
     sources: [
       {
         label: 'Nos Gestes Climat',
-        href: 'https://nosgestesclimat.fr/blog/environnement/definition-empreinte-carbone#empreinte-carbone-individuelle-nationale-ou-dentreprise-quelles-differences/',
+        href: 'https://nosgestesclimat.fr/blog/environnement/definition-empreinte-carbone#empreinte-carbone-individuelle-nationale-ou-dentreprise-quelles-differences/?utm_source=relais_ico2&utm_medium=link&utm_campaign=integration&utm_content=empreinte_population_francais',
       },
     ],
   },

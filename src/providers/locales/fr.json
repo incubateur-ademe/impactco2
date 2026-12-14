@@ -54,6 +54,9 @@
     "noResultAdditionalInfo": "Nous essayons d’apporter des réponses aux questions les plus fréquentes mais il se peut que nous n’ayons pas envisagé tous les cas de figure. Si vous pensez que votre question peut également aider d’autres utilisateurs dans leur démarche, n’hésitez pas à <contact>nous contacter</contact> pour nous en faire part."
   },
   "quiz": {
+    "actions": "RÉDUIRE MON IMPACT CARBONE",
+    "hideAll-actions": "Replier la liste des actions",
+    "displayAll-actions": "Afficher toutes les actions",
     "infography": "REVOIR LES ORDRES DE GRANDEURS",
     "hideAll": "Replier la liste des ordres de grandeur",
     "displayAll": "Afficher tous les ordres de grandeur",
@@ -147,6 +150,7 @@
     "comparison": "Changer le mode de transport comparé",
     "understand": "Comprendre les données",
     "faq": "Questions fréquentes",
+    "actions": "Réduire mon impact carbone",
     "download": "Télécharger",
     "alimentationCategoryIntegrate": {
       "title": "Liste à afficher par défaut",
@@ -791,32 +795,10 @@
     "requete": "requête"
   },
   "ressources": {
-    "fast-fashion": "Tout comprendre : les impacts de la mode et de la fast-fashion",
-    "tri": "Faire le tri dans ses placards pour gagner de la place chez soi",
-    "questions": "Se poser les bonnes questions avant d’acheter : en ai-je vraiment besoin ?",
-    "deuxieme-vie": "Donner une seconde vie aux vêtements et chaussures non utilisées",
     "ngc": "Estimer son empreinte carbone de consommation",
     "lvao": "Prolonger la vie de ses objets",
-    "agir-tt": "Le télétravail, ça change quoi pour la planète ?",
-    "agir-alimentation": "Tout comprendre : une alimentation plus durable",
-    "agir-livraison": "S’informer pour consommer autrement",
-    "epargnonsnosressources": "Évaluer votre besoin réel avant d’acheter",
-    "gagner-place": "Gagner de la place chez soi ?",
-    "alimentation-responsable": "S’informer pour une alimentation plus responsable",
-    "gestes": "S’informer sur les gestes du quotidien",
-    "mode": "S’informer sur la mode responsable",
-    "numerique-responsable": "S’informer sur le numérique responsable",
-    "sobriete": "Comment adopter la sobriété numérique ?",
-    "habitation": "S’informer pour une habitation plus responsable",
-    "calendar": "Calendrier des fruits et légumes de saison",
-    "leger": "Comment télétravailler léger ?",
-    "ecoresponsable": "Écoresponsable au bureau",
-    "ico2-transport": "Calculer l'impact carbone de vos trajets",
     "ico2-fruitsetlegumes": "Découvrir les fruits et légumes de saison et leur impact",
-    "ico2-repas": "Comparer l'impact carbone des repas",
-    "ico2-fiches-alimentation": "Télécharger les fiches d’Impact Alimentation",
-    "fiches": "Télécharger les fiches du quiz à imprimer",
-    "commerce": "Voir l’impact environnemental du commerce en ligne"
+    "fiches": "Télécharger les fiches du quiz à imprimer"
   },
   "alimentation": {
     "title": "Découvrir <important>l’impact carbone pour 1 kg d'aliments</important> présentés par...",
@@ -896,5 +878,20 @@
     "Manque de clarté": "Les informations ne sont pas claires",
     "Echec de recherche": "Je n’ai pas trouvé ce que je cherchais",
     "Désintérêt": "Ça ne m’intéresse pas"
+  },
+  "actions": {
+    "title": "Réduire mon impact carbone",
+    "subtitle": "Connaissez-vous ces actions pour réduire votre empreinte carbone ?",
+    "tons": "Tonnes de CO2e / an",
+    "description": "C’est l’empreinte carbone  moyenne d’un citoyen français (SDES)",
+    "you": "Et vous ?",
+    "calculate": "Avez-vous déjà calculé votre empreinte carbone annuelle ?",
+    "test": "Faites le test",
+    "understanding": "Je comprends l'enjeu",
+    "act": "J’agis",
+    "benefits": "J’y gagne",
+    "also": "À découvrir aussi",
+    "hide": "Replier",
+    "seeSolution": "Voir la solution"
   }
 }
