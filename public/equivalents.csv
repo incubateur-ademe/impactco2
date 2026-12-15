@@ -293,10 +293,6 @@ Covoiturage électrique (2 personnes),0.0538930975737847,Transport,voitureelectr
 Covoiturage électrique (3 personnes),0.03592873171585647,Transport,voitureelectrique+2,https://impactco2.fr/outils/transport/voitureelectrique+2
 Covoiturage électrique (4 personnes),0.02694654878689235,Transport,voitureelectrique+3,https://impactco2.fr/outils/transport/voitureelectrique+3
 Covoiturage électrique (5 personnes),0.02155723902951388,Transport,voitureelectrique+4,https://impactco2.fr/outils/transport/voitureelectrique+4
-Covoiturage électrique (Berline - 2 personnes),0.07257235670421945,Transport,voiture-berline-electrique+1,https://impactco2.fr/outils/transport/voiture-berline-electrique+1
-Covoiturage électrique (Berline - 3 personnes),0.0483815711361463,Transport,voiture-berline-electrique+2,https://impactco2.fr/outils/transport/voiture-berline-electrique+2
-Covoiturage électrique (Berline - 4 personnes),0.036286178352109726,Transport,voiture-berline-electrique+3,https://impactco2.fr/outils/transport/voiture-berline-electrique+3
-Covoiturage électrique (Berline - 5 personnes),0.02902894268168778,Transport,voiture-berline-electrique+4,https://impactco2.fr/outils/transport/voiture-berline-electrique+4
 Covoiturage électrique (Moyenne - 2 personnes),0.0538930975737847,Transport,voiture-compact-electrique+1,https://impactco2.fr/outils/transport/voiture-compact-electrique+1
 Covoiturage électrique (Moyenne - 3 personnes),0.03592873171585647,Transport,voiture-compact-electrique+2,https://impactco2.fr/outils/transport/voiture-compact-electrique+2
 Covoiturage électrique (Moyenne - 4 personnes),0.02694654878689235,Transport,voiture-compact-electrique+3,https://impactco2.fr/outils/transport/voiture-compact-electrique+3
@@ -313,14 +309,6 @@ Covoiturage hybride (2 personnes),0.11726437061726296,Transport,voiturehybride+1
 Covoiturage hybride (3 personnes),0.0781762470781753,Transport,voiturehybride+2,https://impactco2.fr/outils/transport/voiturehybride+2
 Covoiturage hybride (4 personnes),0.05863218530863148,Transport,voiturehybride+3,https://impactco2.fr/outils/transport/voiturehybride+3
 Covoiturage hybride (5 personnes),0.04690574824690518,Transport,voiturehybride+4,https://impactco2.fr/outils/transport/voiturehybride+4
-Covoiturage hybride (Berline - Non rechargeable - 2 personnes),0.13668170105204555,Transport,voiture-berline-hybride+1,https://impactco2.fr/outils/transport/voiture-berline-hybride+1
-Covoiturage hybride (Berline - Non rechargeable - 3 personnes),0.09112113403469703,Transport,voiture-berline-hybride+2,https://impactco2.fr/outils/transport/voiture-berline-hybride+2
-Covoiturage hybride (Berline - Non rechargeable - 4 personnes),0.06834085052602278,Transport,voiture-berline-hybride+3,https://impactco2.fr/outils/transport/voiture-berline-hybride+3
-Covoiturage hybride (Berline - Non rechargeable - 5 personnes),0.05467268042081822,Transport,voiture-berline-hybride+4,https://impactco2.fr/outils/transport/voiture-berline-hybride+4
-Covoiturage hybride (Berline - Rechargeable - 2 personnes),0.13157267387813248,Transport,voiture-berline-hybriderechargeable+1,https://impactco2.fr/outils/transport/voiture-berline-hybriderechargeable+1
-Covoiturage hybride (Berline - Rechargeable - 3 personnes),0.08771511591875499,Transport,voiture-berline-hybriderechargeable+2,https://impactco2.fr/outils/transport/voiture-berline-hybriderechargeable+2
-Covoiturage hybride (Berline - Rechargeable - 4 personnes),0.06578633693906624,Transport,voiture-berline-hybriderechargeable+3,https://impactco2.fr/outils/transport/voiture-berline-hybriderechargeable+3
-Covoiturage hybride (Berline - Rechargeable - 5 personnes),0.052629069551252995,Transport,voiture-berline-hybriderechargeable+4,https://impactco2.fr/outils/transport/voiture-berline-hybriderechargeable+4
 Covoiturage hybride (Moyenne - Non rechargeable - 2 personnes),0.11726437061726296,Transport,voiture-compact-hybride+1,https://impactco2.fr/outils/transport/voiture-compact-hybride+1
 Covoiturage hybride (Moyenne - Non rechargeable - 3 personnes),0.0781762470781753,Transport,voiture-compact-hybride+2,https://impactco2.fr/outils/transport/voiture-compact-hybride+2
 Covoiturage hybride (Moyenne - Non rechargeable - 4 personnes),0.05863218530863148,Transport,voiture-compact-hybride+3,https://impactco2.fr/outils/transport/voiture-compact-hybride+3
@@ -349,14 +337,6 @@ Covoiturage thermique (2 personnes),0.11380361757378471,Transport,voiturethermiq
 Covoiturage thermique (3 personnes),0.07586907838252314,Transport,voiturethermique+2,https://impactco2.fr/outils/transport/voiturethermique+2
 Covoiturage thermique (4 personnes),0.056901808786892355,Transport,voiturethermique+3,https://impactco2.fr/outils/transport/voiturethermique+3
 Covoiturage thermique (5 personnes),0.045521447029513884,Transport,voiturethermique+4,https://impactco2.fr/outils/transport/voiturethermique+4
-Covoiturage thermique (Berline - Diesel - 2 personnes),0.1467228080085673,Transport,voiture-berline-diesel+1,https://impactco2.fr/outils/transport/voiture-berline-diesel+1
-Covoiturage thermique (Berline - Diesel - 3 personnes),0.09781520533904486,Transport,voiture-berline-diesel+2,https://impactco2.fr/outils/transport/voiture-berline-diesel+2
-Covoiturage thermique (Berline - Diesel - 4 personnes),0.07336140400428365,Transport,voiture-berline-diesel+3,https://impactco2.fr/outils/transport/voiture-berline-diesel+3
-Covoiturage thermique (Berline - Diesel - 5 personnes),0.05868912320342692,Transport,voiture-berline-diesel+4,https://impactco2.fr/outils/transport/voiture-berline-diesel+4
-Covoiturage thermique (Berline - Essence - 2 personnes),0.1514173880085673,Transport,voiture-berline-essence+1,https://impactco2.fr/outils/transport/voiture-berline-essence+1
-Covoiturage thermique (Berline - Essence - 3 personnes),0.10094492533904487,Transport,voiture-berline-essence+2,https://impactco2.fr/outils/transport/voiture-berline-essence+2
-Covoiturage thermique (Berline - Essence - 4 personnes),0.07570869400428365,Transport,voiture-berline-essence+3,https://impactco2.fr/outils/transport/voiture-berline-essence+3
-Covoiturage thermique (Berline - Essence - 5 personnes),0.06056695520342692,Transport,voiture-berline-essence+4,https://impactco2.fr/outils/transport/voiture-berline-essence+4
 Covoiturage thermique (Moyenne - Diesel - 2 personnes),0.11380361757378471,Transport,voiture-compact-diesel+1,https://impactco2.fr/outils/transport/voiture-compact-diesel+1
 Covoiturage thermique (Moyenne - Diesel - 3 personnes),0.07586907838252314,Transport,voiture-compact-diesel+2,https://impactco2.fr/outils/transport/voiture-compact-diesel+2
 Covoiturage thermique (Moyenne - Diesel - 4 personnes),0.056901808786892355,Transport,voiture-compact-diesel+3,https://impactco2.fr/outils/transport/voiture-compact-diesel+3
@@ -402,13 +382,10 @@ Vélo à assistance électrique,0.010950000000000001,Transport,veloelectrique,ht
 Vélo cargo triporteur,0.014827,Transport,triporteurelectrique,https://impactco2.fr/outils/transport/triporteurelectrique
 Vélo mécanique,0.00017,Transport,velo,https://impactco2.fr/outils/transport/velo
 Voiture électrique,0.1077861951475694,Transport,voitureelectrique,https://impactco2.fr/outils/transport/voitureelectrique
-Voiture électrique (Berline - 1 personne),0.1451447134084389,Transport,voiture-berline-electrique,https://impactco2.fr/outils/transport/voiture-berline-electrique
 Voiture électrique (Moyenne - 1 personne),0.1077861951475694,Transport,voiture-compact-electrique,https://impactco2.fr/outils/transport/voiture-compact-electrique
 Voiture électrique (Petite - 1 personne),0.09215156036496071,Transport,voiture-citadine-electrique,https://impactco2.fr/outils/transport/voiture-citadine-electrique
 Voiture électrique (SUV - 1 personne),0.15097301601713461,Transport,voiture-grandeberline-electrique,https://impactco2.fr/outils/transport/voiture-grandeberline-electrique
 Voiture hybride,0.2345287412345259,Transport,voiturehybride,https://impactco2.fr/outils/transport/voiturehybride
-Voiture hybride (Berline - Non rechargeable - 1 personne),0.2733634021040911,Transport,voiture-berline-hybride,https://impactco2.fr/outils/transport/voiture-berline-hybride
-Voiture hybride (Berline - Rechargeable - 1 personne),0.26314534775626497,Transport,voiture-berline-hybriderechargeable,https://impactco2.fr/outils/transport/voiture-berline-hybriderechargeable
 Voiture hybride (Moyenne - Non rechargeable - 1 personne),0.2345287412345259,Transport,voiture-compact-hybride,https://impactco2.fr/outils/transport/voiture-compact-hybride
 Voiture hybride (Moyenne - Rechargeable - 1 personne),0.2142423568866998,Transport,voiture-compact-hybriderechargeable,https://impactco2.fr/outils/transport/voiture-compact-hybriderechargeable
 Voiture hybride (Petite - Non rechargeable - 1 personne),0.2164008107997433,Transport,voiture-citadine-hybride,https://impactco2.fr/outils/transport/voiture-citadine-hybride
@@ -416,8 +393,6 @@ Voiture hybride (Petite - Rechargeable - 1 personne),0.2062216664519172,Transpor
 Voiture hybride (SUV - Non rechargeable - 1 personne),0.2910466021040911,Transport,voiture-grandeberline-hybride,https://impactco2.fr/outils/transport/voiture-grandeberline-hybride
 Voiture hybride (SUV - Rechargeable - 1 personne),0.297570217756265,Transport,voiture-grandeberline-hybriderechargeable,https://impactco2.fr/outils/transport/voiture-grandeberline-hybriderechargeable
 Voiture thermique,0.22760723514756942,Transport,voiturethermique,https://impactco2.fr/outils/transport/voiturethermique
-Voiture thermique (Berline - Diesel - 1 personne),0.2934456160171346,Transport,voiture-berline-diesel,https://impactco2.fr/outils/transport/voiture-berline-diesel
-Voiture thermique (Berline - Essence - 1 personne),0.3028347760171346,Transport,voiture-berline-essence,https://impactco2.fr/outils/transport/voiture-berline-essence
 Voiture thermique (Moyenne - Diesel - 1 personne),0.22760723514756942,Transport,voiture-compact-diesel,https://impactco2.fr/outils/transport/voiture-compact-diesel
 Voiture thermique (Moyenne - Essence - 1 personne),0.2715346151475694,Transport,voiture-compact-essence,https://impactco2.fr/outils/transport/voiture-compact-essence
 Voiture thermique (Petite - Diesel - 1 personne),0.1950472347127868,Transport,voiture-citadine-diesel,https://impactco2.fr/outils/transport/voiture-citadine-diesel

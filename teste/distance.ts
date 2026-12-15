@@ -77,13 +77,13 @@ export const distanceTest = async (page: Page | FrameLocator, prod?: boolean) =>
   await page
     .locator('#tabpanel-distance')
     .getByTestId('text-select-car-size-covoiturageelectrique')
-    .selectOption('berline')
+    .selectOption('grandeberline')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à deux' })
   ).toContainText('Covoiturage électrique (à deux)0.73 kg CO₂e / personneusage : 16%, construction : 84%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à deux' })
-  ).toHaveAttribute('href', '/outils/transport/voiture-berline-electrique+1')
+  ).toHaveAttribute('href', '/outils/transport/voiture-grandeberline-electrique+1')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
   ).toContainText('Voiture électrique (seul·e)1.08 kg CO₂e / personneusage : 18%, construction : 82%')
@@ -96,7 +96,7 @@ export const distanceTest = async (page: Page | FrameLocator, prod?: boolean) =>
   ).toContainText('Covoiturage électrique (à trois)0.48 kg CO₂e / personneusage : 16%, construction : 84%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à trois' })
-  ).toHaveAttribute('href', '/outils/transport/voiture-berline-electrique+2')
+  ).toHaveAttribute('href', '/outils/transport/voiture-grandeberline-electrique+2')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
   ).toContainText('Voiture électrique (seul·e)1.08 kg CO₂e / personneusage : 18%, construction : 82%')
@@ -112,7 +112,7 @@ export const distanceTest = async (page: Page | FrameLocator, prod?: boolean) =>
   ).toContainText('Covoiturage électrique (à trois)0.48 kg CO₂e / personneusage : 16%, construction : 84%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à trois' })
-  ).toHaveAttribute('href', '/outils/transport/voiture-berline-electrique+2')
+  ).toHaveAttribute('href', '/outils/transport/voiture-grandeberline-electrique+2')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
   ).toContainText('Voiture électrique (seul·e)0.92 kg CO₂e / personneusage : 20%, construction : 80%')

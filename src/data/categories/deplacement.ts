@@ -155,11 +155,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1768941916693085,
+        value: 0.2141774832222503,
       },
       {
         id: 5,
-        value: 0.0507130434782609,
+        value: 0.041475,
       },
     ],
     default: true,
@@ -180,11 +180,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.0193431516693085,
+        value: 0.0213350832222503,
       },
       {
         id: 5,
-        value: 0.0884430434782609,
+        value: 0.09583125,
       },
     ],
     default: true,
@@ -565,11 +565,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1871714716693085,
+        value: 0.2175614832222503,
       },
       {
         id: 5,
-        value: 0.0443739130434783,
+        value: 0.0322583333333333,
       },
     ],
     default: true,
@@ -591,11 +591,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1506733216693085,
+        value: 0.1722974832222503,
       },
       {
         id: 5,
-        value: 0.0443739130434783,
+        value: 0.0322583333333333,
       },
     ],
     default: true,
@@ -617,11 +617,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.0184089516693085,
+        value: 0.0202286832222503,
       },
       {
         id: 5,
-        value: 0.0737426086956522,
+        value: 0.0745354166666667,
       },
     ],
     default: true,
@@ -643,11 +643,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1696840716693085,
+        value: 0.1798574832222503,
       },
       {
         id: 5,
-        value: 0.0467167391304348,
+        value: 0.03531,
       },
     ],
     default: true,
@@ -669,11 +669,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1473892316693085,
+        value: 0.1901690832222503,
       },
       {
         id: 5,
-        value: 0.0588324347826087,
+        value: 0.04343625,
       },
     ],
     default: true,
@@ -695,11 +695,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.2208215716693085,
+        value: 0.2562494832222503,
       },
       {
         id: 5,
-        value: 0.0507130434782609,
+        value: 0.041475,
       },
     ],
     default: true,
@@ -721,11 +721,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1768941916693085,
+        value: 0.2141774832222503,
       },
       {
         id: 5,
-        value: 0.0507130434782609,
+        value: 0.041475,
       },
     ],
     default: true,
@@ -747,11 +747,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.0193431516693085,
+        value: 0.0213350832222503,
       },
       {
         id: 5,
-        value: 0.0884430434782609,
+        value: 0.09583125,
       },
     ],
     default: true,
@@ -773,11 +773,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1814728716693085,
+        value: 0.1985774832222503,
       },
       {
         id: 5,
-        value: 0.0530558695652174,
+        value: 0.0450830833333333,
       },
     ],
     default: true,
@@ -799,141 +799,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1490707916693085,
+        value: 0.1918286832222503,
       },
       {
         id: 5,
-        value: 0.0651715652173913,
-      },
-    ],
-    default: true,
-  },
-  {
-    id: 150,
-    synonyms: ['conduire'],
-    slug: 'voiture-berline-essence',
-    sources: [
-      {
-        label: 'Modélisation de l’empreinte carbone de la voiture - 2025',
-        href: 'https://www.notion.so/accelerateur-transition-ecologique-ademe/Mod-lisation-de-l-empreinte-carbone-de-la-voiture-1f46523d57d780b3a1a8f1ceb5ff7f87',
-      },
-    ],
-    withCarpool: true,
-    ignore: true,
-    type: 'car',
-    category: 4,
-    ecv: [
-      {
-        id: 6,
-        value: 0.2394434716693085,
-      },
-      {
-        id: 5,
-        value: 0.0633913043478261,
-      },
-    ],
-    default: true,
-  },
-  {
-    id: 155,
-    synonyms: ['conduire'],
-    slug: 'voiture-berline-diesel',
-    sources: [
-      {
-        label: 'Modélisation de l’empreinte carbone de la voiture - 2025',
-        href: 'https://www.notion.so/accelerateur-transition-ecologique-ademe/Mod-lisation-de-l-empreinte-carbone-de-la-voiture-1f46523d57d780b3a1a8f1ceb5ff7f87',
-      },
-    ],
-    withCarpool: true,
-    ignore: true,
-    type: 'car',
-    category: 4,
-    ecv: [
-      {
-        id: 6,
-        value: 0.2300543116693085,
-      },
-      {
-        id: 5,
-        value: 0.0633913043478261,
-      },
-    ],
-    default: true,
-  },
-  {
-    id: 160,
-    synonyms: ['conduire'],
-    slug: 'voiture-berline-electrique',
-    sources: [
-      {
-        label: 'Modélisation de l’empreinte carbone de la voiture - 2025',
-        href: 'https://www.notion.so/accelerateur-transition-ecologique-ademe/Mod-lisation-de-l-empreinte-carbone-de-la-voiture-1f46523d57d780b3a1a8f1ceb5ff7f87',
-      },
-    ],
-    withCarpool: true,
-    ignore: true,
-    type: 'car',
-    category: 4,
-    ecv: [
-      {
-        id: 6,
-        value: 0.0235781916693085,
-      },
-      {
-        id: 5,
-        value: 0.1215665217391304,
-      },
-    ],
-    default: true,
-  },
-  {
-    id: 165,
-    synonyms: ['conduire'],
-    slug: 'voiture-berline-hybride',
-    sources: [
-      {
-        label: 'Modélisation de l’empreinte carbone de la voiture - 2025',
-        href: 'https://www.notion.so/accelerateur-transition-ecologique-ademe/Mod-lisation-de-l-empreinte-carbone-de-la-voiture-1f46523d57d780b3a1a8f1ceb5ff7f87',
-      },
-    ],
-    withCarpool: true,
-    ignore: true,
-    type: 'car',
-    category: 4,
-    ecv: [
-      {
-        id: 6,
-        value: 0.2076292716693085,
-      },
-      {
-        id: 5,
-        value: 0.0657341304347826,
-      },
-    ],
-    default: true,
-  },
-  {
-    id: 170,
-    synonyms: ['conduire'],
-    slug: 'voiture-berline-hybriderechargeable',
-    sources: [
-      {
-        label: 'Modélisation de l’empreinte carbone de la voiture - 2025',
-        href: 'https://www.notion.so/accelerateur-transition-ecologique-ademe/Mod-lisation-de-l-empreinte-carbone-de-la-voiture-1f46523d57d780b3a1a8f1ceb5ff7f87',
-      },
-    ],
-    withCarpool: true,
-    ignore: true,
-    type: 'car',
-    category: 4,
-    ecv: [
-      {
-        id: 6,
-        value: 0.1852955216693085,
-      },
-      {
-        id: 5,
-        value: 0.0778498260869565,
+        value: 0.0551017916666667,
       },
     ],
     default: true,
@@ -955,11 +825,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.3305927716693085,
+        value: 0.3336254832222503,
       },
       {
         id: 5,
-        value: 0.0633913043478261,
+        value: 0.0483875,
       },
     ],
     default: true,
@@ -981,11 +851,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.2081437216693085,
+        value: 0.2560574832222503,
       },
       {
         id: 5,
-        value: 0.0633913043478261,
+        value: 0.0483875,
       },
     ],
     default: true,
@@ -1007,11 +877,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.0225817116693085,
+        value: 0.0241010832222503,
       },
       {
         id: 5,
-        value: 0.1283913043478261,
+        value: 0.1401166666666667,
       },
     ],
     default: true,
@@ -1033,11 +903,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.2253124716693085,
+        value: 0.2360174832222503,
       },
       {
         id: 5,
-        value: 0.0657341304347826,
+        value: 0.05389775,
       },
     ],
     default: true,
@@ -1059,11 +929,11 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.2197203916693085,
+        value: 0.2798414832222503,
       },
       {
         id: 5,
-        value: 0.0778498260869565,
+        value: 0.0685176666666667,
       },
     ],
     default: true,
@@ -1084,13 +954,13 @@ export const deplacements = [
     ecv: [
       {
         id: 6,
-        value: 0.1814728716693085,
+        value: 0.1985774832222503,
       },
       {
         id: 5,
-        value: 0.0530558695652174,
+        value: 0.0450830833333333,
       },
     ],
     default: false,
   },
-] satisfies Equivalent[]
+] as Equivalent[]
