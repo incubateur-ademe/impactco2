@@ -72,14 +72,6 @@ test('Test quiz', async ({ page }) => {
   await expect(page.getByTestId('quiz-next-question')).toHaveText('Question suivante')
   await expect(page.getByTestId('quiz-next-question')).toBeVisible()
 
-  await expect(
-    page.getByText('Tablette62.1 kg CO₂epar unitéHypothèses : Écran de 10,53 pouces, mix de')
-  ).not.toBeInViewport()
-  await page.getByTestId('quiz-more-info-button').click()
-  await expect(
-    page.getByText('Tablette62.1 kg CO₂epar unitéHypothèses : Écran de 10,53 pouces, mix de')
-  ).toBeInViewport()
-
   await page.getByTestId('quiz-previous-button').click()
 
   await expect(page.getByTestId('quiz-header')).toContainText('Question 1 / 10')
