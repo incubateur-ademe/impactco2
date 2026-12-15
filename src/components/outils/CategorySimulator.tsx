@@ -13,9 +13,11 @@ import EquivalentIcon from 'components/base/EquivalentIcon'
 import LocalNumber from 'components/base/LocalNumber'
 import Link from 'components/base/buttons/Link'
 import HelpIcon from 'components/base/icons/help'
+import CategoryBar from './CategoryBar'
 import CategoryDisplayAll from './CategoryDisplayAll'
 import LivraisonType from './livraison/LivraisonType'
 import Carpool from './transport/Carpool'
+import barStyles from './CategoryBar.module.css'
 import styles from './CategorySimulator.module.css'
 
 const getValue = (equivalent: ComputedEquivalent, params: Params, type?: TransportSimulateur) => {
@@ -53,21 +55,21 @@ const computeLegends = (equivalents: ComputedEquivalent[]) => {
         (equivalent) => 'ecv' in equivalent && equivalent.ecv && equivalent.ecv?.some((ecv) => ecv.id === 58)
       )
     ) {
-      livraisonECVs.push({ label: 'fabrication', style: styles.gray })
+      livraisonECVs.push({ label: 'fabrication', style: 'gray' })
     }
 
-    livraisonECVs.push({ label: 'logistique', style: styles.stripped })
+    livraisonECVs.push({ label: 'logistique', style: 'plain', hasSeparator: livraisonECVs.length > 0 })
 
     if (equivalents.some((equivalent) => equivalent.livraison)) {
-      livraisonECVs.push({ label: 'deplacement', style: styles.plain })
+      livraisonECVs.push({ label: 'deplacement', style: 'stripped', hasSeparator: true })
     }
     return livraisonECVs
   }
 
   if (equivalents.some((equivalent) => formatUsage(equivalent))) {
     return [
-      { label: 'construction', style: styles.plain },
-      { label: 'usage', style: styles.stripped },
+      { label: 'construction', style: 'plain' },
+      { label: 'usage', style: 'stripped', hasSeparator: true },
     ]
   }
 }
@@ -193,18 +195,20 @@ const CategorySimulator = ({
                       <p className={styles.name}>{equivalent.name || getName(params.language, equivalent)}</p>
                       <div className={styles.data}>
                         {equivalent.value !== 0 && (
-                          <div className={styles.fullBar} style={{ width: max ? `${percent}%` : '0px' }}>
-                            {legends &&
-                              legends.map((legend) => {
+                          <CategoryBar
+                            width={max ? `${percent}%` : '0px'}
+                            segments={
+                              legends?.flatMap((legend) => {
                                 const value = detail.find(({ label }) => legend.label === label)?.value
-                                return (
-                                  value !== undefined &&
-                                  value > 0 && (
-                                    <div key={legend.label} className={legend.style} style={{ width: `${value}%` }} />
-                                  )
-                                )
-                              })}
-                          </div>
+                                return value !== undefined && value > 0 ? [{ ...legend, value }] : []
+                              }) || [
+                                {
+                                  style: 'plain',
+                                  value: 100,
+                                },
+                              ]
+                            }
+                          />
                         )}
                         <p>
                           <span className={styles.value} data-testid={`category-${equivalent.slug}-value`}>
@@ -247,7 +251,7 @@ const CategorySimulator = ({
           })}>
           {legends.map((legend) => (
             <div key={legend.label}>
-              <div className={classNames(legend.style, styles.legendBar)} />
+              <div className={classNames(barStyles[legend.style], styles.legendBar)} />
               <p>{t(`legend.${legend.label}`)}</p>
             </div>
           ))}

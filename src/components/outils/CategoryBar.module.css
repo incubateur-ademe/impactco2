@@ -1,0 +1,88 @@
+.fullBar {
+  height: 1rem;
+  display: flex;
+  overflow: hidden;
+  min-width: 1rem;
+}
+
+.two {
+  min-width: 0.625rem;
+}
+
+.smallSeparator,
+.barSeparator {
+  position: absolute;
+  width: 0.5rem;
+  height: 100%;
+  background-color: transparent;
+  left: 0;
+
+  svg {
+    height: 200%;
+    transform: translate(-50%, -25%);
+    background-color: transparent;
+    color: var(--neutral-00);
+  }
+}
+
+.smallSeparator {
+  width: 0.125rem;
+  background-color: var(--primary-10);
+  height: calc(100% + 4px);
+  transform: translateY(-2px);
+}
+
+.stripped,
+.plain,
+.gray {
+  --border-radius-size: 1rem;
+  position: relative;
+  border-top: 2px solid var(--primary-60);
+  border-bottom: 2px solid var(--primary-60);
+  height: 100%;
+  display: inline-block;
+}
+.stripped {
+  background-color: var(--primary-50);
+  border-left: none;
+  background-image:
+    linear-gradient(90deg, rgba(53, 160, 153, 0) 0%, var(--primary-50) 100%),
+    radial-gradient(var(--primary-10) 1px, transparent 1px), radial-gradient(var(--primary-10) 1px, transparent 1px);
+  background-position:
+    0 0,
+    0 -2px,
+    -4px 2px;
+  background-size:
+    100% 100%,
+    8px 8px,
+    8px 8px;
+}
+
+.first {
+  border-top-left-radius: var(--border-radius-size);
+  border-bottom-left-radius: var(--border-radius-size);
+  border-left: 2px solid var(--primary-60);
+}
+
+.last {
+  border-top-right-radius: var(--border-radius-size);
+  border-bottom-right-radius: var(--border-radius-size);
+  border-right: 2px solid var(--primary-60);
+}
+
+.plain {
+  background-color: var(--primary-40);
+}
+
+.gray {
+  background-color: #9ec9c8;
+}
+
+.small {
+  min-width: 0.25rem;
+  --border-radius-size: 0.25rem;
+}
+
+.small.withSeparator {
+  min-width: 0.375rem;
+}
