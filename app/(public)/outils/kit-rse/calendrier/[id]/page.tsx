@@ -27,7 +27,7 @@ export async function generateMetadata(props: Props, parent: ResolvingMetadata):
       openGraph: {
         creators: 'ADEME',
         images: event.metaImage
-          ? `https://${process.env.NEXT_PUBLIC_S3_BUCKET_NAME}.s3.fr-par.scw.cloud/${event.metaImage}.png`
+          ? `https://${process.env.NEXT_PUBLIC_S3_BUCKET_NAME}.s3.fr-par.scw.cloud/${event.metaImage}`
           : 'meta/kit-rse.webp',
       },
     }
