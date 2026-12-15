@@ -270,11 +270,6 @@ const sizes: Record<string, Record<string, string>> = {
     en: 'Medium',
     es: 'Mediana',
   },
-  berline: {
-    fr: 'Berline',
-    en: 'Sedan',
-    es: 'Berlina',
-  },
   grandeberline: {
     fr: 'SUV',
     en: 'SUV',

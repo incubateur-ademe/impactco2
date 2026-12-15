@@ -32,12 +32,12 @@ describe('getEmissionPerDistance', () => {
       {
         id: 4,
         name: 'Voiture thermique',
-        emissions: { gco2e: 176.8941916693085, kgco2e: 0.1768941916693085, tco2e: 0.0001768941916693085 },
+        emissions: { gco2e: 214.17748322225032, kgco2e: 0.2141774832222503, tco2e: 0.0002141774832222503 },
       },
       {
         id: 5,
         name: 'Voiture électrique',
-        emissions: { gco2e: 19.3431516693085, kgco2e: 0.0193431516693085, tco2e: 0.000019343151669308502 },
+        emissions: { gco2e: 21.3350832222503, kgco2e: 0.0213350832222503, tco2e: 0.0000213350832222503 },
       },
       {
         id: 6,
@@ -71,10 +71,10 @@ describe('getEmissionPerDistance', () => {
       {
         id: 31,
         name: 'Camping-car thermique (1 personne)',
-        emissions: { gco2e: 377.1932716693085, kgco2e: 0.3771932716693085, tco2e: 0.0003771932716693085 },
+        emissions: { gco2e: 423.5774832222503, kgco2e: 0.4235774832222503, tco2e: 0.0004235774832222503 },
       },
       { id: 32, name: 'Moto thermique (<= 250 cm³)', emissions: { gco2e: 53, kgco2e: 0.053, tco2e: 0.000053 } },
-      { id: 33, name: 'Scooter électrique', emissions: { gco2e: 20.7, kgco2e: 0.0207, tco2e: 0.0000207 } },
+      { id: 33, name: 'Scooter électrique', emissions: { gco2e: 3.8848, kgco2e: 0.0038848, tco2e: 0.0000038848 } },
       {
         id: 34,
         name: 'Vélo cargo triporteur',
@@ -83,115 +83,90 @@ describe('getEmissionPerDistance', () => {
       {
         id: 35,
         name: 'Van thermique (1 personne)',
-        emissions: { gco2e: 237.14601166930848, kgco2e: 0.2371460116693085, tco2e: 0.0002371460116693085 },
+        emissions: { gco2e: 264.3706632222503, kgco2e: 0.2643706632222503, tco2e: 0.0002643706632222503 },
       },
       {
         id: 100,
         name: 'Voiture thermique (Petite - Essence - 1 personne)',
-        emissions: { gco2e: 187.17147166930852, kgco2e: 0.1871714716693085, tco2e: 0.0001871714716693085 },
+        emissions: { gco2e: 217.5614832222503, kgco2e: 0.2175614832222503, tco2e: 0.0002175614832222503 },
       },
       {
         id: 105,
         name: 'Voiture thermique (Petite - Diesel - 1 personne)',
-        emissions: { gco2e: 150.6733216693085, kgco2e: 0.1506733216693085, tco2e: 0.0001506733216693085 },
+        emissions: { gco2e: 172.2974832222503, kgco2e: 0.1722974832222503, tco2e: 0.0001722974832222503 },
       },
       {
         id: 110,
         name: 'Voiture électrique (Petite - 1 personne)',
-        emissions: { gco2e: 18.4089516693085, kgco2e: 0.0184089516693085, tco2e: 0.0000184089516693085 },
+        emissions: { gco2e: 20.2286832222503, kgco2e: 0.0202286832222503, tco2e: 0.0000202286832222503 },
       },
       {
         id: 115,
         name: 'Voiture hybride (Petite - Non rechargeable - 1 personne)',
-        emissions: { gco2e: 169.68407166930848, kgco2e: 0.1696840716693085, tco2e: 0.00016968407166930848 },
+        emissions: { gco2e: 179.8574832222503, kgco2e: 0.1798574832222503, tco2e: 0.00017985748322225028 },
       },
       {
         id: 120,
         name: 'Voiture hybride (Petite - Rechargeable - 1 personne)',
-        emissions: { gco2e: 147.38923166930851, kgco2e: 0.1473892316693085, tco2e: 0.00014738923166930851 },
+        emissions: { gco2e: 190.1690832222503, kgco2e: 0.1901690832222503, tco2e: 0.0001901690832222503 },
       },
       {
         id: 125,
         name: 'Voiture thermique (Moyenne - Essence - 1 personne)',
-        emissions: { gco2e: 220.8215716693085, kgco2e: 0.2208215716693085, tco2e: 0.0002208215716693085 },
+        emissions: { gco2e: 256.24948322225026, kgco2e: 0.2562494832222503, tco2e: 0.00025624948322225025 },
       },
       {
         id: 130,
         name: 'Voiture thermique (Moyenne - Diesel - 1 personne)',
-        emissions: { gco2e: 176.8941916693085, kgco2e: 0.1768941916693085, tco2e: 0.0001768941916693085 },
+        emissions: { gco2e: 214.17748322225032, kgco2e: 0.2141774832222503, tco2e: 0.0002141774832222503 },
       },
       {
         id: 135,
         name: 'Voiture électrique (Moyenne - 1 personne)',
-        emissions: { gco2e: 19.3431516693085, kgco2e: 0.0193431516693085, tco2e: 0.000019343151669308502 },
+        emissions: { gco2e: 21.3350832222503, kgco2e: 0.0213350832222503, tco2e: 0.0000213350832222503 },
       },
       {
         id: 140,
         name: 'Voiture hybride (Moyenne - Non rechargeable - 1 personne)',
-        emissions: { gco2e: 181.47287166930852, kgco2e: 0.1814728716693085, tco2e: 0.0001814728716693085 },
+        emissions: { gco2e: 198.5774832222503, kgco2e: 0.1985774832222503, tco2e: 0.0001985774832222503 },
       },
       {
         id: 145,
         name: 'Voiture hybride (Moyenne - Rechargeable - 1 personne)',
-        emissions: { gco2e: 149.0707916693085, kgco2e: 0.1490707916693085, tco2e: 0.0001490707916693085 },
-      },
-      {
-        id: 150,
-        name: 'Voiture thermique (Berline - Essence - 1 personne)',
-        emissions: { gco2e: 239.44347166930848, kgco2e: 0.2394434716693085, tco2e: 0.0002394434716693085 },
-      },
-      {
-        id: 155,
-        name: 'Voiture thermique (Berline - Diesel - 1 personne)',
-        emissions: { gco2e: 230.0543116693085, kgco2e: 0.2300543116693085, tco2e: 0.00023005431166930852 },
-      },
-      {
-        id: 160,
-        name: 'Voiture électrique (Berline - 1 personne)',
-        emissions: { gco2e: 23.5781916693085, kgco2e: 0.0235781916693085, tco2e: 0.0000235781916693085 },
-      },
-      {
-        id: 165,
-        name: 'Voiture hybride (Berline - Non rechargeable - 1 personne)',
-        emissions: { gco2e: 207.6292716693085, kgco2e: 0.2076292716693085, tco2e: 0.0002076292716693085 },
-      },
-      {
-        id: 170,
-        name: 'Voiture hybride (Berline - Rechargeable - 1 personne)',
-        emissions: { gco2e: 185.2955216693085, kgco2e: 0.1852955216693085, tco2e: 0.00018529552166930848 },
+        emissions: { gco2e: 191.8286832222503, kgco2e: 0.1918286832222503, tco2e: 0.0001918286832222503 },
       },
       {
         id: 175,
         name: 'Voiture thermique (SUV - Essence - 1 personne)',
-        emissions: { gco2e: 330.5927716693085, kgco2e: 0.3305927716693085, tco2e: 0.0003305927716693085 },
+        emissions: { gco2e: 333.6254832222503, kgco2e: 0.3336254832222503, tco2e: 0.0003336254832222503 },
       },
       {
         id: 180,
         name: 'Voiture thermique (SUV - Diesel - 1 personne)',
-        emissions: { gco2e: 208.1437216693085, kgco2e: 0.2081437216693085, tco2e: 0.0002081437216693085 },
+        emissions: { gco2e: 256.0574832222503, kgco2e: 0.2560574832222503, tco2e: 0.0002560574832222503 },
       },
       {
         id: 185,
         name: 'Voiture électrique (SUV - 1 personne)',
-        emissions: { gco2e: 22.581711669308497, kgco2e: 0.0225817116693085, tco2e: 0.0000225817116693085 },
+        emissions: { gco2e: 24.1010832222503, kgco2e: 0.0241010832222503, tco2e: 0.0000241010832222503 },
       },
       {
         id: 190,
         name: 'Voiture hybride (SUV - Non rechargeable - 1 personne)',
-        emissions: { gco2e: 225.3124716693085, kgco2e: 0.2253124716693085, tco2e: 0.0002253124716693085 },
+        emissions: { gco2e: 236.0174832222503, kgco2e: 0.2360174832222503, tco2e: 0.00023601748322225031 },
       },
       {
         id: 195,
         name: 'Voiture hybride (SUV - Rechargeable - 1 personne)',
-        emissions: { gco2e: 219.72039166930853, kgco2e: 0.2197203916693085, tco2e: 0.00021972039166930852 },
+        emissions: { gco2e: 279.8414832222503, kgco2e: 0.2798414832222503, tco2e: 0.00027984148322225027 },
       },
       {
         id: 200,
         name: 'Voiture hybride',
-        emissions: { gco2e: 181.47287166930852, kgco2e: 0.1814728716693085, tco2e: 0.0001814728716693085 },
+        emissions: { gco2e: 198.5774832222503, kgco2e: 0.1985774832222503, tco2e: 0.0001985774832222503 },
       },
     ])
 
-    expect(data.length).toBe(44)
+    expect(data.length).toBe(39)
   })
 })

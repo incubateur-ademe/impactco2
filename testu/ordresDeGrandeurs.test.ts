@@ -134,25 +134,19 @@ describe('ordresDeGrandeurs transport', () => {
       expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-compact-essence'))
       expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-compact-diesel'))
 
-      expect(getPerKm('voiture-berline-electrique')).toBeLessThan(getPerKm('voiture-berline-essence'))
-      expect(getPerKm('voiture-berline-electrique')).toBeLessThan(getPerKm('voiture-berline-diesel'))
-
       expect(getPerKm('voiture-grandeberline-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-essence'))
       expect(getPerKm('voiture-grandeberline-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-diesel'))
     })
 
-    it('Pour un meme moteur: petite < moyenne < berline < SUV', () => {
+    it('Pour un meme moteur: petite < moyenne < SUV', () => {
       expect(getPerKm('voiture-citadine-essence')).toBeLessThan(getPerKm('voiture-compact-essence'))
-      expect(getPerKm('voiture-compact-essence')).toBeLessThan(getPerKm('voiture-berline-essence'))
-      expect(getPerKm('voiture-berline-essence')).toBeLessThan(getPerKm('voiture-grandeberline-essence'))
+      expect(getPerKm('voiture-compact-essence')).toBeLessThan(getPerKm('voiture-grandeberline-essence'))
 
       expect(getPerKm('voiture-citadine-diesel')).toBeLessThan(getPerKm('voiture-compact-diesel'))
       expect(getPerKm('voiture-compact-diesel')).toBeLessThan(getPerKm('voiture-grandeberline-diesel'))
-      expect(getPerKm('voiture-grandeberline-diesel')).toBeLessThan(getPerKm('voiture-berline-diesel'))
 
       expect(getPerKm('voiture-citadine-electrique')).toBeLessThan(getPerKm('voiture-compact-electrique'))
-      expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-berline-electrique'))
-      expect(getPerKm('voiture-berline-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-electrique'))
+      expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-electrique'))
     })
   })
 
