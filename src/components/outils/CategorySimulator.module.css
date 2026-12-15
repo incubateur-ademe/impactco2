@@ -39,6 +39,10 @@
     .data,
     .perPerson {
       color: var(--primary-70);
+
+      svg {
+        color: var(--primary-10);
+      }
     }
   }
 
@@ -75,45 +79,6 @@
   display: flex;
   gap: 0.5rem;
   align-items: center;
-}
-
-.fullBar {
-  height: 1rem;
-  border-radius: 1rem;
-  border: 2px solid var(--primary-60);
-  overflow: hidden;
-  display: flex;
-  background-color: var(--primary-40);
-
-  > div:not(:last-child) {
-    border-right: 2px solid var(--primary-60);
-  }
-}
-
-.stripped,
-.plain,
-.gray {
-  height: 100%;
-  display: inline-block;
-}
-
-.plain {
-  flex: 1;
-  background-color: var(--primary-40);
-}
-
-.stripped {
-  background-image: repeating-linear-gradient(
-    -45deg,
-    var(--neutral-00),
-    var(--neutral-00) 2px,
-    var(--primary-20) 2px,
-    var(--primary-20) 4px
-  );
-}
-
-.gray {
-  background-color: #9ec9c8;
 }
 
 .value {
@@ -176,8 +141,8 @@
   border-radius: 1rem;
   border: 2px solid var(--primary-60);
   margin-right: 0.5rem;
-  width: 1.5rem;
-  max-width: 1.5rem;
+  width: 1.75rem;
+  max-width: 1.75rem;
 }
 
 .carpool {
