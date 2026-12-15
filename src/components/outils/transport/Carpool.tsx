@@ -51,7 +51,6 @@ const Carpool = ({
                 <>
                   <option value='citadine'>{t('voiture.citadine')}</option>
                   <option value='compact'>{t('voiture.compact')}</option>
-                  <option value='berline'>{t('voiture.berline')}</option>
                   <option value='grandeberline'>{t('voiture.grandeberline')}</option>
                 </>
               ) : (

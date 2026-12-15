@@ -19,7 +19,7 @@ export const casPratiques = [
   {
     slug: 'voiture-lille-nimes',
     category: 13,
-    total: 428.35681654772566,
+    total: 481.1379734242751,
   },
   {
     unit: 'an',
@@ -80,7 +80,7 @@ export const casPratiques = [
     synonyms: ['voyage', 'parcourir'],
     slug: 'terre-voiture',
     category: 13,
-    total: 12113.391040685385,
+    total: 15280.519328890012,
     sources: [
       {
         label: 'Base Empreinte ADEME',
