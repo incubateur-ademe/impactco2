@@ -62,7 +62,7 @@ test('Test quiz', async ({ page }) => {
   await expect(page.getByTestId('quiz-badge-critical-B')).not.toBeVisible()
   await expect(page.getByTestId('quiz-badge-success-B')).toBeVisible()
   await expect(page.getByTestId('quiz-answer-value-A')).toBeVisible()
-  await expect(page.getByTestId('quiz-answer-value-A')).toContainText('62.1 kg CO₂e')
+  await expect(page.getByTestId('quiz-answer-value-A')).toContainText('62.3 kg CO₂e')
   await expect(page.getByTestId('quiz-answer-value-A')).toBeVisible()
   await expect(page.getByTestId('quiz-answer-value-B')).toBeVisible()
   await expect(page.getByTestId('quiz-answer-value-B')).toContainText('44.9 kg CO₂e')

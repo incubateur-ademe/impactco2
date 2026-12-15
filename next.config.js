@@ -88,12 +88,14 @@ const serverActionsAllowedOrigins = (() => {
 })()
 
 const nextConfig = {
+  agentRules: false,
   transpilePackages: ['@tanstack/react-query', '@tanstack/query-core'],
   reactStrictMode: true,
   images: {
     remotePatterns: [images, new URL(`https://${process.env.NEXT_PUBLIC_S3_BUCKET_NAME}.s3.fr-par.scw.cloud/**`)],
   },
   experimental: {
+    agentUpgrade: false,
     cpus: process.env.CPUS ? parseInt(process.env.CPUS, 10) : undefined,
     serverActions: {
       allowedOrigins: serverActionsAllowedOrigins,
