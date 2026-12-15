@@ -8,7 +8,7 @@
     "exemple": "Par exemple :",
     "Questions générales": "Questions générales",
     "Comprendre le calcul": "Comprendre le calcul",
-    "C'est étonnant !": "C'est étonnant !",
+    "C'est étonnant !": "C'est étonnant !",
     "Idées pour agir": "Idées pour agir",
     "À propos des outils": "À propos des outils",
     "Transport": {
@@ -54,6 +54,9 @@
     "noResultAdditionalInfo": "Nous essayons d’apporter des réponses aux questions les plus fréquentes mais il se peut que nous n’ayons pas envisagé tous les cas de figure. Si vous pensez que votre question peut également aider d’autres utilisateurs dans leur démarche, n’hésitez pas à <contact>nous contacter</contact> pour nous en faire part."
   },
   "quiz": {
+    "actions": "RÉDUIRE MON IMPACT CARBONE",
+    "hideAll-actions": "Replier la liste des actions",
+    "displayAll-actions": "Afficher toutes les actions",
     "infography": "REVOIR LES ORDRES DE GRANDEURS",
     "hideAll": "Replier la liste des ordres de grandeur",
     "displayAll": "Afficher tous les ordres de grandeur",
@@ -62,19 +65,19 @@
     "title": "D’après vous, qu’est-ce qui a <important>le moins</important> d’impact sur le climat ?",
     "tag": "Choisissez votre réponse ci-dessous :",
     "ou": "ou",
-    "correct": "<important>Bien joué !</important> C’est exactement ça !",
+    "correct": "<important>Bien joué !</important> C’est exactement ça !",
     "missed": "<important>Raté...</important> C’était la réponse",
     "more": "Lire la suite",
     "less": "Réduire",
     "next": "Question suivante",
     "result": "Voir le score",
-    "finished": "C'est terminé !",
-    "score": "Vous avez obtenu <important>{score} / 10</important> {score, plural, =1 {bonne réponse} other {bonnes réponses}} !",
+    "finished": "C'est terminé !",
+    "score": "Vous avez obtenu <important>{score} / 10</important> {score, plural, =1 {bonne réponse} other {bonnes réponses}} !",
     "restart": "Recommencer",
     "read-more": "POUR ALLER PLUS LOIN",
     "boeuf-tgv": {
       "line-1": "Pour faire de longues distances, le TGV émet beaucoup moins de gaz à effet de serre que la voiture à moteur thermique ou l’avion. Par personne et par kilomètre, <important>le train pollue 8 fois moins que la voiture et 14 fois moins que l’avion.</important>",
-      "line-2": "La consommation de bœuf a un fort impact sur le climat. En effet, les émissions de gaz à effet de serre liées à un repas avec du bœuf correspondent aux émissions de 14 repas végétariens !"
+      "line-2": "La consommation de bœuf a un fort impact sur le climat. En effet, les émissions de gaz à effet de serre liées à un repas avec du bœuf correspondent aux émissions de 14 repas végétariens !"
     },
     "tablette-chaussures": {
       "line-1": "Le cycle de vie d’une tablette (de sa fabrication à sa fin de vie) génère <important>4x plus d’impacts</important> que celui d’une paire de chaussures en cuir.",
@@ -147,6 +150,7 @@
     "comparison": "Changer le mode de transport comparé",
     "understand": "Comprendre les données",
     "faq": "Questions fréquentes",
+    "actions": "Réduire mon impact carbone",
     "download": "Télécharger",
     "alimentationCategoryIntegrate": {
       "title": "Liste à afficher par défaut",
@@ -243,7 +247,7 @@
       "pasting": {
         "details-1": "<b>Vous n’avez plus qu’à ajouter ce bout de code dans votre interface d’édition de site web</b>, ",
         "details-2": "Si vous n’avez pas accès à l’interface d’édition de votre site, ou si vous rencontrez des difficultés, nous vous conseillons d’envoyer le bout de code aux personnes en charge de l’administration de votre site web.",
-        "thanks-title": "Une fois l’outil intégré, écrivez-nous ! ",
+        "thanks-title": "Une fois l’outil intégré, écrivez-nous ! ",
         "thanks": "Nous pourrons ainsi ajouter votre logo et un lien vers votre site dans notre <link>galerie des exemples</link>.",
         "write": "nous écrire"
       }
@@ -325,7 +329,7 @@
     "backToResults": "Revenir aux résultats"
   },
   "transport": {
-    "sorry": "Désolé !",
+    "sorry": "Désolé !",
     "notFound": "L’itinéraire demandé n’est pas compatible avec ce mode de transport",
     "otherComparison": "Voir une autre comparaison",
     "modify": "Modifier",
@@ -379,6 +383,7 @@
     "title": "Découvrez l’impact carbone des fruits et légumes de saison pour ce mois"
   },
   "category-simulator": {
+    "perPerson": { "small": "p.", "medium": "pers.", "large": "personne" },
     "person": "personne[s]",
     "personShort": "pers.",
     "in": "dans le",
@@ -451,6 +456,8 @@
       "max": "équivalents déjà sélectionnés",
       "equivalents-group": "Équivalents de la catégorie",
       "subCategory": {
+        "van": "Nombre de personnes dans le van",
+        "campingcar": "Nombre de personnes dans le camping-car",
         "1person": "1 personne dans la voiture",
         "2persons": "2 personnes dans la voiture",
         "3persons": "3 personnes dans la voiture",
@@ -521,8 +528,8 @@
     "SD": "Basse déf",
     "HD": "Haute déf",
     "ultra HD": "4K",
-    "fixe FR": "Wifi",
-    "mobile FR": "4G",
+    "fixe": "Wifi",
+    "mobile": "4G",
     "construction": {
       "smartphone": "Construction d'un smartphone",
       "television": "Construction d'une télévision",
@@ -530,7 +537,7 @@
     }
   },
   "osez-changer": {
-    "title": "Comptez vos chaussures !",
+    "title": "Comptez vos chaussures !",
     "description": "En moyenne, les Français n’utilisent qu’un tiers des chaussures qu’ils possèdent. Et si on désencombrait les placards ?",
     "paire": "paire[s]",
     "new-paire": "paire[s] de chaussures neuves",
@@ -627,7 +634,7 @@
         "livraisondomicile30kg": "Pour un colis de 30kg.",
         "voiturefrancaisejour": "Moyenne des émissions annuelles des voitures particulières thermiques de 2013 à 2024 (70,7 Mt CO2 e) rapportée à la journée.",
         "voiturefrancaisean": "Moyenne des émissions annuelles des voitures particulières thermiques de 2013 à 2024.",
-        "populationfrancaise": "Estimation des gaz à effet de serre associés au mode de vie moyen de la population française, dont l’empreinte carbone est estimée à 9,1 T CO2 e. La population française est estimée à 68 606 000 habitants en 2025.",
+        "populationfrancaise": "Estimation des gaz à effet de serre associés au mode de vie moyen de la population française, dont l’empreinte carbone est estimée à 8,2 T CO2 e. La population française est estimée à 68 606 000 habitants en 2025.",
         "parcbovin": "Émissions inventoriées en 2024.",
         "chauffageenfrance": "Moyenne des émissions annuelles liées au chauffage, eau chaude sanitaire et cuisson de 2013 à 2024 (43,32  Mt CO2 e).",
         "numeriqueenfrance": "Émissions en 2022 liées à la fabrication, à la distribution, à l’utilisation et à la fin de vie des appareils.",
@@ -694,7 +701,7 @@
         "tgv-paris-berlin": "Sont incluses les émissions directes, la construction des véhicules (fabrication, maintenance et fin de vie) et la production et distribution de carburant et d'électricité. La construction des infrastructures (routes, rails, aéroports...) n'est pas incluse.",
         "tgv-paris-marseille": "Sont incluses les émissions directes, la construction des véhicules (fabrication, maintenance et fin de vie) et la production et distribution de carburant et d'électricité. La construction des infrastructures (routes, rails, aéroports...) n'est pas incluse.",
         "voiture-lille-nimes": "Sont incluses les émissions directes, la construction des véhicules (fabrication, maintenance et fin de vie) et la production et distribution de carburant et d'électricité. La construction des infrastructures (routes, rails, aéroports...) n'est pas incluse.",
-        "francais": "Les Français émettent en moyenne 9,1 tonnes de CO₂e par an. Cette moyenne varie beaucoup selon les modes de vie, l’utilisation ou non de la voiture, les achats et la consommation, l’habitation en maison ou en appartement, le mode de chauffage, l’alimentation, etc.",
+        "francais": "Les Français émettent en moyenne 8,2 tonnes de CO₂e par an. Cette moyenne varie beaucoup selon les modes de vie, l’utilisation ou non de la voiture, les achats et la consommation, l’habitation en maison ou en appartement, le mode de chauffage, l’alimentation, etc.",
         "game-of-thrones": "Un épisode de Game of Thrones dure en moyenne 1 h. La donnée est calculée sur une heure de streaming en haute définition, sur une télévision, en connexion Wi-Fi.",
         "friends": "L’intégrale de Friends est composée de 236 épisodes d'environ 20 min. La donnée est calculée sur une heure de streaming en haute définition, sur une télévision, en connexion Wi-Fi."
       }
@@ -788,32 +795,10 @@
     "requete": "requête"
   },
   "ressources": {
-    "fast-fashion": "Tout comprendre : les impacts de la mode et de la fast-fashion",
-    "tri": "Faire le tri dans ses placards pour gagner de la place chez soi",
-    "questions": "Se poser les bonnes questions avant d’acheter : en ai-je vraiment besoin ?",
-    "deuxieme-vie": "Donner une seconde vie aux vêtements et chaussures non utilisées",
     "ngc": "Estimer son empreinte carbone de consommation",
     "lvao": "Prolonger la vie de ses objets",
-    "agir-tt": "Le télétravail, ça change quoi pour la planète ?",
-    "agir-alimentation": "Tout comprendre : une alimentation plus durable",
-    "agir-livraison": "S’informer pour consommer autrement",
-    "epargnonsnosressources": "Évaluer votre besoin réel avant d’acheter",
-    "gagner-place": "Gagner de la place chez soi ?",
-    "alimentation-responsable": "S’informer pour une alimentation plus responsable",
-    "gestes": "S’informer sur les gestes du quotidien",
-    "mode": "S’informer sur la mode responsable",
-    "numerique-responsable": "S’informer sur le numérique responsable",
-    "sobriete": "Comment adopter la sobriété numérique ?",
-    "habitation": "S’informer pour une habitation plus responsable",
-    "calendar": "Calendrier des fruits et légumes de saison",
-    "leger": "Comment télétravailler léger ?",
-    "ecoresponsable": "Écoresponsable au bureau",
-    "ico2-transport": "Calculer l'impact carbone de vos trajets",
     "ico2-fruitsetlegumes": "Découvrir les fruits et légumes de saison et leur impact",
-    "ico2-repas": "Comparer l'impact carbone des repas",
-    "ico2-fiches-alimentation": "Télécharger les fiches d’Impact Alimentation",
-    "fiches": "Télécharger les fiches du quiz à imprimer",
-    "commerce": "Voir l’impact environnemental du commerce en ligne"
+    "fiches": "Télécharger les fiches du quiz à imprimer"
   },
   "alimentation": {
     "title": "Découvrir <important>l’impact carbone pour 1 kg d'aliments</important> présentés par...",
@@ -893,5 +878,20 @@
     "Manque de clarté": "Les informations ne sont pas claires",
     "Echec de recherche": "Je n’ai pas trouvé ce que je cherchais",
     "Désintérêt": "Ça ne m’intéresse pas"
+  },
+  "actions": {
+    "title": "Réduire mon impact carbone",
+    "subtitle": "Connaissez-vous ces actions pour réduire votre empreinte carbone ?",
+    "tons": "Tonnes de CO2e / an",
+    "description": "C’est l’empreinte carbone  moyenne d’un citoyen français (SDES)",
+    "you": "Et vous ?",
+    "calculate": "Avez-vous déjà calculé votre empreinte carbone annuelle ?",
+    "test": "Faites le test",
+    "understanding": "Je comprends l'enjeu",
+    "act": "J’agis",
+    "benefits": "J’y gagne",
+    "also": "À découvrir aussi",
+    "hide": "Replier",
+    "seeSolution": "Voir la solution"
   }
 }

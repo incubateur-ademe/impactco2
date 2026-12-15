@@ -4,6 +4,7 @@
   border-radius: 0.5rem;
   padding: 0 0.5rem;
   width: fit-content;
+  white-space: nowrap;
 }
 
 .gUnit {
@@ -27,6 +28,7 @@
   border-radius: 0.25rem;
   padding: 0 0.25rem;
   width: fit-content;
+  white-space: nowrap;
 }
 
 .gUnitSecondary {

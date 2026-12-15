@@ -57,6 +57,10 @@
   --warning-60: #8a5300;
   --warning-70: #713d00;
   --warning-80: #331c00;
+
+  --action-blue: #ebf5f8;
+  --action-pink: #fde9ff;
+  --action-yellow: #faf3ce;
 }
 
 .night {
@@ -118,4 +122,8 @@
   --warning-60: #d39210;
   --warning-70: #f0af2d;
   --warning-80: #fbda98;
+
+  --action-blue: #123843;
+  --action-pink: #39133c;
+  --action-yellow: #453514;
 }

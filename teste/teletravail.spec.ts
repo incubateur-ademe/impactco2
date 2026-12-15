@@ -11,7 +11,7 @@ test("Recherche de la ville de départ et d'arrivée", async ({ page }) => {
   })
 
   await test.step('On clique sur le champ de départ, on entre 3 lettres', async () => {
-    await page.getByLabel('Lieu de domicile').click({ force: true })
+    await page.getByLabel('Lieu de domicile').click({ force: true, timeout: 10000 })
     await page.keyboard.type('n')
     await page.keyboard.type('a')
     await page.keyboard.type('n')
@@ -46,8 +46,8 @@ test("Recherche de la ville de départ et d'arrivée", async ({ page }) => {
     await angers.click()
   })
 
-  await expect(page.getByTestId('teletravail-generated-value')).toHaveText('4,765')
-  await expect(page.getByTestId('etiquette-value').first()).toHaveText('893 kg CO₂e')
+  await expect(page.getByTestId('teletravail-generated-value')).toHaveText('7,624')
+  await expect(page.getByTestId('etiquette-value').first()).toHaveText('1.43 t CO₂e')
 
   await page.getByTestId('text-select-mode').selectOption('tramway')
   await expect(page.getByTestId('teletravail-generated-value')).toHaveText('144')
@@ -56,14 +56,14 @@ test("Recherche de la ville de départ et d'arrivée", async ({ page }) => {
   await expect(page.getByTestId('input-teletravail-value')).toHaveValue('1')
   await expect(page.getByTestId('teletravail-generated-value')).toHaveText('71.8')
   await expect(page.getByTestId('teletravail-saved-value')).toHaveText('26.9')
-  await expect(page.getByTestId('teletravail-saved-percent')).toHaveText('0.3')
+  await expect(page.getByTestId('teletravail-saved-percent')).toHaveText('0.33')
   await expect(page.getByTestId('etiquette-value').first()).toHaveText('26.9 kg CO₂e')
 
   await page.getByTestId('input-teletravail-value').fill('4')
   await expect(page.getByTestId('input-presentiel-value')).toHaveValue('2')
   await expect(page.getByTestId('teletravail-generated-value')).toHaveText('71.8')
   await expect(page.getByTestId('teletravail-saved-value')).toHaveText('108')
-  await expect(page.getByTestId('teletravail-saved-percent')).toHaveText('1.18')
+  await expect(page.getByTestId('teletravail-saved-percent')).toHaveText('1.31')
   await expect(page.getByTestId('etiquette-value').first()).toHaveText('108 kg CO₂e')
 
   await page.getByTestId('header-share-button').click()
@@ -84,7 +84,7 @@ test('Teletravail default values', async ({ page }) => {
   )
   await expect(page.getByTestId('teletravail-generated-value')).toHaveText('71.8', { timeout: 10000 })
   await expect(page.getByTestId('teletravail-saved-value')).toHaveText('108')
-  await expect(page.getByTestId('teletravail-saved-percent')).toHaveText('1.18')
+  await expect(page.getByTestId('teletravail-saved-percent')).toHaveText('1.31')
   await expect(page.getByTestId('etiquette-value').first()).toHaveText('108 kg CO₂e')
 })
 

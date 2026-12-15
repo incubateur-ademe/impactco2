@@ -9,6 +9,7 @@ import { tools } from 'components/cards/tools'
 import Block from 'components/layout/Block'
 import Etiquette from '../etiquettes/Etiquette'
 import Equivalent from './Equivalent'
+import Actions from './actions/Actions'
 import ImageInfography from './infographies/ImageInfography'
 import Infography from './infographies/Infography'
 import { imageInfographies, infographies } from './infographies/list'
@@ -35,6 +36,7 @@ const EquivalentPage = ({
   const images = useMemo(() => imageInfographies[equivalent.slug], [equivalent])
 
   const sources = equivalent.sources || category.sources
+  const tracking = getName('fr', equivalent)
   return (
     <>
       <Breadcrumbs
@@ -51,10 +53,13 @@ const EquivalentPage = ({
         title={getName('fr', equivalent, equivalent.category === 8)}
         as='h1'
         description="Détail de l'impact carbone">
-        <Equivalent category={category} equivalent={equivalent} simulator={simulator} />
+        <Equivalent category={category} equivalent={equivalent} simulator={simulator} tracking={tracking} />
         {sources && sources.length > 0 && (
           <Sources className={styles.sources} sources={sources} tracking={category.name} />
         )}
+      </Block>
+      <Block>
+        <Actions tracking={tracking} category={category.name} equivalent={equivalent.slug} />
       </Block>
       {equivalentsInfography && (
         <Block title='Infographie' description='Une image vaut mieux que mille mots' id='infographie'>

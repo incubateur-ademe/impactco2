@@ -54,6 +54,9 @@
     "noResultAdditionalInfo": "Intentamos proporcionar respuestas a las preguntas más frecuentes, pero es posible que no hayamos considerado todos los casos posibles. Si crees que tu pregunta también puede ayudar a otros usuarios en su proceso, no dudes en <contact>contactarnos</contact> para hacérnoslo saber."
   },
   "quiz": {
+    "actions": "",
+    "hideAll-actions": "",
+    "displayAll-actions": "",
     "infography": "REVISA LOS ÓRDENES DE MAGNITUD",
     "hideAll": "Ocultar la lista de magnitudes",
     "displayAll": "Mostrar todas las magnitudes",
@@ -147,6 +150,7 @@
     "comparison": "Cambiar el modo de transporte comparado",
     "understand": "Entender los datos",
     "faq": "Preguntas frecuentes",
+    "actions": "",
     "download": "Descargar",
     "alimentationCategoryIntegrate": {
       "title": "Lista para mostrar por defecto",
@@ -379,6 +383,7 @@
     "title": "Descubre el impacto de carbono de las frutas y verduras de temporada para este mes"
   },
   "category-simulator": {
+    "perPerson": { "small": "p.", "medium": "pers.", "large": "persona" },
     "person": "persona[s]",
     "personShort": "pers.",
     "in": "en",
@@ -451,6 +456,8 @@
       "max": "equivalentes ya seleccionados",
       "equivalents-group": "Equivalentes de la categoría",
       "subCategory": {
+        "van": "Número de personas en la furgoneta",
+        "campingcar": "Número de personas en la autocaravana",
         "1person": "1 persona en el coche",
         "2persons": "2 personas en el coche",
         "3persons": "3 personas en el coche",
@@ -521,8 +528,8 @@
     "SD": "Baja definición",
     "HD": "Alta definición",
     "ultra HD": "4K",
-    "fixe FR": "Wifi",
-    "mobile FR": "4G",
+    "fixe": "Wifi",
+    "mobile": "4G",
     "construction": {
       "smartphone": "Construcción de un smartphone",
       "television": "Construcción de una televisión",
@@ -627,7 +634,7 @@
         "livraisondomicile30kg": "Para un paquete de 30kg.",
         "voiturefrancaisejour": "Promedio de emisiones anuales de automóviles particulares térmicos de 2013 a 2024 (70,7 Mt CO2 e) reportado por día.",
         "voiturefrancaisean": "Promedio de emisiones de automóviles particulares en circulación de 2013 a 2024.",
-        "populationfrancaise": "Estimación de gases de efecto invernadero asociados al estilo de vida promedio de la población francesa, cuya huella de carbono se estima en 9,1 T CO2 e. La población francesa se estima en 68.606.000 habitantes en 2025.",
+        "populationfrancaise": "Estimación de gases de efecto invernadero asociados al estilo de vida promedio de la población francesa, cuya huella de carbono se estima en 8,2 T CO2 e. La población francesa se estima en 68.606.000 habitantes en 2025.",
         "parcbovin": "Emisiones inventariadas en 2024.",
         "chauffageenfrance": "Emisiones medias anuales vinculadas a la calefacción, el agua caliente sanitaria y la cocina de 2013 a 2024 (43,32 Mt CO2 e).",
         "numeriqueenfrance": "Emisiones en 2022 vinculadas a la fabricación, la distribución, el uso y el fin de vida de los dispositivos.",
@@ -694,7 +701,7 @@
         "tgv-paris-berlin": "Se incluyen las emisiones directas, la construcción de vehículos (fabricación, mantenimiento y fin de vida), y la producción y distribución de combustible y electricidad. La construcción de infraestructuras (carreteras, vías férreas, aeropuertos...) no está incluida.",
         "tgv-paris-marseille": "Se incluyen las emisiones directas, la construcción de vehículos (fabricación, mantenimiento y fin de vida), y la producción y distribución de combustible y electricidad. La construcción de infraestructuras (carreteras, vías férreas, aeropuertos...) no está incluida.",
         "voiture-lille-nimes": "Se incluyen las emisiones directas, la construcción de vehículos (fabricación, mantenimiento y fin de vida), y la producción y distribución de combustible y electricidad. La construcción de infraestructuras (carreteras, vías férreas, aeropuertos...) no está incluida.",
-        "francais": "Los franceses emiten un promedio de 9,1 toneladas de CO₂e al año. Este promedio varía mucho según el estilo de vida: el uso o no del automóvil, las compras y el consumo, vivir en casa o en apartamento, el modo de calefacción y la alimentación.",
+        "francais": "Los franceses emiten un promedio de 8,2 toneladas de CO₂e al año. Este promedio varía mucho según el estilo de vida: el uso o no del automóvil, las compras y el consumo, vivir en casa o en apartamento, el modo de calefacción y la alimentación.",
         "game-of-thrones": "Un episodio de Game of Thrones dura en promedio 1 hora. El dato se calcula en base a una hora de transmisión en alta definición en un televisor usando Wi-Fi.",
         "friends": "La serie completa de Friends consta de 236 episodios de unos 20 minutos cada uno. El dato se calcula en base a una hora de transmisión en alta definición en un televisor usando Wi-Fi."
       }
@@ -788,32 +795,10 @@
     "requete": "consulta"
   },
   "ressources": {
-    "fast-fashion": "Entendiéndolo todo: los impactos de la moda y la moda rápida",
-    "tri": "Ordenar tus armarios para ganar espacio en casa",
-    "questions": "Hacerse las preguntas correctas antes de comprar: ¿realmente lo necesito?",
-    "deuxieme-vie": "Dar una segunda vida a la ropa y zapatos no utilizados",
     "ngc": "Estimar tu huella de carbono de consumo",
     "lvao": "Alarga la vida de tus objetos",
-    "agir-tt": "¿El teletrabajo, qué cambia para el planeta?",
-    "agir-alimentation": "Entendiéndolo todo: una dieta más sostenible",
-    "agir-livraison": "Infórmate para consumir de otra manera",
-    "epargnonsnosressources": "Evalúa tu necesidad real antes de comprar",
-    "gagner-place": "¿Ganar espacio en casa?",
-    "alimentation-responsable": "Infórmate para una alimentación más responsable",
-    "gestes": "Infórmate sobre los gestos cotidianos",
-    "mode": "Infórmate sobre la moda responsable",
-    "numerique-responsable": "Infórmate sobre el uso responsable del mundo digital",
-    "sobriete": "¿Cómo adoptar la sobriedad digital?",
-    "habitation": "Infórmate sobre la vivienda responsable",
-    "calendar": "Calendario de frutas y verduras de temporada",
-    "leger": "¿Cómo trabajar con bajo impacto?",
-    "ecoresponsable": "Eco-responsabilidad en el trabajo",
-    "ico2-transport": "Calcula el impacto de carbono de tus viajes",
     "ico2-fruitsetlegumes": "Descubre frutas y verduras de temporada y su impacto",
-    "ico2-repas": "Compara el impacto de carbono de las comidas",
-    "ico2-fiches-alimentation": "Descarga las fichas de Impacto Alimentación",
-    "fiches": "Descarga las fichas del quiz para imprimir",
-    "commerce": "Descubre el impacto ambiental del comercio en línea"
+    "fiches": "Descarga las fichas del quiz para imprimir"
   },
   "alimentation": {
     "title": "Descubrir <important>el impacto de carbono por 1 kg de alimentos.</important> presentados por...",
@@ -893,5 +878,20 @@
     "Manque de clarté": "La información no es clara",
     "Echec de recherche": "No encontré lo que buscaba",
     "Désintérêt": "No me interesa"
+  },
+  "actions": {
+    "title": "",
+    "subtitle": "",
+    "tons": "",
+    "description": "",
+    "you": "",
+    "calculate": "",
+    "test": "",
+    "understanding": "",
+    "act": "",
+    "benefits": "",
+    "also": "",
+    "hide": "",
+    "seeSolution": ""
   }
 }

@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-var-requires */
 const helmet = require('helmet')
-const { withSentryConfig } = require('@sentry/nextjs')
+const { withSentryConfig } = require('@sentry/nextjs/config')
 /*const withBundleAnalyzer = require('@next/bundle-analyzer')({
   enabled: process.env.ANALYZE === 'true',
 })
@@ -25,9 +25,9 @@ const csp = {
     `${process.env.NEXT_PUBLIC_MATOMO_SITE_URL}/matomo.js`,
     `${process.env.NEXT_PUBLIC_MATOMO_SITE_URL}/plugins/HeatmaSessionRecording/configs.php`,
     'https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js',
-    'https://preimpactco2.osc-fr1.scalingo.io',
+    'https://impactco2.incubateur.ademe.dev',
   ],
-  'frame-src': ["'self'", process.env.CONNECT_IFRAME, 'https://preimpactco2.osc-fr1.scalingo.io'],
+  'frame-src': ["'self'", process.env.CONNECT_IFRAME, 'https://impactco2.incubateur.ademe.dev'],
 }
 
 if (process.env.UNSAFE_EVAL === 'true') {
@@ -75,14 +75,31 @@ const images = process.env.NEXT_PUBLIC_IMAGE_URL?.startsWith('https')
       pathname: '/api/dynamics/**',
     }
 
+// Derrière le WAF de l'incubateur (waf-base, host_header: upstream), Next.js reçoit le Host de
+// Scalingo et non le domaine public : sans cette liste, il refuse toute Server Action dont
+// l'Origin est le domaine public. NEXT_PUBLIC_URL porte ce domaine (www.impactco2.fr redirige
+// vers impactco2.fr). Un autre domaine public servi par le WAF s'ajoute ici.
+const serverActionsAllowedOrigins = (() => {
+  try {
+    return process.env.NEXT_PUBLIC_URL ? [new URL(process.env.NEXT_PUBLIC_URL).host] : []
+  } catch {
+    return []
+  }
+})()
+
 const nextConfig = {
+  agentRules: false,
   transpilePackages: ['@tanstack/react-query', '@tanstack/query-core'],
   reactStrictMode: true,
   images: {
     remotePatterns: [images, new URL(`https://${process.env.NEXT_PUBLIC_S3_BUCKET_NAME}.s3.fr-par.scw.cloud/**`)],
   },
   experimental: {
+    agentUpgrade: false,
     cpus: process.env.CPUS ? parseInt(process.env.CPUS, 10) : undefined,
+    serverActions: {
+      allowedOrigins: serverActionsAllowedOrigins,
+    },
   },
   async headers() {
     return [

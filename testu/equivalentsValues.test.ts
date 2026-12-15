@@ -13,6 +13,16 @@ const allComputed = categories.flatMap((cat) =>
   }))
 )
 
+describe('Cas pratiques', () => {
+  it('Population francaise', () => {
+    const population = 68_606_000
+    const populationFrancaise = allComputed.find((eq) => eq.slug === 'populationfrancaise')
+    const citoyen = allComputed.find((eq) => eq.slug === 'francais')
+
+    expect(populationFrancaise?.valueKg).toBe((citoyen?.valueKg || 1) * population)
+  })
+})
+
 describe('Equivalents vs values.json', () => {
   it('Categories have unique slugs', () => {
     const seen = new Set<string>()

@@ -35,29 +35,6 @@
       color: var(--primary-70);
     }
   }
-
-  &:active {
-    border-color: var(--primary-80);
-
-    .left {
-      background-color: var(--primary-30);
-      border-color: var(--primary-80);
-      padding: 0.125rem;
-    }
-
-    .right {
-      background-color: var(--primary-20);
-      color: var(--primary-80);
-
-      svg {
-        transform: translateX(0.5rem);
-      }
-    }
-
-    .text {
-      color: var(--primary-80);
-    }
-  }
 }
 
 .left {
@@ -68,8 +45,7 @@
   align-items: center;
   height: 3.5rem;
   min-height: 100%;
-  max-width: calc(3.5rem + 2px);
-  width: 100%;
+  min-width: calc(3.5rem + 2px);
 }
 
 .image {
@@ -105,4 +81,44 @@
   color: var(--neutral-70);
   font-weight: 500;
   text-align: left;
+}
+
+.secondary {
+  border-color: var(--success-30);
+  .left {
+    border-right: 2px solid var(--success-30);
+    background: var(--success-10);
+  }
+  .right {
+    color: var(--success-50);
+  }
+  .text {
+    color: var(--success-70);
+  }
+  .image {
+    padding: 0;
+    img {
+      width: 2.5rem;
+      height: 2.5rem;
+    }
+  }
+
+  &:hover {
+    .left {
+      background-color: var(--success-20);
+      padding: 0.125rem;
+    }
+
+    .image {
+      padding: 0.25rem;
+    }
+
+    .right {
+      background-color: var(--success-10);
+
+      svg {
+        transform: translateX(0.5rem);
+      }
+    }
+  }
 }

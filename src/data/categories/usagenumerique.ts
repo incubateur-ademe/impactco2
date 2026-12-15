@@ -7,24 +7,16 @@ export const usageNumeriques = [
     category: 10,
     ecv: [
       {
-        value: 0.001286218,
-        id: 13,
+        id: 41,
+        value: 0.000656885815,
       },
       {
-        value: 0.00008684837,
-        id: 14,
+        id: 42,
+        value: 0.0000013419446779144,
       },
       {
-        value: 0.00003580927,
-        id: 15,
-      },
-      {
-        value: 0.00093525547,
-        id: 16,
-      },
-      {
-        value: 0.00011768151,
-        id: 17,
+        id: 43,
+        value: 0.0000294028229327329,
       },
     ],
   },
@@ -53,12 +45,8 @@ export const usageNumeriques = [
     category: 10,
     ecv: [
       {
-        value: 0.00012454537,
-        id: 16,
-      },
-      {
-        value: 0.0001107888,
-        id: 17,
+        id: 43,
+        value: 0.0006094622738864915,
       },
     ],
   },
@@ -98,56 +86,38 @@ export const usageNumeriques = [
     category: 10,
     ecv: [
       {
-        value: 0.0327361035,
-        id: 13,
+        id: 41,
+        value: 0.006915,
       },
       {
-        value: 0.002903607,
-        id: 14,
+        id: 42,
+        value: 0.004679344343263336,
       },
       {
-        value: 0.02780804,
-        id: 15,
-      },
-      {
-        value: 0.000236636,
-        id: 16,
-      },
-      {
-        value: 0.00033236641,
-        id: 17,
+        id: 43,
+        value: 0.0022117731487499084,
       },
     ],
-
-    unit: 'avec les paramètres renseignés ci-dessous.',
+    unit: 'param',
   },
   {
     slug: 'visioconference',
     category: 10,
     ecv: [
       {
-        value: 0.04100456621,
-        id: 13,
+        id: 41,
+        value: 0.0031809000000000004,
       },
       {
-        value: 0.002845,
-        id: 14,
+        id: 42,
+        value: 0.009358688686526673,
       },
       {
-        value: 0.0129770857,
-        id: 15,
-      },
-      {
-        value: 0.000236636,
-        id: 16,
-      },
-      {
-        value: 7.755216e-8,
-        id: 17,
+        id: 43,
+        value: 0.004656280974127096,
       },
     ],
-
-    unit: 'avec les paramètres renseignés ci-dessous.',
+    unit: 'param',
   },
   {
     slug: 'telechargement',

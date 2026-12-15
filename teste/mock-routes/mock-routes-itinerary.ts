@@ -1,8 +1,18 @@
 import { Page } from '@playwright/test'
 
+const isPhotonApi = (url: URL) => url.hostname === 'photon.komoot.io' && url.pathname === '/api/'
+const getSearchQuery = (url: URL) => url.searchParams.get('q')?.replaceAll('"', '').toLowerCase() ?? ''
+
 export const mockRoutesItinerary = async (page: Page) => {
+  await page.route(isPhotonApi, async (route) => {
+    await route.fulfill({
+      contentType: 'application/json',
+      body: JSON.stringify({ features: [], type: 'FeatureCollection' }),
+    })
+  })
+
   await page.route(
-    'https://photon.komoot.io/api/?q=nan&layer=city&layer=street&layer=house&lang=fr&lat=46.227638&lon=2.213749&zoom=7&location_bias_scale=0.9',
+    (url) => isPhotonApi(url) && getSearchQuery(url).startsWith('nan'),
     async (route) => {
       await route.fulfill({
         headers: {
@@ -330,7 +340,7 @@ export const mockRoutesItinerary = async (page: Page) => {
     }
   )
   await page.route(
-    'https://photon.komoot.io/api/?q=ang&layer=city&layer=street&layer=house&lang=fr&lat=46.227638&lon=2.213749&zoom=7&location_bias_scale=0.9',
+    (url) => isPhotonApi(url) && getSearchQuery(url).startsWith('ang'),
     async (route) => {
       await route.fulfill({
         headers: {
@@ -610,6 +620,36 @@ export const mockRoutesItinerary = async (page: Page) => {
                 state: 'Centre-Val de Loire',
                 type: 'city',
               },
+            },
+          ],
+          type: 'FeatureCollection',
+        }),
+      })
+    }
+  )
+
+  const defaultAddresses = {
+    paris: { coordinates: [2.3483915, 48.8534951], city: 'Paris' },
+    lyon: { coordinates: [4.8320114, 45.7578137], city: 'Lyon' },
+    marseille: { coordinates: [5.36978, 43.296482], city: 'Marseille' },
+    nantes: { coordinates: [-1.5541362, 47.2186371], city: 'Nantes' },
+    angers: { coordinates: [-0.5515588, 47.4739884], city: 'Angers' },
+  }
+
+  await page.route(
+    (url) => isPhotonApi(url) && getSearchQuery(url) in defaultAddresses,
+    async (route) => {
+      const { coordinates, city } =
+        defaultAddresses[getSearchQuery(new URL(route.request().url())) as keyof typeof defaultAddresses]
+
+      await route.fulfill({
+        contentType: 'application/json',
+        body: JSON.stringify({
+          features: [
+            {
+              geometry: { coordinates, type: 'Point' },
+              type: 'Feature',
+              properties: { country: 'France', city, type: 'city' },
             },
           ],
           type: 'FeatureCollection',

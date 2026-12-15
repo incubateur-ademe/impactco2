@@ -19,18 +19,18 @@ export const casPratiques = [
   {
     slug: 'voiture-lille-nimes',
     category: 13,
-    total: 267.7209218160006,
+    total: 428.35681654772566,
   },
   {
     unit: 'an',
     slug: 'francais',
     category: 13,
     percentage: true,
-    total: 9100,
+    total: 8200,
     sources: [
       {
         label: 'Nos Gestes Climat',
-        href: 'https://nosgestesclimat.fr',
+        href: 'https://nosgestesclimat.fr/?utm_source=relais_ico2&utm_medium=link&utm_campaign=integration&utm_content=empreinte_francais',
       },
     ],
   },
@@ -39,14 +39,14 @@ export const casPratiques = [
     unit: 'épisode',
     slug: 'game-of-thrones',
     category: 13,
-    total: 0.0317,
+    total: 0.013806117492013256,
   },
   {
     synonyms: ['streaming', 'série', 'netflix'],
     unit: 'intégrale',
     slug: 'friends',
     category: 13,
-    total: 7.86,
+    total: 1.1946893669755454,
   },
   {
     synonyms: ['sport', 'montagne', 'neige', 'vacances'],
@@ -80,7 +80,7 @@ export const casPratiques = [
     synonyms: ['voyage', 'parcourir'],
     slug: 'terre-voiture',
     category: 13,
-    total: 7570.825010920866,
+    total: 12113.391040685385,
     sources: [
       {
         label: 'Base Empreinte ADEME',
@@ -92,7 +92,7 @@ export const casPratiques = [
     synonyms: ['intégrale', 'séries'],
     slug: 'harry-potter',
     category: 13,
-    total: 0.63,
+    total: 0.2705999028434598,
   },
   {
     synonyms: ['voyage'],
@@ -216,11 +216,11 @@ export const casPratiques = [
   {
     slug: 'populationfrancaise',
     category: 13,
-    total: 624000000000,
+    total: 562569200000,
     sources: [
       {
         label: 'Nos Gestes Climat',
-        href: 'https://nosgestesclimat.fr/blog/environnement/definition-empreinte-carbone#empreinte-carbone-individuelle-nationale-ou-dentreprise-quelles-differences/',
+        href: 'https://nosgestesclimat.fr/blog/environnement/definition-empreinte-carbone#empreinte-carbone-individuelle-nationale-ou-dentreprise-quelles-differences/?utm_source=relais_ico2&utm_medium=link&utm_campaign=integration&utm_content=empreinte_population_francais',
       },
     ],
   },

@@ -27,7 +27,7 @@ export async function generateMetadata(props: Props, parent: ResolvingMetadata):
       openGraph: {
         creators: 'ADEME',
         images: event.metaImage
-          ? `https://${process.env.NEXT_PUBLIC_S3_BUCKET_NAME}.s3.fr-par.scw.cloud/${event.metaImage}.png`
+          ? `https://${process.env.NEXT_PUBLIC_S3_BUCKET_NAME}.s3.fr-par.scw.cloud/${event.metaImage}`
           : 'meta/kit-rse.webp',
       },
     }
@@ -47,7 +47,7 @@ export default async function EventDetailPage({ params }: Props) {
     <>
       <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(toolsJsonLd['kit-rse']) }} />
       <EventPage event={event} />
-      <Suggestion fromLabel='Événement calendrier' simulatorName='du calendrier Kit RSE' />
+      <Suggestion noRDV fromLabel='Événement calendrier' simulatorName='du calendrier Kit RSE' />
     </>
   )
 }

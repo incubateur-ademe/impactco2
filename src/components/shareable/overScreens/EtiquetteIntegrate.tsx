@@ -1,8 +1,9 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import { useMemo, useState } from 'react'
-import useParamContext from 'src/providers/ParamProvider'
+import { useMemo } from 'react'
+import type { Dispatch, SetStateAction } from 'react'
+import type { Language } from 'types/equivalent'
 import NewClipboardBox from 'src/components/base/NewClipboardBox'
 import CustomParam from './CustomParam'
 import { CustomParamValue } from './CustomParam'
@@ -14,19 +15,28 @@ import shareStyles from './Share.module.css'
 const EtiquetteIntegrate = ({
   equivalents,
   setEquivalents,
+  weight,
+  setWeight,
+  format,
+  setFormat,
+  theme,
+  setTheme,
+  language,
+  setLanguage,
 }: {
   equivalents: string[]
   setEquivalents: (equivalents: string[]) => void
+  weight: number
+  setWeight: Dispatch<SetStateAction<number>>
+  format: string
+  setFormat: Dispatch<SetStateAction<string>>
+  theme: string
+  setTheme: Dispatch<SetStateAction<string>>
+  language: Language
+  setLanguage: Dispatch<SetStateAction<Language>>
 }) => {
   const tIntegrate = useTranslations('overscreen.integrate-modal')
   const t = useTranslations('overscreen.etiquette')
-  const allParams = useParamContext()
-
-  const [theme, setTheme] = useState(allParams.theme)
-  const [language, setLanguage] = useState(allParams.language)
-
-  const [weight, setWeight] = useState(allParams.comparateur.baseValue)
-  const [format, setFormat] = useState('static')
 
   const search = useMemo(
     () =>

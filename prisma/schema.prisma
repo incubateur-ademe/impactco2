@@ -56,3 +56,32 @@ model CalendarEvent {
 
   @@map("calendar_events")
 }
+
+model Action {
+  id   String @id @default(cuid())
+  slug String @unique
+  icon String
+
+  thematique String
+
+  tools             String[]
+  topTools          String[] @map("top_tools")
+  topEquivalents    String[] @map("top_equivalents")
+  linkedEquivalents String[] @map("linked_equivalents")
+
+  frTitle         String @map("fr_title")
+  frDescription   String @map("fr_description")
+  frUnderstanding String @map("fr_understanding")
+  frAction        String @map("fr_action")
+  frBenefits      String @map("fr_benefits")
+  frAlso          String @map("fr_also")
+
+  enTitle         String @map("en_title")
+  enDescription   String @map("en_description")
+  enUnderstanding String @map("en_understanding")
+  enAction        String @map("en_action")
+  enBenefits      String @map("en_benefits")
+  enAlso          String @map("en_also")
+
+  @@map("actions")
+}
