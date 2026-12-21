@@ -209,6 +209,54 @@ describe('ordresDeGrandeurs transport', () => {
   })
 })
 
+describe('ordresDeGrandeurs chauffage', () => {
+  const getChauffageValue = (slug: string) => getEquivalentCategoryValue('chauffage', slug)
+
+  it('PAC < electricite < granules < buches < gaz < fioul', () => {
+    const pac = getChauffageValue('pompeachaleur')
+    const electricite = getChauffageValue('chauffageelectrique')
+    const granules = getChauffageValue('poeleagranule')
+    const buches = getChauffageValue('poeleabois')
+    const gaz = getChauffageValue('chauffagegaz')
+    const fioul = getChauffageValue('chauffagefioul')
+
+    expect(pac).toBeLessThan(electricite)
+    expect(electricite).toBeLessThan(granules)
+    expect(granules).toBeLessThan(buches)
+    expect(buches).toBeLessThan(gaz)
+    expect(gaz).toBeLessThan(fioul)
+  })
+
+  it('Granules < buches', () => {
+    expect(getChauffageValue('poeleagranule')).toBeLessThan(getChauffageValue('poeleabois'))
+    expect(getChauffageValue('chaudiereagranule')).toBeLessThan(getChauffageValue('chaudiereabois'))
+  })
+
+  it('Granules < buches < reseau de chaleur', () => {
+    expect(getChauffageValue('poeleagranule')).toBeLessThan(getChauffageValue('poeleabois'))
+    expect(getChauffageValue('poeleabois')).toBeLessThan(getChauffageValue('reseaudechaleur'))
+  })
+
+  it('Reseau de chaleur < gaz < fioul', () => {
+    expect(getChauffageValue('reseaudechaleur')).toBeLessThan(getChauffageValue('chauffagegaz'))
+    expect(getChauffageValue('chauffagegaz')).toBeLessThan(getChauffageValue('chauffagefioul'))
+  })
+
+  it('Gaz < fioul', () => {
+    expect(getChauffageValue('chauffagegaz')).toBeLessThan(getChauffageValue('chauffagefioul'))
+  })
+
+  it('Electricite < granules < buches', () => {
+    expect(getChauffageValue('chauffageelectrique')).toBeLessThan(getChauffageValue('poeleagranule'))
+    expect(getChauffageValue('poeleagranule')).toBeLessThan(getChauffageValue('poeleabois'))
+  })
+
+  it('Electricite < gaz < fioul', () => {
+    expect(getChauffageValue('chauffageelectrique')).toBeLessThan(getChauffageValue('chauffagegaz'))
+    expect(getChauffageValue('chauffagegaz')).toBeLessThan(getChauffageValue('chauffagefioul'))
+  })
+})
+
 const usageNumeriqueEngine = new Engine(rules, { logger: { log: () => {}, warn: () => {}, error: () => {} } })
 
 const evaluateDigitalUsage = (
