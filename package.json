@@ -100,7 +100,7 @@
     "@babel/preset-typescript": "^8.1.5",
     "@babel/runtime": "^8.1.7",
     "@eslint/eslintrc": "^3.3.7",
-    "@incubateur-ademe/nosgestesclimat": "^5.2.0",
+    "@incubateur-ademe/nosgestesclimat": "^5.4.2",
     "@incubateur-ademe/publicodes-empreinte-carbone-chauffage": "^1.2.0",
     "@incubateur-ademe/publicodes-impact-livraison": "^0.7.0",
     "@next/bundle-analyzer": "^16.5.1",

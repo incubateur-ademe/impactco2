@@ -1,15 +1,15 @@
 import { FrameLocator, Page, expect } from '@playwright/test'
 
 export const distanceComparisonTest = async (page: Page | FrameLocator, prod?: boolean) => {
-  await expect(page.getByTestId('comparison-tile-0')).toHaveText('Voiture thermique2.28 kg CO₂e Modifier')
+  await expect(page.getByTestId('comparison-tile-0')).toHaveText('Voiture thermique2.56 kg CO₂e Modifier')
   await expect(page.getByTestId('comparison-tile-1')).toHaveText(
-    'TGV0.03 kg CO₂eMoyen le plus écologique2.25Kg CO₂eévités Modifier'
+    'TGV0.03 kg CO₂eMoyen le plus écologique2.53Kg CO₂eévités Modifier'
   )
 
   await page.getByRole('button', { name: 'Voir une autre comparaison' }).click()
-  await expect(page.getByTestId('comparison-tile-0')).toHaveText('Voiture électrique1.08 kg CO₂e Modifier')
+  await expect(page.getByTestId('comparison-tile-0')).toHaveText('Voiture électrique1.17 kg CO₂e Modifier')
   await expect(page.getByTestId('comparison-tile-1')).toHaveText(
-    'Métro0.04 kg CO₂eMoyen le plus écologique1.03Kg CO₂eévités Modifier'
+    'Métro0.04 kg CO₂eMoyen le plus écologique1.13Kg CO₂eévités Modifier'
   )
 
   await page.getByTestId('header-integrate-button').click()
@@ -19,9 +19,9 @@ export const distanceComparisonTest = async (page: Page | FrameLocator, prod?: b
 
   await page.getByTestId('cancel-button').click()
 
-  await expect(page.getByTestId('comparison-tile-0')).toHaveText('Voiture électrique1.08 kg CO₂e Modifier')
+  await expect(page.getByTestId('comparison-tile-0')).toHaveText('Voiture électrique1.17 kg CO₂e Modifier')
   await expect(page.getByTestId('comparison-tile-1')).toHaveText(
-    'Métro0.04 kg CO₂eMoyen le plus écologique1.03Kg CO₂eévités Modifier'
+    'Métro0.04 kg CO₂eMoyen le plus écologique1.13Kg CO₂eévités Modifier'
   )
 
   await page.getByTestId('comparison-tile-0').getByRole('button', { name: 'Modifier' }).click()
@@ -31,10 +31,10 @@ export const distanceComparisonTest = async (page: Page | FrameLocator, prod?: b
   await page.getByRole('button', { name: 'Covoiturage thermique (3 personnes)' }).click()
 
   await expect(page.getByTestId('comparison-tile-1')).toHaveText(
-    'Covoiturage thermique (3 personnes)0.76 kg CO₂e Modifier'
+    'Covoiturage thermique (3 personnes)0.85 kg CO₂e Modifier'
   )
   await expect(page.getByTestId('comparison-tile-0')).toHaveText(
-    'TGV0.03 kg CO₂eMoyen le plus écologique0.73Kg CO₂eévités Modifier'
+    'TGV0.03 kg CO₂eMoyen le plus écologique0.82Kg CO₂eévités Modifier'
   )
   await page.getByTestId('comparison-tile-1').getByRole('button', { name: 'Modifier' }).click()
   await page.getByRole('button', { name: 'Avion', exact: true }).click()
@@ -51,15 +51,15 @@ export const distanceComparisonTest = async (page: Page | FrameLocator, prod?: b
 
   await page.getByTestId('comparison-tile-0').getByRole('button', { name: 'Modifier' }).click()
   await page.getByRole('button', { name: 'Covoiturage thermique' }).click()
-  await page.getByRole('button', { name: 'Covoiturage thermique (Berline - Diesel - 5 personnes)' }).click()
+  await page.getByRole('button', { name: 'Covoiturage thermique (SUV - Diesel - 5 personnes)' }).click()
   await page.getByTestId('comparison-tile-1').getByRole('button', { name: 'Modifier' }).click()
   await page.getByRole('button', { name: 'Voiture électrique', exact: true }).click()
   await page.getByRole('button', { name: 'Voiture électrique (Petite - 1 personne)' }).click()
   await expect(page.getByTestId('comparison-tile-1')).toHaveText(
-    'Voiture électrique (Petite - 1 personne)922 kg CO₂e Modifier'
+    'Voiture électrique (Petite - 1 personne)948 kg CO₂e Modifier'
   )
   await expect(page.getByTestId('comparison-tile-0')).toHaveText(
-    'Covoiturage thermique (Berline - Diesel - 5 personnes)587 kg CO₂eMoyen le plus écologique335Kg CO₂eévités Modifier'
+    'Covoiturage thermique (SUV - Diesel - 5 personnes)609 kg CO₂eMoyen le plus écologique339Kg CO₂eévités Modifier'
   )
 }
 
@@ -70,36 +70,36 @@ export const distanceTest = async (page: Page | FrameLocator, prod?: boolean) =>
 
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à deux' })
-  ).toContainText('Covoiturage électrique (à deux)0.54 kg CO₂e / personneusage : 18%, construction : 82%')
+  ).toContainText('Covoiturage électrique (à deux)0.59 kg CO₂e / personneusage : 18%, construction : 82%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
-  ).toContainText('Voiture électrique (seul·e)1.08 kg CO₂e / personneusage : 18%, construction : 82%')
+  ).toContainText('Voiture électrique (seul·e)1.17 kg CO₂e / personneusage : 18%, construction : 82%')
   await page
     .locator('#tabpanel-distance')
     .getByTestId('text-select-car-size-covoiturageelectrique')
-    .selectOption('berline')
+    .selectOption('grandeberline')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à deux' })
-  ).toContainText('Covoiturage électrique (à deux)0.73 kg CO₂e / personneusage : 16%, construction : 84%')
+  ).toContainText('Covoiturage électrique (à deux)0.82 kg CO₂e / personneusage : 15%, construction : 85%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à deux' })
-  ).toHaveAttribute('href', '/outils/transport/voiture-berline-electrique+1')
+  ).toHaveAttribute('href', '/outils/transport/voiture-grandeberline-electrique+1')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
-  ).toContainText('Voiture électrique (seul·e)1.08 kg CO₂e / personneusage : 18%, construction : 82%')
+  ).toContainText('Voiture électrique (seul·e)1.17 kg CO₂e / personneusage : 18%, construction : 82%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
   ).toHaveAttribute('href', '/outils/transport/voiture-compact-electrique')
   await page.getByRole('button', { name: 'Augmenter le nombre de' }).first().click()
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à trois' })
-  ).toContainText('Covoiturage électrique (à trois)0.48 kg CO₂e / personneusage : 16%, construction : 84%')
+  ).toContainText('Covoiturage électrique (à trois)0.55 kg CO₂e / personneusage : 15%, construction : 85%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à trois' })
-  ).toHaveAttribute('href', '/outils/transport/voiture-berline-electrique+2')
+  ).toHaveAttribute('href', '/outils/transport/voiture-grandeberline-electrique+2')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
-  ).toContainText('Voiture électrique (seul·e)1.08 kg CO₂e / personneusage : 18%, construction : 82%')
+  ).toContainText('Voiture électrique (seul·e)1.17 kg CO₂e / personneusage : 18%, construction : 82%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
   ).toHaveAttribute('href', '/outils/transport/voiture-compact-electrique')
@@ -109,13 +109,13 @@ export const distanceTest = async (page: Page | FrameLocator, prod?: boolean) =>
     .selectOption('citadine')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à trois' })
-  ).toContainText('Covoiturage électrique (à trois)0.48 kg CO₂e / personneusage : 16%, construction : 84%')
+  ).toContainText('Covoiturage électrique (à trois)0.55 kg CO₂e / personneusage : 15%, construction : 85%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Covoiturage électrique (à trois' })
-  ).toHaveAttribute('href', '/outils/transport/voiture-berline-electrique+2')
+  ).toHaveAttribute('href', '/outils/transport/voiture-grandeberline-electrique+2')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
-  ).toContainText('Voiture électrique (seul·e)0.92 kg CO₂e / personneusage : 20%, construction : 80%')
+  ).toContainText('Voiture électrique (seul·e)0.95 kg CO₂e / personneusage : 21%, construction : 79%')
   await expect(
     page.locator('#tabpanel-distance').getByRole('link', { name: 'Voiture électrique (seul·e)' })
   ).toHaveAttribute('href', '/outils/transport/voiture-citadine-electrique')

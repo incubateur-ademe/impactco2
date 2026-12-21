@@ -178,8 +178,8 @@ importers:
         specifier: ^3.3.7
         version: 3.3.7(supports-color@8.1.1)
       '@incubateur-ademe/nosgestesclimat':
-        specifier: ^5.2.0
-        version: 5.2.0(publicodes@1.10.4)
+        specifier: ^5.4.2
+        version: 5.4.2(publicodes@1.10.4)
       '@incubateur-ademe/publicodes-empreinte-carbone-chauffage':
         specifier: ^1.2.0
         version: 1.2.0(publicodes@1.10.4)
@@ -2036,8 +2036,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@incubateur-ademe/nosgestesclimat@5.2.0':
-    resolution: {integrity: sha512-oDZ4D5cxi9MV1fnFLiIFBLu0qVj8J/9+3y3wal2m4GQy/QzWptpCYm6uTciTNTXTCPJmBYdBI1MLzvD7tpUDNw==}
+  '@incubateur-ademe/nosgestesclimat@5.4.2':
+    resolution: {integrity: sha512-Qp2oRXdeZ95NFuhQms1XF26VtiJmJGStDXF6t0Gx3RQoqZmieGYIEDt85aQM/VDZupbpf3Xf36U+h+4ZNU6Omw==}
     engines: {node: '>=24'}
     peerDependencies:
       publicodes: ^1.8.5
@@ -10138,7 +10138,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@incubateur-ademe/nosgestesclimat@5.2.0(publicodes@1.10.4)':
+  '@incubateur-ademe/nosgestesclimat@5.4.2(publicodes@1.10.4)':
     dependencies:
       publicodes: 1.10.4
 
