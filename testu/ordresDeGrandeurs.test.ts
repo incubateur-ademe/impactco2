@@ -134,25 +134,19 @@ describe('ordresDeGrandeurs transport', () => {
       expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-compact-essence'))
       expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-compact-diesel'))
 
-      expect(getPerKm('voiture-berline-electrique')).toBeLessThan(getPerKm('voiture-berline-essence'))
-      expect(getPerKm('voiture-berline-electrique')).toBeLessThan(getPerKm('voiture-berline-diesel'))
-
       expect(getPerKm('voiture-grandeberline-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-essence'))
       expect(getPerKm('voiture-grandeberline-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-diesel'))
     })
 
-    it('Pour un meme moteur: petite < moyenne < berline < SUV', () => {
+    it('Pour un meme moteur: petite < moyenne < SUV', () => {
       expect(getPerKm('voiture-citadine-essence')).toBeLessThan(getPerKm('voiture-compact-essence'))
-      expect(getPerKm('voiture-compact-essence')).toBeLessThan(getPerKm('voiture-berline-essence'))
-      expect(getPerKm('voiture-berline-essence')).toBeLessThan(getPerKm('voiture-grandeberline-essence'))
+      expect(getPerKm('voiture-compact-essence')).toBeLessThan(getPerKm('voiture-grandeberline-essence'))
 
       expect(getPerKm('voiture-citadine-diesel')).toBeLessThan(getPerKm('voiture-compact-diesel'))
       expect(getPerKm('voiture-compact-diesel')).toBeLessThan(getPerKm('voiture-grandeberline-diesel'))
-      expect(getPerKm('voiture-grandeberline-diesel')).toBeLessThan(getPerKm('voiture-berline-diesel'))
 
       expect(getPerKm('voiture-citadine-electrique')).toBeLessThan(getPerKm('voiture-compact-electrique'))
-      expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-berline-electrique'))
-      expect(getPerKm('voiture-berline-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-electrique'))
+      expect(getPerKm('voiture-compact-electrique')).toBeLessThan(getPerKm('voiture-grandeberline-electrique'))
     })
   })
 
@@ -206,6 +200,54 @@ describe('ordresDeGrandeurs transport', () => {
       expect(getPlanePerKm('moyenlongcourrier')).toBeLessThan(van)
       expect(getPlanePerKm('longcourrier')).toBeLessThan(van)
     })
+  })
+})
+
+describe('ordresDeGrandeurs chauffage', () => {
+  const getChauffageValue = (slug: string) => getEquivalentCategoryValue('chauffage', slug)
+
+  it('PAC < electricite < granules < buches < gaz < fioul', () => {
+    const pac = getChauffageValue('pompeachaleur')
+    const electricite = getChauffageValue('chauffageelectrique')
+    const granules = getChauffageValue('poeleagranule')
+    const buches = getChauffageValue('poeleabois')
+    const gaz = getChauffageValue('chauffagegaz')
+    const fioul = getChauffageValue('chauffagefioul')
+
+    expect(pac).toBeLessThan(electricite)
+    expect(electricite).toBeLessThan(granules)
+    expect(granules).toBeLessThan(buches)
+    expect(buches).toBeLessThan(gaz)
+    expect(gaz).toBeLessThan(fioul)
+  })
+
+  it('Granules < buches', () => {
+    expect(getChauffageValue('poeleagranule')).toBeLessThan(getChauffageValue('poeleabois'))
+    expect(getChauffageValue('chaudiereagranule')).toBeLessThan(getChauffageValue('chaudiereabois'))
+  })
+
+  it('Granules < buches < reseau de chaleur', () => {
+    expect(getChauffageValue('poeleagranule')).toBeLessThan(getChauffageValue('poeleabois'))
+    expect(getChauffageValue('poeleabois')).toBeLessThan(getChauffageValue('reseaudechaleur'))
+  })
+
+  it('Reseau de chaleur < gaz < fioul', () => {
+    expect(getChauffageValue('reseaudechaleur')).toBeLessThan(getChauffageValue('chauffagegaz'))
+    expect(getChauffageValue('chauffagegaz')).toBeLessThan(getChauffageValue('chauffagefioul'))
+  })
+
+  it('Gaz < fioul', () => {
+    expect(getChauffageValue('chauffagegaz')).toBeLessThan(getChauffageValue('chauffagefioul'))
+  })
+
+  it('Electricite < granules < buches', () => {
+    expect(getChauffageValue('chauffageelectrique')).toBeLessThan(getChauffageValue('poeleagranule'))
+    expect(getChauffageValue('poeleagranule')).toBeLessThan(getChauffageValue('poeleabois'))
+  })
+
+  it('Electricite < gaz < fioul', () => {
+    expect(getChauffageValue('chauffageelectrique')).toBeLessThan(getChauffageValue('chauffagegaz'))
+    expect(getChauffageValue('chauffagegaz')).toBeLessThan(getChauffageValue('chauffagefioul'))
   })
 })
 

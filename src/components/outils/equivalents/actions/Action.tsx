@@ -91,11 +91,13 @@ const Action = ({
       <div className={styles.bar} />
       <div className={main ? styles.mainContent : styles.content} id={`action-content-${action.slug}`}>
         <h3 className={classnames(styles[`${iconColor}Title`], { [styles.open]: open })}>
-          {action.icon ? (
-            <EquivalentIcon equivalent={{ slug: action.icon }} height={2} />
-          ) : (
-            <img src='/images/icn-next-actions.svg' width={32} height={32} alt='' />
-          )}
+          <span className={styles.icon}>
+            {action.icon ? (
+              <EquivalentIcon equivalent={{ slug: action.icon }} height={2} />
+            ) : (
+              <img src='/images/icn-next-actions.svg' width={32} height={32} alt='' />
+            )}
+          </span>
           <NotionRichText richText={title} />
         </h3>
         {open ? (

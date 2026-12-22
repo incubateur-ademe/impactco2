@@ -30,7 +30,7 @@
   },
   "voiture-lille-nimes": {
     "category": 13,
-    "value": 428356.81654772564,
+    "value": 481137.9734242751,
     "fr": "A/R Lille - Nîmes en voiture",
     "en": "Roundtrip[s] Lille - Nîmes by car",
     "es": "Viaje de ida y vuelta Lille - Nîmes en coche"
@@ -73,7 +73,7 @@
   },
   "terre-voiture": {
     "category": 13,
-    "value": 12113391.040685385,
+    "value": 15280519.328890013,
     "fr": "Tour[s] de la terre en voiture",
     "en": "Tour[s] of the earth by car",
     "es": "Recorrido[s] por la tierra en coche"
@@ -136,63 +136,63 @@
   },
   "chauffagegaz": {
     "category": 8,
-    "value": 17837.07829782186,
+    "value": 20648.824151700428,
     "fr": "année[s] de chauffage par m² avec ;Chaudière à gaz",
     "en": "year[s] of heating per m² with ;Gas boiler",
     "es": "Años de calefacción por m² con ;caldera de gas"
   },
   "chauffagefioul": {
     "category": 8,
-    "value": 34971.17557474335,
+    "value": 35106.25335689478,
     "fr": "année[s] de chauffage par m² avec ;Chaudière au fioul",
     "en": "year[s] of heating per m² with ;Oil boiler",
     "es": "Años de calefacción por m² con ;Caldera de fuel"
   },
   "chauffageelectrique": {
     "category": 8,
-    "value": 2144.625500776598,
+    "value": 1989.6979292236201,
     "fr": "année[s] de chauffage par m² avec ;Chaudière ou convecteur électrique",
     "en": "year[s] of heating per m² with ;Electric boiler or heater",
     "es": "Años de calefacción por m² con ;Caldera o convector eléctrico"
   },
   "pompeachaleur": {
     "category": 8,
-    "value": 1208.7042251822927,
+    "value": 918.3404504008973,
     "fr": "année[s] de chauffage par m² avec ;Pompe à chaleur",
     "en": "year[s] of heating per m² with ;Heat pump",
     "es": "Años de calefacción por m² con ;Bomba de calor"
   },
   "poeleagranule": {
     "category": 8,
-    "value": 5916.95473372542,
+    "value": 3691.3233328274637,
     "fr": "année[s] de chauffage par m² avec ;Poêle à granulés",
     "en": "year[s] of heating per m² with ;Pellet stove",
     "es": "Años de calefacción por m² con ;Estufa de pellets"
   },
   "poeleabois": {
     "category": 8,
-    "value": 8505.62242973029,
+    "value": 5306.277290939478,
     "fr": "année[s] de chauffage par m² avec ;Poêle à bûches",
     "en": "year[s] of heating per m² with ;Wood stove",
     "es": "Años de calefacción por m² con ;Estufa de leña"
   },
   "chaudiereagranule": {
     "category": 8,
-    "value": 3964.948281371474,
+    "value": 3114.554062073172,
     "fr": "année[s] de chauffage par m² avec ;Chaudière à granulés",
     "en": "year[s] of heating per m² with ;Pellet boiler",
     "es": "Años de calefacción por m² con ;Caldera de pellets"
   },
   "chaudiereabois": {
     "category": 8,
-    "value": 5699.613154471493,
+    "value": 3691.3233328274637,
     "fr": "année[s] de chauffage par m² avec ;Chaudière à bûches",
     "en": "year[s] of heating per m² with ;Wood boiler",
     "es": "Años de calefacción por m² con ;Caldera de leña"
   },
   "reseaudechaleur": {
     "category": 8,
-    "value": 11077.353589467888,
+    "value": 13618.590800431353,
     "fr": "année[s] de chauffage par m² via ;Réseau de chaleur",
     "en": "year[s] of heating per m² via ;District heating",
     "es": "Años de calefacción por m² a través de ;Red de calor"
@@ -241,161 +241,126 @@
   },
   "voiturethermique": {
     "category": 4,
-    "value": 227.6072351475694,
+    "value": 255.6524832222503,
     "fr": "km en ;voiture thermique",
     "en": "km by ;combustion car",
     "es": "km en ;coche termico"
   },
   "voitureelectrique": {
     "category": 4,
-    "value": 107.7861951475694,
+    "value": 117.16633322225032,
     "fr": "km en ;voiture électrique",
     "en": "km by ;electric car",
     "es": "km en ;coche eléctrico"
   },
   "voiturehybride": {
     "category": 4,
-    "value": 234.5287412345259,
+    "value": 243.6605665555836,
     "fr": "km en ;voiture hybride",
     "en": "km by ;hybrid car",
     "es": "km en ;coche híbrido"
   },
   "voiture-citadine-essence": {
     "category": 4,
-    "value": 231.54538471278678,
+    "value": 249.8198165555836,
     "fr": "km en ;voiture thermique",
     "en": "km by ;combustion car",
     "es": "km en ;coche termico"
   },
   "voiture-citadine-diesel": {
     "category": 4,
-    "value": 195.04723471278677,
+    "value": 204.55581655558362,
     "fr": "km en ;voiture thermique",
     "en": "km by ;combustion car",
     "es": "km en ;coche termico"
   },
   "voiture-citadine-electrique": {
     "category": 4,
-    "value": 92.1515603649607,
+    "value": 94.764099888917,
     "fr": "km en ;voiture électrique",
     "en": "km by ;electric car",
     "es": "km en ;coche eléctrico"
   },
   "voiture-citadine-hybride": {
     "category": 4,
-    "value": 216.4008107997433,
+    "value": 215.1674832222503,
     "fr": "km en ;voiture hybride",
     "en": "km by ;hybrid car",
     "es": "km en ;coche híbrido"
   },
   "voiture-citadine-hybriderechargeable": {
     "category": 4,
-    "value": 206.2216664519172,
+    "value": 233.6053332222503,
     "fr": "km en ;voiture hybride",
     "en": "km by ;hybrid car",
     "es": "km en ;coche híbrido"
   },
   "voiture-compact-essence": {
     "category": 4,
-    "value": 271.53461514756935,
+    "value": 297.7244832222503,
     "fr": "km en ;voiture thermique",
     "en": "km by ;combustion compact car",
     "es": "km en ;coche termico"
   },
   "voiture-compact-diesel": {
     "category": 4,
-    "value": 227.6072351475694,
+    "value": 255.6524832222503,
     "fr": "km en ;voiture thermique",
     "en": "km by ;diesel compact car",
     "es": "km en ;coche compacto diésel"
   },
   "voiture-compact-electrique": {
     "category": 4,
-    "value": 107.7861951475694,
+    "value": 117.16633322225032,
     "fr": "km en ;voiture électrique",
     "en": "km by ;electric car",
     "es": "km en ;coche eléctrico"
   },
   "voiture-compact-hybride": {
     "category": 4,
-    "value": 234.5287412345259,
+    "value": 243.6605665555836,
     "fr": "km en ;voiture hybride",
     "en": "km by ;hybrid car",
     "es": "km en ;coche híbrido"
   },
   "voiture-compact-hybriderechargeable": {
     "category": 4,
-    "value": 214.24235688669978,
-    "fr": "km en ;voiture hybride",
-    "en": "km by ;hybrid car",
-    "es": "km en ;coche híbrido"
-  },
-  "voiture-berline-essence": {
-    "category": 4,
-    "value": 302.8347760171346,
-    "fr": "km en ;voiture thermique",
-    "en": "km by ;combustionn",
-    "es": "km en ;berlintermico"
-  },
-  "voiture-berline-diesel": {
-    "category": 4,
-    "value": 293.44561601713457,
-    "fr": "km en ;voiture thermique",
-    "en": "km by ;combustion car",
-    "es": "km en ;coche termico"
-  },
-  "voiture-berline-electrique": {
-    "category": 4,
-    "value": 145.1447134084389,
-    "fr": "km en ;voiture électrique",
-    "en": "km by ;electric car",
-    "es": "km en ;coche eléctrico"
-  },
-  "voiture-berline-hybride": {
-    "category": 4,
-    "value": 273.3634021040911,
-    "fr": "km en ;voiture hybride",
-    "en": "km by ;hybrid car",
-    "es": "km en ;coche híbrido"
-  },
-  "voiture-berline-hybriderechargeable": {
-    "category": 4,
-    "value": 263.145347756265,
+    "value": 246.93047488891702,
     "fr": "km en ;voiture hybride",
     "en": "km by ;hybrid car",
     "es": "km en ;coche híbrido"
   },
   "voiture-grandeberline-essence": {
     "category": 4,
-    "value": 393.9840760171346,
+    "value": 382.0129832222503,
     "fr": "km en ;voiture thermique",
     "en": "km by ;combustion car",
     "es": "km en ;coche termico"
   },
   "voiture-grandeberline-diesel": {
     "category": 4,
-    "value": 271.5350260171346,
+    "value": 304.44498322225036,
     "fr": "km en ;voiture thermique",
     "en": "km by ;combustion car",
     "es": "km en ;coche termico"
   },
   "voiture-grandeberline-electrique": {
     "category": 4,
-    "value": 150.97301601713463,
+    "value": 164.21774988891698,
     "fr": "km en ;voiture électrique",
     "en": "km by ;electric car",
     "es": "km en ;coche eléctrico"
   },
   "voiture-grandeberline-hybride": {
     "category": 4,
-    "value": 291.0466021040911,
+    "value": 289.9152332222503,
     "fr": "km en ;voiture hybride",
     "en": "km by ;hybrid car",
     "es": "km en ;coche híbrido"
   },
   "voiture-grandeberline-hybriderechargeable": {
     "category": 4,
-    "value": 297.57021775626504,
+    "value": 348.359149888917,
     "fr": "km en ;voiture hybride",
     "en": "km by ;hybrid car",
     "es": "km en ;coche híbrido"
@@ -500,14 +465,14 @@
   },
   "campingcar": {
     "category": 4,
-    "value": 493.8332716693085,
+    "value": 512.0574832222503,
     "fr": "km en ;camping-car thermique",
     "en": "km by ;combustion camper van",
     "es": "km en ;autocaravana térmica"
   },
   "scooterelectrique": {
     "category": 4,
-    "value": 59.300000000000004,
+    "value": 60.699999999999996,
     "fr": "km en ;scooter électrique",
     "en": "km by ;electric scooter",
     "es": "km en ;scooter eléctrico"
@@ -521,7 +486,7 @@
   },
   "van": {
     "category": 4,
-    "value": 324.62601166930847,
+    "value": 330.7306632222503,
     "fr": "km en ;van thermique",
     "en": "km by ;combustion van",
     "es": "km en ;furgoneta termica"

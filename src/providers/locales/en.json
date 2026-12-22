@@ -421,7 +421,6 @@
       "electrique": "Electric",
       "citadine": "Small",
       "compact": "Medium",
-      "berline": "Sedan",
       "grandeberline": "SUV"
     },
     "moto": {
@@ -660,11 +659,6 @@
         "voiture-compact-electrique": "Medium",
         "voiture-compact-hybride": "Medium - Non rechargeable",
         "voiture-compact-hybriderechargeable": "Medium - Plug-in",
-        "voiture-berline-essence": "Sedan - Gasoline",
-        "voiture-berline-diesel": "Sedan - Diesel",
-        "voiture-berline-electrique": "Sedan",
-        "voiture-berline-hybride": "Sedan - Non rechargeable",
-        "voiture-berline-hybriderechargeable": "Sedan - Plug-in",
         "voiture-grandeberline-essence": "SUV - Gasoline",
         "voiture-grandeberline-diesel": "SUV - Diesel",
         "voiture-grandeberline-electrique": "SUV",

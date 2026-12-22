@@ -46,8 +46,8 @@ test("Recherche de la ville de départ et d'arrivée", async ({ page }) => {
     await angers.click()
   })
 
-  await expect(page.getByTestId('teletravail-generated-value')).toHaveText('7,624')
-  await expect(page.getByTestId('etiquette-value').first()).toHaveText('1.43 t CO₂e')
+  await expect(page.getByTestId('teletravail-generated-value')).toHaveText('8,563')
+  await expect(page.getByTestId('etiquette-value').first()).toHaveText('1.61 t CO₂e')
 
   await page.getByTestId('text-select-mode').selectOption('tramway')
   await expect(page.getByTestId('teletravail-generated-value')).toHaveText('144')

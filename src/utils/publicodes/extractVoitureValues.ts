@@ -6,8 +6,7 @@ import { deplacements } from 'data/categories/deplacement'
 const voitureTypeMapping = {
   citadine: "'petite'",
   compact: "'moyenne'",
-  berline: "'berline'",
-  grandeberline: "'SUV'",
+  grandeberline: "'grande berline'",
 }
 
 const voitureCarburantSituationMapping = {
@@ -99,7 +98,7 @@ export const extractVoitureValues = () => {
     earth.total =
       40_000 *
       (deplacements
-        .find((item) => item.slug === 'voiture-berline-essence')
+        .find((item) => item.slug === 'voiture-grandeberline-essence')
         ?.ecv?.reduce((sum, ecv) => sum + ecv.value, 0) ?? 0)
   }
 }

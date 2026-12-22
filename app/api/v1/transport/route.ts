@@ -245,31 +245,6 @@ export const computeTransportEmission = (
  *         - 147 : Voiture - Moyenne - Hybride rechargeable (3 personnes)
  *         - 148 : Voiture - Moyenne - Hybride rechargeable (4 personnes)
  *         - 149 : Voiture - Moyenne - Hybride rechargeable (5 personnes)
- *         - 150 : Voiture - Berline - Essence
- *         - 151 : Voiture - Berline - Essence (2 personnes)
- *         - 152 : Voiture - Berline - Essence (3 personnes)
- *         - 153 : Voiture - Berline - Essence (4 personnes)
- *         - 154 : Voiture - Berline - Essence (5 personnes)
- *         - 155 : Voiture - Berline - Diesel
- *         - 156 : Voiture - Berline - Diesel (2 personnes)
- *         - 157 : Voiture - Berline - Diesel (3 personnes)
- *         - 158 : Voiture - Berline - Diesel (4 personnes)
- *         - 159 : Voiture - Berline - Diesel (5 personnes)
- *         - 160 : Voiture - Berline - Électrique
- *         - 161 : Voiture - Berline - Électrique (2 personnes)
- *         - 162 : Voiture - Berline - Électrique (3 personnes)
- *         - 163 : Voiture - Berline - Électrique (4 personnes)
- *         - 164 : Voiture - Berline - Électrique (5 personnes)
- *         - 165 : Voiture - Berline - Hybride non rechargeable
- *         - 166 : Voiture - Berline - Hybride non rechargeable (2 personnes)
- *         - 167 : Voiture - Berline - Hybride non rechargeable (3 personnes)
- *         - 168 : Voiture - Berline - Hybride non rechargeable (4 personnes)
- *         - 169 : Voiture - Berline - Hybride non rechargeable (5 personnes)
- *         - 170 : Voiture - Berline - Hybride rechargeable
- *         - 171 : Voiture - Berline - Hybride rechargeable (2 personnes)
- *         - 172 : Voiture - Berline - Hybride rechargeable (3 personnes)
- *         - 173 : Voiture - Berline - Hybride rechargeable (4 personnes)
- *         - 174 : Voiture - Berline - Hybride rechargeable (5 personnes)
  *         - 175 : Voiture - SUV - Essence
  *         - 176 : Voiture - SUV - Essence (2 personnes)
  *         - 177 : Voiture - SUV - Essence (3 personnes)
