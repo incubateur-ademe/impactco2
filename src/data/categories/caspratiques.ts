@@ -291,13 +291,13 @@ export const casPratiques = [
     ],
   },
   {
-    slug: 'foretenfrancejour',
+    slug: 'foretenfranceannee',
     category: 13,
-    total: 151636000,
+    total: 39000000000,
     sources: [
       {
-        label: 'Citepa - Secten',
-        href: 'https://www.citepa.org/explorateur-de-donnees/',
+        label: 'Inventaire forestier national IGN 2025',
+        href: 'https://www.ign.fr/professionnels/actualites/linventaire-forestier-2025-des-forets-sous-pression-des-donnees-disponibles-pour-chaque-territoire',
       },
     ],
   },
@@ -374,7 +374,7 @@ export const casPratiques = [
   {
     slug: 'avion-johannesburg-paris-rugby',
     category: 13,
-    total: 140000,
+    total: 139787.32626,
     sources: [
       {
         label: 'Base Empreinte ADEME',
@@ -392,5 +392,35 @@ export const casPratiques = [
         href: 'https://librairie.ademe.fr/changement-climatique/7472-9086-bilan-carbone-de-logements-a-saint-pierre-et-miquelon.html/',
       },
     ],
+  },
+  {
+    slug: 'onepiece',
+    category: 13,
+    total: 6.5164874562302515,
+  },
+  {
+    slug: 'liveinstagram',
+    category: 13,
+    total: 0.006255630346006624,
+  },
+  {
+    slug: 'arparistokyo',
+    category: 13,
+    total: 3455.45930844,
+  },
+  {
+    slug: 'arparisbangkok',
+    category: 13,
+    total: 3358.20110076,
+  },
+  {
+    slug: 'aravionmarseille',
+    category: 13,
+    total: 296.75393224,
+  },
+  {
+    slug: 'arcovoituragemarseille',
+    category: 13,
+    total: 197.87502201402174,
   },
 ] satisfies Equivalent[]

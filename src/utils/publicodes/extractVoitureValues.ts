@@ -93,6 +93,15 @@ export const extractVoitureValues = () => {
         0)
   }
 
+  const arParisMarseille = casPratiques.find((item) => item.slug === 'arcovoituragemarseille')
+  if (arParisMarseille) {
+    arParisMarseille.total =
+      (1548 *
+        (deplacements.find((item) => item.slug === 'voiturethermique')?.ecv?.reduce((sum, ecv) => sum + ecv.value, 0) ??
+          0)) /
+      2
+  }
+
   const earth = casPratiques.find((item) => item.slug === 'terre-voiture')
   if (earth) {
     earth.total =

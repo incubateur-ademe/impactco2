@@ -12,7 +12,7 @@
     "value": 2060000,
     "fr": "A/R Paris - New-York en avion",
     "en": "Roundtrip[s] Paris - New-York by plane",
-    "es": "Viaje de ida y vuelta París - Nueva York en avión"
+    "es": "Viaje de ida y vuelta París - New-York en avión"
   },
   "tgv-paris-berlin": {
     "category": 13,
@@ -85,6 +85,48 @@
     "en": "Marathon[s] of Harry Potter films in streaming",
     "es": "Maratón[es] de películas de Harry Potter en streaming"
   },
+  "onepiece": {
+    "category": 13,
+    "value": 6516.487456230251,
+    "fr": "One Piece Streaming",
+    "en": "One Piece Streaming",
+    "es": "One Piece Streaming"
+  },
+  "liveinstagram": {
+    "category": 13,
+    "value": 6.255630346006624,
+    "fr": "Live[s] Instagram chez soi",
+    "en": "Live[s] Instagram at home",
+    "es": "Live[s] Instagram desde casa"
+  },
+  "arparistokyo": {
+    "category": 13,
+    "value": 3455459.30844,
+    "fr": "A/R Paris - Tokyo en avion",
+    "en": "Roundtrip[s] Paris - Tokyo by plane",
+    "es": "Viaje de ida y vuelta París - Tokyo en avión"
+  },
+  "arparisbangkok": {
+    "category": 13,
+    "value": 3358201.10076,
+    "fr": "A/R Paris - Bangkok en avion",
+    "en": "Roundtrip[s] Paris - Bangkok by plane",
+    "es": "Viaje de ida y vuelta París - Bangkok en avión"
+  },
+  "aravionmarseille": {
+    "category": 13,
+    "value": 296753.93224,
+    "fr": "A/R Paris - Marseille en avion",
+    "en": "Roundtrip[s] Paris - Marseille by plane",
+    "es": "Viaje de ida y vuelta París - Marseille en avión"
+  },
+  "arcovoituragemarseille": {
+    "category": 13,
+    "value": 197875.02201402173,
+    "fr": "A/R Paris - Marseille en covoiturage",
+    "en": "Roundtrip[s] Paris - Marseille by carpooling",
+    "es": "Viaje de ida y vuelta Paris - Marseille en compartir"
+  },
   "email": {
     "category": 10,
     "value": 0.6876305826106472,
@@ -108,7 +150,7 @@
   },
   "rechercheweb": {
     "category": 10,
-    "value": 1.23,
+    "value": 1.2300000000000002,
     "fr": "recherche[s] sur le web",
     "en": "web search[es]",
     "es": "Búsqueda en la web"
@@ -206,7 +248,7 @@
   },
   "avion-moyencourrier": {
     "category": 4,
-    "value": 184.661,
+    "value": 184.66100000000003,
     "fr": "km en ;avion trajet moyen",
     "en": "km by ;plane medium-haul",
     "es": "km en ;avión medio recorrido"
@@ -500,7 +542,7 @@
   },
   "pomme": {
     "category": 9,
-    "value": 408.1949,
+    "value": 408.19489999999996,
     "fr": "kg de ;pomme",
     "en": "kg of ;apple",
     "es": "kg de ;manzanas"
@@ -647,7 +689,7 @@
   },
   "mangue": {
     "category": 9,
-    "value": 11655.508,
+    "value": 11655.508000000002,
     "fr": "kg de ;mangue (importée par avion)",
     "en": "kg of ;mango (imported by plane)",
     "es": "kg de ;mangos (importados por avión)"
@@ -1032,14 +1074,14 @@
   },
   "ordinateurfixeparticulier": {
     "category": 1,
-    "value": 473898.25088500004,
+    "value": 473898.250885,
     "fr": "ordinateur[s] fixe[s] sans écran (particulier)",
     "en": "desktop computer[s] without screen (personal)",
     "es": "Ordenadores de sobremesa"
   },
   "ordinateurfixeprofessionnel": {
     "category": 1,
-    "value": 535350.4798,
+    "value": 535350.4797999999,
     "fr": "ordinateur[s] fixe[s] sans écran (professionnel)",
     "en": "desktop computer[s] without screen (office)",
     "es": "Ordenadores de sobremesa (ofimáticos)"
@@ -1536,7 +1578,7 @@
   },
   "porc": {
     "category": 2,
-    "value": 6671.304949999999,
+    "value": 6671.30495,
     "fr": "kg de ;porc",
     "en": "kg of ;pork",
     "es": "kg de ;cerdo"
@@ -1900,14 +1942,14 @@
   },
   "galettefromage": {
     "category": 2,
-    "value": 2171.2999999999997,
+    "value": 2171.3,
     "fr": "kg de ;galette au fromage",
     "en": "kg of ;cheese patty",
     "es": "kg de ;tortita de queso"
   },
   "galettevegetale": {
     "category": 2,
-    "value": 1659.3,
+    "value": 1659.3000000000002,
     "fr": "kg de ;galette végétale",
     "en": "kg of ;vegetable patty",
     "es": "kg de ;tortita vegetal"
@@ -2227,12 +2269,12 @@
     "en": "Day[s] of domestic heating use in France",
     "es": "Día[s] de uso de calefacción doméstica en Francia"
   },
-  "foretenfrancejour": {
+  "foretenfranceannee": {
     "category": 13,
-    "value": 151636000000,
-    "fr": "Jour[s] d’absorption de CO2e par les forêts et les prairies en France",
-    "en": "Day[s] of CO2e absorption by forests and grasslands in France",
-    "es": "Día[s] de absorción de CO2e por bosques y praderas en Francia"
+    "value": 39000000000,
+    "fr": "Année[s] de stockage de CO2 par les forêts en France",
+    "en": "Year[s] of CO2 storage by forests in France",
+    "es": "Año[s] de almacenamiento de CO2 por parte de los bosques en Francia"
   },
   "climatisationenfrancejour": {
     "category": 13,
@@ -2278,7 +2320,7 @@
   },
   "avion-johannesburg-paris-rugby": {
     "category": 13,
-    "value": 140000000,
+    "value": 139787326.26,
     "fr": "A/R Johannesburg-Paris d’une équipe de rugby",
     "en": "Roundtrip[s] Johannesburg-Paris of a rugby team",
     "es": "Ida y vuelta Johannesburgo-París de un equipo de rugby"

@@ -21,6 +21,7 @@ const casPartiqueMapping = {
   'game-of-thrones': 60,
   friends: 5192,
   'harry-potter': 1176,
+  onepiece: 28320,
 }
 
 export const extractUsageNumeriqueValues = () => {
@@ -80,6 +81,26 @@ export const extractUsageNumeriqueValues = () => {
     } catch (error) {
       console.error(`Erreur pour ${slug}:`, error)
     }
+  }
+
+  const liveInsta = casPratiques.find((item) => item.slug === 'liveinstagram')
+  if (!liveInsta) {
+    console.warn('Cas pratique liveinstagram non trouvé')
+  } else {
+    engine.setSituation({
+      ['streaming . durée']: 30,
+      ['streaming . appareil']: 'smartphone',
+      ['streaming . qualité']: "'HD'",
+      ['streaming . réseau']: "'fixe'",
+    })
+
+    const result = evaluateNumber(engine, 'streaming') / 1000
+    const construction = evaluateNumber(engine, 'streaming . terminaux . construction') / 1000
+
+    console.log(result, construction)
+    const value = result - construction
+
+    liveInsta.total = value
   }
 
   const stockage = usageNumeriques.find((item) => item.slug === 'stockagedonnee')

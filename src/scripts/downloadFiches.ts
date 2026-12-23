@@ -66,19 +66,8 @@ const downloadEquivalent = async (page: Page, category: string, equivalent: stri
   const pdfBuffer1 = fs.readFileSync('./public/pdf/recto.pdf')
   const pdfBuffer2 = fs.readFileSync('./public/pdf/verso.pdf')
 
-  pdftk
-    .input([pdfBuffer1, pdfBuffer2])
-    .output()
-    .then((buf) => {
-      const path = `./public/pdf/${equivalent}.pdf`
-      fs.open(path, 'w', function (err, fd) {
-        fs.write(fd, buf, 0, buf.length, null, function () {
-          fs.close(fd, function () {
-            console.log('wrote the file successfully')
-          })
-        })
-      })
-    })
+  const buf = await pdftk.input([pdfBuffer1, pdfBuffer2]).output()
+  await fs.promises.writeFile(`./public/pdf/${equivalent}.pdf`, buf)
 }
 
 const getEquivalents = (type: string) => {
@@ -96,21 +85,27 @@ const getEquivalents = (type: string) => {
 
 const download = async (type: string) => {
   const browser = await chromium.launch()
-  const page = await browser.newPage()
+  try {
+    const page = await browser.newPage()
 
-  const equivalents = getEquivalents(type)
+    const equivalents = getEquivalents(type)
 
-  for (let i = 0; i < equivalents.length; i++) {
-    const { equivalent, category } = equivalents[i]
-    console.log('Download', equivalent)
-    await downloadEquivalent(page, category, equivalent)
+    for (let i = 0; i < equivalents.length; i++) {
+      const { equivalent, category } = equivalents[i]
+      console.log('Download', equivalent)
+      await downloadEquivalent(page, category, equivalent)
+    }
+
+    if (equivalents.length > 0) {
+      fs.rmSync('./public/pdf/recto.pdf')
+      fs.rmSync('./public/pdf/verso.pdf')
+    }
+  } finally {
+    await browser.close()
   }
-
-  if (equivalents.length > 0) {
-    fs.rmSync('./public/pdf/recto.pdf')
-    fs.rmSync('./public/pdf/verso.pdf')
-  }
-  browser.close()
 }
 
-download(process.argv[2])
+download(process.argv[2]).catch((error) => {
+  console.error('Erreur lors du téléchargement des fiches :', error)
+  process.exitCode = 1
+})

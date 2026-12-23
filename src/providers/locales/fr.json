@@ -640,7 +640,7 @@
         "aviationcivileenfrance": "Moyenne des émissions annuelles de 2013 à 2024 sur les vols intérieurs et vols internationaux au départ de France",
         "agricoleenfrancejour": "Moyenne des émissions annuelles de l’agriculture de 2013 à 2024 (79 MT CO₂e) rapportée à 1 jour. N’entrent pas dans le périmètre l’utilisation des terres, le changement d'affectation des terres et la foresterie.",
         "chauffageenfrancejour": "Moyenne des émissions annuelles liées au chauffage, à l’eau chaude sanitaire et à la cuisson de 2013 à 2024 (43,32 Mt CO2 e), rapportée à 1 jour",
-        "foretenfrancejour": "Absorption inventoriée en 2024 (51,1 MT CO₂e), rapportée à 1 jour.",
+        "foretenfranceannee": "Moyenne inventoriée sur la période 2016-2024.",
         "climatisationenfrancejour": "Émissions inventoriées en 2024 (1,196 MT CO₂e), rapportées à 1 jour.",
         "voiturefrancaiseheure": "Moyenne des émissions annuelles des voitures particulières thermiques de 2013 à 2024 (70,7 Mt CO2 e) rapportée à l’heure.",
         "numeriqueenfrancejour": "Émissions annuelles en 2022 liées à la fabrication, à la distribution, à l’utilisation et à la fin de vie des appareils, rapportées à la journée.",
@@ -697,7 +697,13 @@
         "voiture-lille-nimes": "Sont incluses les émissions directes, la construction des véhicules (fabrication, maintenance et fin de vie) et la production et distribution de carburant et d'électricité. La construction des infrastructures (routes, rails, aéroports...) n'est pas incluse.",
         "francais": "Les Français émettent en moyenne 8,2 tonnes de CO₂e par an. Cette moyenne varie beaucoup selon les modes de vie, l’utilisation ou non de la voiture, les achats et la consommation, l’habitation en maison ou en appartement, le mode de chauffage, l’alimentation, etc.",
         "game-of-thrones": "Un épisode de Game of Thrones dure en moyenne 1 h. La donnée est calculée sur une heure de streaming en haute définition, sur une télévision, en connexion Wi-Fi.",
-        "friends": "L’intégrale de Friends est composée de 236 épisodes d'environ 20 min. La donnée est calculée sur une heure de streaming en haute définition, sur une télévision, en connexion Wi-Fi."
+        "friends": "L’intégrale de Friends est composée de 236 épisodes d'environ 20 min. La donnée est calculée sur une heure de streaming en haute définition, sur une télévision, en connexion Wi-Fi.",
+        "onepiece": "1180 épisodes, 24 minutes par épisode en prenant en compte les génériques.",
+        "liveinstagram": "session de 30 minutes.",
+        "arparistokyo": "Déplacement par avion trajet très long. Distance totale parcourue :  19424 km. Sont incluses les émissions directes, la construction des véhicules (fabrication, maintenance et fin de vie) et la production et distribution de carburant et d'électricité. La construction des infrastructures (routes, rails, aéroports...) n'est pas incluse.",
+        "arparisbangkok": "Déplacement par avion trajet très long. Distance totale parcourue :  18877 km. Sont incluses les émissions directes, la construction des véhicules (fabrication, maintenance et fin de vie) et la production et distribution de carburant et d'électricité. La construction des infrastructures (routes, rails, aéroports...) n'est pas incluse.",
+        "aravionmarseille": "Déplacement par avion trajet court. Distance totale parcourue : 1321 km. Sont incluses les émissions directes, la construction des véhicules (fabrication, maintenance et fin de vie) et la production et distribution de carburant et d'électricité. La construction des infrastructures (routes, rails, aéroports...) n'est pas incluse.",
+        "arcovoituragemarseille": "Déplacement dans une voiture moyenne fait à 2. Distance totale parcourue : 1548 km."
       }
     },
     "usage-numerique": {

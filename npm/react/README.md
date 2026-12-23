@@ -356,7 +356,7 @@ Liste des équivalents à comparer parmis la liste suivante :
   - aviationcivileenfrance : annés d’émissions de l’aviation civile en France
   - agricoleenfrancejour : jour d'activité agricole en France
   - chauffageenfrancejour : jour d'utilisation du chauffage domestique en France
-  - foretenfrancejour : jour d’absorption de CO2e par les forêts et les prairies en France
+  - foretenfranceannee : année de stockage de CO2 par les forêts en France
   - climatisationenfrancejour : jour d'utilisation des climatisations domestiques en France
   - voiturefrancaiseheure : heure de circulation des voitures particulières en France
   - numeriqueenfrancejour : jour de fonctionnement du numérique en France

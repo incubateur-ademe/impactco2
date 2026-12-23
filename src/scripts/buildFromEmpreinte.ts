@@ -1,12 +1,13 @@
 import axios from 'axios'
 import fs from 'fs'
+import { casPratiques } from '../data/categories/caspratiques'
 import { deplacements } from '../data/categories/deplacement'
 import { electromenager } from '../data/categories/electromenager'
 import { habillements } from '../data/categories/habillement'
 import { mobiliers } from '../data/categories/mobilier'
 import { numeriques } from '../data/categories/numerique'
 import { repas } from '../data/categories/repas'
-import { Equivalent } from '../../types/equivalent'
+import { ComputedEquivalent, Equivalent } from '../../types/equivalent'
 
 type TransportSubEquivalent = {
   display?: { min?: number; max?: number }
@@ -236,6 +237,28 @@ const buildTransportFromEmpreinte = async () => {
     return equivalent
   })
   writeCategoryTs('deplacement.ts', 'deplacements', finalResult as Equivalent[])
+
+  const avion = deplacements.find((item) => item.slug === 'avion')
+  const avionLongPerKm =
+    avion?.ecvs?.find((item) => item.subtitle === 'longcourrier')?.ecv.reduce((acc, { value }) => acc + value, 0) || 0
+  const avionCourtPerKm =
+    avion?.ecvs?.find((item) => item.subtitle === 'courtcourrier')?.ecv.reduce((acc, { value }) => acc + value, 0) || 0
+
+  const parisJohannesburg = casPratiques.find(
+    (item) => item.slug === 'avion-johannesburg-paris-rugby'
+  ) as ComputedEquivalent
+  parisJohannesburg.total = 45 * 17462 * avionLongPerKm
+
+  const parisTokyo = casPratiques.find((item) => item.slug === 'arparistokyo') as ComputedEquivalent
+  parisTokyo.total = 19424.26 * avionLongPerKm
+
+  const parisBangkok = casPratiques.find((item) => item.slug === 'arparisbangkok') as ComputedEquivalent
+  parisBangkok.total = 18877.54 * avionLongPerKm
+
+  const parisMarseille = casPratiques.find((item) => item.slug === 'aravionmarseille') as ComputedEquivalent
+  parisMarseille.total = 1321.42 * avionCourtPerKm
+
+  writeCategoryTs('caspratiques.ts', 'casPratiques', casPratiques as Equivalent[])
 }
 
 const buildFromEmpreinte = async (key: string) => {

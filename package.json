@@ -28,6 +28,7 @@
     "postbuild": "next-sitemap",
     "webpack": "dotenv run -- webpack",
     "import:faqs": "tsx src/scripts/importFAQs.ts",
+    "update:equivalents": "bash scripts/update-equivalents.sh",
     "stats:biz": "tsx src/scripts/getBizStats.ts",
     "stats": "tsx src/scripts/getStats.ts",
     "stats:yearly": "tsx src/scripts/getYearlyStats.ts",

@@ -30,6 +30,10 @@ Lors du premier lancement des tests end-to-end, une installation de Playwright p
 
 Les tests end-to-end nécessitent que le serveur web local soit lancé.
 
+`pnpm update:equivalents-values` met à jour les valeurs de `src/utils/Equivalent/values.json` à partir
+des équivalents des catégories. Les équivalents absents du fichier doivent d'abord y être ajoutés
+avec leurs traductions.
+
 ## Variable d'environnement
 
 Il vous faut un fichier `.env` dont les valeurs sont documentées dans `.env.dist`

@@ -23,8 +23,8 @@ Fromage à pâte dure,6.27838,Alimentation,fromagedure,https://impactco2.fr/outi
 Fromage à pâte molle,5.144405000000001,Alimentation,fromagemolle,https://impactco2.fr/outils/alimentation/fromagemolle
 Fromage blanc 0%,1.8096299999999998,Alimentation,fromageblanc,https://impactco2.fr/outils/alimentation/fromageblanc
 Fromage bleu,6.164963333333335,Alimentation,fromagebleu,https://impactco2.fr/outils/alimentation/fromagebleu
-Galette au fromage,2.1712999999999996,Alimentation,galettefromage,https://impactco2.fr/outils/alimentation/galettefromage
-Galette végétale,1.6593,Alimentation,galettevegetale,https://impactco2.fr/outils/alimentation/galettevegetale
+Galette au fromage,2.1713,Alimentation,galettefromage,https://impactco2.fr/outils/alimentation/galettefromage
+Galette végétale,1.6593000000000002,Alimentation,galettevegetale,https://impactco2.fr/outils/alimentation/galettevegetale
 Haché végétal,2.052,Alimentation,hachevegetal,https://impactco2.fr/outils/alimentation/hachevegetal
 Haricots rouges,0.858543,Alimentation,haricotsrouges,https://impactco2.fr/outils/alimentation/haricotsrouges
 Huitres,5.328231000000001,Alimentation,huitres,https://impactco2.fr/outils/alimentation/huitres
@@ -46,7 +46,7 @@ Pâtes (sèches),1.9795,Alimentation,pates,https://impactco2.fr/outils/alimentat
 Pizza quatre fromages,3.5994,Alimentation,pizza,https://impactco2.fr/outils/alimentation/pizza
 Pois chiches,0.8985430000000001,Alimentation,poischiches,https://impactco2.fr/outils/alimentation/poischiches
 Pomme de terre nouvelle,0.7062605000000001,Alimentation,pommedeterre,https://impactco2.fr/outils/alimentation/pommedeterre
-Porc,6.671304949999999,Alimentation,porc,https://impactco2.fr/outils/alimentation/porc
+Porc,6.67130495,Alimentation,porc,https://impactco2.fr/outils/alimentation/porc
 Poulet,4.56043,Alimentation,poulet,https://impactco2.fr/outils/alimentation/poulet
 Repas avec du boeuf,4.97,Alimentation,repasavecduboeuf,https://impactco2.fr/outils/alimentation/repasavecduboeuf
 Repas avec du cabillaud,2.43,Alimentation,repasavecdupoissonblanc,https://impactco2.fr/outils/alimentation/repasavecdupoissonblanc
@@ -77,22 +77,26 @@ Lait de vache,1.1505,Boisson,laitdevache,https://impactco2.fr/outils/boisson/lai
 Soda,0.49333000000000005,Boisson,soda,https://impactco2.fr/outils/boisson/soda
 Thé,0.043587,Boisson,the,https://impactco2.fr/outils/boisson/the
 Vin,1.2686300000000001,Boisson,vin,https://impactco2.fr/outils/boisson/vin
-A/R Johannesburg-Paris d’une équipe de rugby,140000,Cas pratiques,avion-johannesburg-paris-rugby,https://impactco2.fr/outils/caspratiques/avion-johannesburg-paris-rugby
+A/R Johannesburg-Paris d’une équipe de rugby,139787.32626,Cas pratiques,avion-johannesburg-paris-rugby,https://impactco2.fr/outils/caspratiques/avion-johannesburg-paris-rugby
 A/R Lille - Nîmes en voiture,481.1379734242751,Cas pratiques,voiture-lille-nimes,https://impactco2.fr/outils/caspratiques/voiture-lille-nimes
+A/R Paris - Bangkok en avion,3358.20110076,Cas pratiques,arparisbangkok,https://impactco2.fr/outils/caspratiques/arparisbangkok
 A/R Paris - Berlin en TGV,7.26,Cas pratiques,tgv-paris-berlin,https://impactco2.fr/outils/caspratiques/tgv-paris-berlin
+A/R Paris - Marseille en avion,296.75393224,Cas pratiques,aravionmarseille,https://impactco2.fr/outils/caspratiques/aravionmarseille
+A/R Paris - Marseille en covoiturage,197.87502201402174,Cas pratiques,arcovoituragemarseille,https://impactco2.fr/outils/caspratiques/arcovoituragemarseille
 A/R Paris - Marseille en TGV,4.4,Cas pratiques,tgv-paris-marseille,https://impactco2.fr/outils/caspratiques/tgv-paris-marseille
 A/R Paris - New-York en avion,2060,Cas pratiques,avion-pny,https://impactco2.fr/outils/caspratiques/avion-pny
+A/R Paris - Tokyo en avion,3455.45930844,Cas pratiques,arparistokyo,https://impactco2.fr/outils/caspratiques/arparistokyo
 Année  d’émissions du chauffage domestique en France,43320025000,Cas pratiques,chauffageenfrance,https://impactco2.fr/outils/caspratiques/chauffageenfrance
 Année d’émissions de l’aviation civile en France,4380000000,Cas pratiques,aviationcivileenfrance,https://impactco2.fr/outils/caspratiques/aviationcivileenfrance
 Année d’émissions de la population en France,562569200000,Cas pratiques,populationfrancaise,https://impactco2.fr/outils/caspratiques/populationfrancaise
 Année d’émissions des voitures particulières en France,70700135000,Cas pratiques,voiturefrancaisean,https://impactco2.fr/outils/caspratiques/voiturefrancaisean
 Année d’émissions du numérique en France,29500000000,Cas pratiques,numeriqueenfrance,https://impactco2.fr/outils/caspratiques/numeriqueenfrance
 Année d’émissions du parc bovin en France,38032000000,Cas pratiques,parcbovin,https://impactco2.fr/outils/caspratiques/parcbovin
+Année de stockage de CO2 par les forêts en France,39000000,Cas pratiques,foretenfranceannee,https://impactco2.fr/outils/caspratiques/foretenfranceannee
 Empreinte carbone d'un citoyen français,8200,Cas pratiques,francais,https://impactco2.fr/outils/caspratiques/francais
 Game of Thrones en streaming,0.013806117492013256,Cas pratiques,game-of-thrones,https://impactco2.fr/outils/caspratiques/game-of-thrones
 Heure de circulation des voitures particulières en France,8071000,Cas pratiques,voiturefrancaiseheure,https://impactco2.fr/outils/caspratiques/voiturefrancaiseheure
 Intégrale de Friends en streaming,1.1946893669755454,Cas pratiques,friends,https://impactco2.fr/outils/caspratiques/friends
-Jour d’absorption de CO2e par les forêts et les prairies en France,151636000,Cas pratiques,foretenfrancejour,https://impactco2.fr/outils/caspratiques/foretenfrancejour
 Jour d'activité agricole en France,216439000,Cas pratiques,agricoleenfrancejour,https://impactco2.fr/outils/caspratiques/agricoleenfrancejour
 Jour d'utilisation des climatisations domestiques en France,3277000,Cas pratiques,climatisationenfrancejour,https://impactco2.fr/outils/caspratiques/climatisationenfrancejour
 Jour d'utilisation du chauffage domestique en France,118685000,Cas pratiques,chauffageenfrancejour,https://impactco2.fr/outils/caspratiques/chauffageenfrancejour
@@ -102,6 +106,7 @@ Jour de fonctionnement d’un campus de data center en France,185000,Cas pratiqu
 Jour de fonctionnement du numérique en France,80822000,Cas pratiques,numeriqueenfrancejour,https://impactco2.fr/outils/caspratiques/numeriqueenfrancejour
 Jour de traitement des déchets et eaux usées domestiques,5178000,Cas pratiques,traitementdechetsjour,https://impactco2.fr/outils/caspratiques/traitementdechetsjour
 Journée au ski,48.9,Cas pratiques,ski,https://impactco2.fr/outils/caspratiques/ski
+Live Instagram chez soi,0.006255630346006624,Cas pratiques,liveinstagram,https://impactco2.fr/outils/caspratiques/liveinstagram
 Maison neuve,50000,Cas pratiques,maisonneuve,https://impactco2.fr/outils/caspratiques/maisonneuve
 Marathon des films Harry Potter en streaming,0.2705999028434598,Cas pratiques,harry-potter,https://impactco2.fr/outils/caspratiques/harry-potter
 Nuit au camping,1.4,Cas pratiques,camping,https://impactco2.fr/outils/caspratiques/camping
@@ -109,6 +114,7 @@ Nuit dans un hôtel,4.3,Cas pratiques,hotel,https://impactco2.fr/outils/casprati
 Nuit dans une location saisonnière,5.2,Cas pratiques,location,https://impactco2.fr/outils/caspratiques/location
 Nuit dans une résidence secondaire,7,Cas pratiques,residencesecondaire,https://impactco2.fr/outils/caspratiques/residencesecondaire
 Objectif citoyen pour 2050,2000,Cas pratiques,2050,https://impactco2.fr/outils/caspratiques/2050
+One Piece Streaming,6.5164874562302515,Cas pratiques,onepiece,https://impactco2.fr/outils/caspratiques/onepiece
 Remplissage de piscine,7.54,Cas pratiques,piscine,https://impactco2.fr/outils/caspratiques/piscine
 Tour de la terre en voiture,15280.519328890012,Cas pratiques,terre-voiture,https://impactco2.fr/outils/caspratiques/terre-voiture
 Chaudière à bûches,3.6913233328274635,Chauffage,chaudiereabois,https://impactco2.fr/outils/chauffage/chaudiereabois
@@ -177,7 +183,7 @@ Laitue,0.868145,Fruits et légumes,laitue,https://impactco2.fr/outils/fruitsetle
 Mâche,0.868145,Fruits et légumes,mache,https://impactco2.fr/outils/fruitsetlegumes/mache
 Maïs,0.568793,Fruits et légumes,mais,https://impactco2.fr/outils/fruitsetlegumes/mais
 Mandarine,0.4684038,Fruits et légumes,mandarine,https://impactco2.fr/outils/fruitsetlegumes/mandarine
-Mangue (importée par avion),11.655508,Fruits et légumes,mangue,https://impactco2.fr/outils/fruitsetlegumes/mangue
+Mangue (importée par avion),11.655508000000001,Fruits et légumes,mangue,https://impactco2.fr/outils/fruitsetlegumes/mangue
 Mangue (importée par bateau),0.727508,Fruits et légumes,manguebateau,https://impactco2.fr/outils/fruitsetlegumes/manguebateau
 Melon,0.978343,Fruits et légumes,melon,https://impactco2.fr/outils/fruitsetlegumes/melon
 Mûre,1.2475079999999998,Fruits et légumes,mure,https://impactco2.fr/outils/fruitsetlegumes/mure
@@ -197,7 +203,7 @@ Petit pois,0.701761,Fruits et légumes,petitpois,https://impactco2.fr/outils/fru
 Poire,0.387319,Fruits et légumes,poire,https://impactco2.fr/outils/fruitsetlegumes/poire
 Poireau,0.6113778000000001,Fruits et légumes,poireau,https://impactco2.fr/outils/fruitsetlegumes/poireau
 Poivron,0.7154,Fruits et légumes,poivron,https://impactco2.fr/outils/fruitsetlegumes/poivron
-Pomme,0.4081949,Fruits et légumes,pomme,https://impactco2.fr/outils/fruitsetlegumes/pomme
+Pomme,0.40819489999999997,Fruits et légumes,pomme,https://impactco2.fr/outils/fruitsetlegumes/pomme
 Potiron,0.6382329999999999,Fruits et légumes,potiron,https://impactco2.fr/outils/fruitsetlegumes/potiron
 Prune,1.0345215,Fruits et légumes,prune,https://impactco2.fr/outils/fruitsetlegumes/prune
 Radis,0.3847324,Fruits et légumes,radis,https://impactco2.fr/outils/fruitsetlegumes/radis
@@ -268,8 +274,8 @@ Clef usb,5.213193,Numérique,clefusb,https://impactco2.fr/outils/numerique/clefu
 Disque dur externe,12.57306,Numérique,disquedur,https://impactco2.fr/outils/numerique/disquedur
 Écran d'ordinateur,83.91315922499999,Numérique,ecran,https://impactco2.fr/outils/numerique/ecran
 Enceinte connectée,82.12895,Numérique,enceintebluetooth,https://impactco2.fr/outils/numerique/enceintebluetooth
-Ordinateur fixe sans écran (particulier),473.89825088500004,Numérique,ordinateurfixeparticulier,https://impactco2.fr/outils/numerique/ordinateurfixeparticulier
-Ordinateur fixe sans écran (professionnel),535.3504798,Numérique,ordinateurfixeprofessionnel,https://impactco2.fr/outils/numerique/ordinateurfixeprofessionnel
+Ordinateur fixe sans écran (particulier),473.898250885,Numérique,ordinateurfixeparticulier,https://impactco2.fr/outils/numerique/ordinateurfixeparticulier
+Ordinateur fixe sans écran (professionnel),535.3504797999999,Numérique,ordinateurfixeprofessionnel,https://impactco2.fr/outils/numerique/ordinateurfixeprofessionnel
 Ordinateur portable,160.431222425,Numérique,ordinateurportable,https://impactco2.fr/outils/numerique/ordinateurportable
 Smartphone,57.3159736,Numérique,smartphone,https://impactco2.fr/outils/numerique/smartphone
 SSD externe,135.1798325,Numérique,ssd,https://impactco2.fr/outils/numerique/ssd
@@ -280,7 +286,7 @@ Vidéoprojecteur,52.1944,Numérique,videoprojecteur,https://impactco2.fr/outils/
 Autocar thermique,0.03756,Transport,autocar,https://impactco2.fr/outils/transport/autocar
 Avion trajet court,0.224572,Transport,avion-courtcourrier,https://impactco2.fr/outils/transport/avion-courtcourrier
 Avion trajet long,0.177894,Transport,avion-longcourrier,https://impactco2.fr/outils/transport/avion-longcourrier
-Avion trajet moyen,0.184661,Transport,avion-moyencourrier,https://impactco2.fr/outils/transport/avion-moyencourrier
+Avion trajet moyen,0.18466100000000002,Transport,avion-moyencourrier,https://impactco2.fr/outils/transport/avion-moyencourrier
 Avion trajet moyen à long,0.166794,Transport,avion-moyenlongcourrier,https://impactco2.fr/outils/transport/avion-moyenlongcourrier
 Bus électrique,0.0217,Transport,buselectrique,https://impactco2.fr/outils/transport/buselectrique
 Bus thermique,0.12242,Transport,busthermique,https://impactco2.fr/outils/transport/busthermique
@@ -402,7 +408,7 @@ Voiture thermique (SUV - Essence - 1 personne),0.3820129832222503,Transport,voit
 Email,0.0006876305826106473,Usage numérique,email,https://impactco2.fr/outils/usagenumerique/email
 Go de données (1 an de stockage dans le cloud),0.0006094622738864915,Usage numérique,stockagedonnee,https://impactco2.fr/outils/usagenumerique/stockagedonnee
 Go de données (téléchargement),0.00950468087,Usage numérique,telechargement,https://impactco2.fr/outils/usagenumerique/telechargement
-Recherche sur le web,0.00123,Usage numérique,rechercheweb,https://impactco2.fr/outils/usagenumerique/rechercheweb
+Recherche sur le web,0.0012300000000000002,Usage numérique,rechercheweb,https://impactco2.fr/outils/usagenumerique/rechercheweb
 Spam,0.00373863698,Usage numérique,spam,https://impactco2.fr/outils/usagenumerique/spam
 Streaming vidéo,0.013806117492013246,Usage numérique,streamingvideo,https://impactco2.fr/outils/usagenumerique/streamingvideo
 Visioconférence,0.01719586966065377,Usage numérique,visioconference,https://impactco2.fr/outils/usagenumerique/visioconference
