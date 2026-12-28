@@ -1,4 +1,4 @@
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import EquivalentIcon from 'components/base/EquivalentIcon'
 import Ademe from 'components/base/Logo/Ademe'

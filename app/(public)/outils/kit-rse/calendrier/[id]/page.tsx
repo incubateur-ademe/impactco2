@@ -1,4 +1,4 @@
-import { Metadata, ResolvingMetadata } from 'next'
+import type { Metadata, ResolvingMetadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getCalendarEventById, getCalendarEvents } from 'src/serverFunctions/calendarEvent'
 import EventPage from 'src/views/EventPage'

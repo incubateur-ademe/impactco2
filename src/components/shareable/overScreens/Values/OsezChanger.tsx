@@ -1,5 +1,5 @@
 import dynamic from 'next/dynamic'
-import { OverScreenInfo } from 'types/overscreen'
+import type { OverScreenInfo } from 'types/overscreen'
 import Actions from 'src/components/outils/equivalents/actions/Actions'
 import Integrate from '../Integrate'
 import Share from '../Share'

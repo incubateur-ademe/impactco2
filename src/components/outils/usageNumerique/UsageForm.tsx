@@ -1,8 +1,8 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import { SetStateAction } from 'preact/compat'
-import { Dispatch } from 'react'
+import type { SetStateAction } from 'preact/compat'
+import type { Dispatch } from 'react'
 import useParamContext from 'src/providers/ParamProvider'
 import useTrackingContext from 'src/providers/TrackingProvider'
 import { track } from 'utils/matomo'

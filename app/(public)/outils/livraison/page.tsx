@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import LivraisonPage from 'src/views/LivraisonPage'
 import RedirectSimulateur from 'src/components/outils/livraison/RedirectSimulateur'
 import { toolsJsonLd } from 'src/utils/jsonLd'

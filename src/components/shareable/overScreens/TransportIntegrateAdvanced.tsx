@@ -2,7 +2,8 @@
 
 import classNames from 'classnames'
 import { useTranslations } from 'next-intl'
-import { ReactNode, useState } from 'react'
+import type { ReactNode } from 'react'
+import { useState } from 'react'
 import DropdownArrowDownIcon from 'src/components/base/icons/dropdown-arrow-down'
 import DropdownArrowUpIcon from 'src/components/base/icons/dropdown-arrow-up'
 import styles from './TransportIntegrateAdvanced.module.css'

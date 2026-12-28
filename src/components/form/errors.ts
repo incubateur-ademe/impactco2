@@ -1,5 +1,6 @@
 import { useMemo } from 'react'
-import { ZodError, treeifyError } from 'zod'
+import type { ZodError } from 'zod'
+import { treeifyError } from 'zod'
 
 const findError = (id: string, errors?: ZodError<Record<string, unknown>> | null) => {
   if (!errors) {

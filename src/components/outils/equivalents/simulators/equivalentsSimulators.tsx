@@ -1,4 +1,4 @@
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import { UsageNumeriqueProvider } from 'src/providers/UsageNumeriqueProvider'
 import UsageNumeriqueEquivalentSimulator from './UsageNumeriqueEquivalentSimulator'
 

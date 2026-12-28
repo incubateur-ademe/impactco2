@@ -1,4 +1,4 @@
-import { Equivalent } from 'types/equivalent'
+import type { Equivalent } from 'types/equivalent'
 
 export const alimentation = [
   {

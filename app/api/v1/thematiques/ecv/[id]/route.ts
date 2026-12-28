@@ -1,4 +1,5 @@
-import { NextRequest, NextResponse } from 'next/server'
+import type { NextRequest } from 'next/server'
+import { NextResponse } from 'next/server'
 import { computedEquivalents } from 'src/providers/equivalents'
 import { z } from 'zod'
 import { categories } from 'data/categories'

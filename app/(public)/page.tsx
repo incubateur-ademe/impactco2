@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import { homeJsonLd } from 'utils/jsonLd'
 import Home from 'components/home/Home'
 import Suggestion from 'components/layout/Suggestion'

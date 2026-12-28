@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import DocumentationUsageNumeriqueSlugPage from 'src/views/DocumentationUsageNumeriqueSlugPage'
 
 export const metadata: Metadata = {

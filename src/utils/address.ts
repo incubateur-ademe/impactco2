@@ -1,4 +1,4 @@
-import { Address as AddressType } from 'types/address'
+import type { Address as AddressType } from 'types/address'
 
 export const displayAddress = (address: AddressType) => {
   if (!address) {

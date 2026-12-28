@@ -2,7 +2,8 @@
 
 import classNames from 'classnames'
 import Image from 'next/image'
-import { KeyboardEvent, createRef, useCallback, useRef, useState } from 'react'
+import type { KeyboardEvent } from 'react'
+import { createRef, useCallback, useRef, useState } from 'react'
 import Link from 'components/base/buttons/Link'
 import CheckRoundIcon from 'components/base/icons/check-round'
 import styles from './Quotes.module.css'

@@ -1,5 +1,6 @@
 import classNames from 'classnames'
-import React, { ButtonHTMLAttributes, ForwardedRef, ReactNode, forwardRef } from 'react'
+import type { ButtonHTMLAttributes, ForwardedRef, ReactNode } from 'react'
+import React, { forwardRef } from 'react'
 import buttonStyles from './Button.module.css'
 import linkStyles from './Link.module.css'
 

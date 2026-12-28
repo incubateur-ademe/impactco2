@@ -1,6 +1,7 @@
 import classNames from 'classnames'
 import { track } from 'utils/matomo'
-import CustomParam, { CustomParamValue } from './CustomParam'
+import type { CustomParamValue } from './CustomParam'
+import CustomParam from './CustomParam'
 import styles from './CustomParam.module.css'
 
 const CustomParams = ({

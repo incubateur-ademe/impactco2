@@ -2,9 +2,10 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import useParamContext from 'src/providers/ParamProvider'
-import { Category } from 'types/category'
+import type { Category } from 'types/category'
 import ClipboardBox from 'components/base/ClipboardBox'
-import CustomParam, { CustomParamValue } from './CustomParam'
+import type { CustomParamValue } from './CustomParam'
+import CustomParam from './CustomParam'
 import CustomParams from './CustomParams'
 import { getComparateurParams, getCustomParams } from './CustomParamsValues'
 import IntegratePreview from './IntegratePreview'

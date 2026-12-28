@@ -2,7 +2,8 @@
 
 import rules from '@incubateur-ademe/publicodes-acv-numerique'
 import Engine from 'publicodes'
-import React, { ReactNode, useContext, useMemo } from 'react'
+import type { ReactNode } from 'react'
+import React, { useContext, useMemo } from 'react'
 
 const UsageNumeriqueContext = React.createContext<{
   engine: Engine

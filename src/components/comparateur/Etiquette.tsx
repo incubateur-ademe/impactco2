@@ -1,8 +1,9 @@
 'use client'
 
 import classNames from 'classnames'
-import { ForwardedRef, forwardRef, useEffect, useState } from 'react'
-import { Language } from 'types/equivalent'
+import type { ForwardedRef } from 'react'
+import { forwardRef, useEffect, useState } from 'react'
+import type { Language } from 'types/equivalent'
 import ColumnEquivalent from 'components/externalModules/shopify/ColumnEquivalent'
 import EmptyEquivalent from 'components/externalModules/shopify/EmptyEquivalent'
 import Equivalent from 'components/externalModules/shopify/Equivalent'

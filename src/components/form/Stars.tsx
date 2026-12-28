@@ -2,7 +2,7 @@
 
 import classNames from 'classnames'
 import { useState } from 'react'
-import { ZodError } from 'zod'
+import type { ZodError } from 'zod'
 import ErrorIcon from 'components/base/icons/error'
 import FullStarIcon from 'components/base/icons/full-star'
 import StarIcon from 'components/base/icons/star'

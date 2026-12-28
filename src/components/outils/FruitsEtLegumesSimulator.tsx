@@ -3,7 +3,7 @@
 import { useTranslations } from 'next-intl'
 import useParamContext from 'src/providers/ParamProvider'
 import useTrackingContext from 'src/providers/TrackingProvider'
-import { Category } from 'types/category'
+import type { Category } from 'types/category'
 import { categories } from 'data/categories'
 import { track } from 'utils/matomo'
 import { monthsOptions } from 'utils/months'

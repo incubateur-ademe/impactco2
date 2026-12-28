@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import EtiquettePage from 'src/views/EtiquettePage'
 import { toolsJsonLd } from 'src/utils/jsonLd'
 import { metaDescriptions, metaTitles } from 'utils/meta'

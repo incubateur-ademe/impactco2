@@ -2,8 +2,8 @@
 
 import QRCode from 'qrcode'
 import React, { useEffect } from 'react'
-import { Category } from 'types/category'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { Category } from 'types/category'
+import type { ComputedEquivalent } from 'types/equivalent'
 import Ademe from 'components/base/Logo/Ademe'
 import Logo from 'components/base/Logo/ImpactCO2'
 import Marianne from 'components/base/Logo/Marianne'

@@ -1,5 +1,6 @@
-import { NextRequest, NextResponse } from 'next/server'
-import { Equivalent, Language } from 'types/equivalent'
+import type { NextRequest } from 'next/server'
+import { NextResponse } from 'next/server'
+import type { Equivalent, Language } from 'types/equivalent'
 import { z } from 'zod'
 import { deplacements } from 'data/categories/deplacement'
 import { getName } from 'utils/Equivalent/equivalent'

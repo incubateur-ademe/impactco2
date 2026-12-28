@@ -1,10 +1,11 @@
 'use client'
 
 import classNames from 'classnames'
-import { Dispatch, SetStateAction, useCallback, useEffect, useRef } from 'react'
-import { Address } from 'types/address'
+import type { Dispatch, SetStateAction } from 'react'
+import { useCallback, useEffect, useRef } from 'react'
+import type { Address } from 'types/address'
 import { displayAddress } from 'utils/address'
-import { Point } from 'hooks/useItineraries'
+import type { Point } from 'hooks/useItineraries'
 import styles from './Suggestions.module.css'
 
 const Suggestions = ({

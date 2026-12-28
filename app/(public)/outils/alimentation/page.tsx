@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import AlimentationPage from 'src/views/AlimentationPage'
 import { toolsJsonLd } from 'utils/jsonLd'
 import { metaDescriptions, metaTitles } from 'utils/meta'

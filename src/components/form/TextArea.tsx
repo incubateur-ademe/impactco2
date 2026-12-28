@@ -1,6 +1,6 @@
 import classNames from 'classnames'
-import { TextareaHTMLAttributes } from 'react'
-import { ZodError } from 'zod'
+import type { TextareaHTMLAttributes } from 'react'
+import type { ZodError } from 'zod'
 import ErrorIcon from 'components/base/icons/error'
 import useError from './errors'
 import styles from './Input.module.css'

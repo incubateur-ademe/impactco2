@@ -1,6 +1,6 @@
 import * as Sentry from '@sentry/nextjs'
 import { randomBytes } from 'crypto'
-import { NextRequest } from 'next/server'
+import type { NextRequest } from 'next/server'
 import { prismaClient } from 'utils/prismaClient'
 
 export const trackAPIRequest = async (request: NextRequest, api: string) => {

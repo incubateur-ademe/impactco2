@@ -1,6 +1,7 @@
 'use client'
 
-import { RefObject, useEffect, useState } from 'react'
+import type { RefObject } from 'react'
+import { useEffect, useState } from 'react'
 import { track } from 'utils/matomo'
 import useTheme from 'components/layout/UseTheme'
 

@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import MentionsLegalesPage from 'src/views/MentionsLegalesPage'
 import Suggestion from 'components/layout/Suggestion'
 

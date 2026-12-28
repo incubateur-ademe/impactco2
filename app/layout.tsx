@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import 'utils/fonts.css'
 import 'utils/styles.css'
 import 'utils/variables.css'

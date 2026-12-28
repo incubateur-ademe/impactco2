@@ -1,5 +1,6 @@
-import { ReactNode, Suspense } from 'react'
-import { Category as CategoryType } from 'types/category'
+import type { ReactNode } from 'react'
+import { Suspense } from 'react'
+import type { Category as CategoryType } from 'types/category'
 import Sources from 'components/base/Sources'
 import Breadcrumbs from 'components/breadcrumbs/Breadcrumbs'
 import Examples from 'components/examples/Examples'

@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import { Address } from 'types/address'
+import type { Address } from 'types/address'
 
 const layers = ['city', 'street', 'house']
 

@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef } from 'react'
-import { Language } from 'types/equivalent'
+import type { Language } from 'types/equivalent'
 import '../../utils/fonts.css'
 import InternalEtiquette from 'components/comparateur/Etiquette'
 import './color.css'

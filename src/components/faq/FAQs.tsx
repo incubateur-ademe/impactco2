@@ -1,8 +1,9 @@
 'use server'
 
-import { FAQ, FAQCategory } from 'types/faq'
+import type { FAQ, FAQCategory } from 'types/faq'
 import { getFAQs } from 'utils/faq'
-import FAQsList, { FAQSListProps } from './FAQsList'
+import type { FAQSListProps } from './FAQsList'
+import FAQsList from './FAQsList'
 import { faqCategoriesOrder } from './faqsOrder'
 
 const FAQs = async ({

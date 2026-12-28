@@ -1,4 +1,5 @@
-import { HeadObjectCommand, PutObjectCommand, PutObjectCommandInput, S3Client } from '@aws-sdk/client-s3'
+import type { PutObjectCommandInput } from '@aws-sdk/client-s3'
+import { HeadObjectCommand, PutObjectCommand, S3Client } from '@aws-sdk/client-s3'
 import fs from 'fs'
 import path from 'path'
 import { Readable } from 'stream'

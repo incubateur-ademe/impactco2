@@ -1,6 +1,6 @@
 import { computedEquivalents } from 'src/providers/equivalents'
-import { ComputedEquivalent, Language } from 'types/equivalent'
-import { Question } from 'types/question'
+import type { ComputedEquivalent, Language } from 'types/equivalent'
+import type { Question } from 'types/question'
 import { getName } from 'utils/Equivalent/equivalent'
 import AvocatPoisson from './infos/AvocatPoisson'
 import BoeufTGV from './infos/BoeufTGV'

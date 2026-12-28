@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { CalendarEvent } from 'src/serverFunctions/calendarEvent'
+import type { CalendarEvent } from 'src/serverFunctions/calendarEvent'
 import { formatCalendarDates } from 'src/utils/dates'
 import styles from './CalendarBanner.module.css'
 

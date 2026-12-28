@@ -1,5 +1,5 @@
 import { unstable_cache } from 'next/cache'
-import { Example } from 'types/example'
+import type { Example } from 'types/example'
 import { getAllNotionDB } from './notion'
 import { getRevalidate } from './revalidate'
 

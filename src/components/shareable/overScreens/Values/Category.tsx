@@ -1,6 +1,6 @@
 import dynamic from 'next/dynamic'
-import { Category } from 'types/category'
-import { OverScreenInfo } from 'types/overscreen'
+import type { Category } from 'types/category'
+import type { OverScreenInfo } from 'types/overscreen'
 import Actions from 'src/components/outils/equivalents/actions/Actions'
 import ComparisonOverscreen from 'components/comparateur/overscreens/ComparisonOverscreen'
 import FaqsOverscreen from 'components/faq/FaqsOverscreen'

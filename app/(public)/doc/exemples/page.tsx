@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import ExamplesPage from 'src/views/ExamplesPage'
 import { getCommunications, getExamples } from 'utils/examples'
 import Suggestion from 'components/layout/Suggestion'

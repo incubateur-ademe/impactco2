@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import { getGuideUtilisation } from 'utils/guideUtilisation'
 import GuideUtilisation from 'components/faq/GuideUtilisation'
 import Suggestion from 'components/layout/Suggestion'

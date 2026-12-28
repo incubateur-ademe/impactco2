@@ -1,4 +1,4 @@
-import { Language } from 'types/equivalent'
+import type { Language } from 'types/equivalent'
 
 export const slugs = [
   'janvier',

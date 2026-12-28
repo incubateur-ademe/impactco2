@@ -1,7 +1,8 @@
 'use client'
 
 import classNames from 'classnames'
-import React, { ButtonHTMLAttributes, ReactNode } from 'react'
+import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import React from 'react'
 import styles from './GhostButton.module.css'
 
 const GhostButton = ({

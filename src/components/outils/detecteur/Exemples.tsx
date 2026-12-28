@@ -31,6 +31,7 @@ const Exemples = () => {
   const params = useSearchParams()
   return (
     <div className={styles.container}>
+      <h1>Détecteur carbone</h1>
       <p>{t.rich('description', { important: (chunks) => <b>{chunks}</b> })}</p>
       <ul className={styles.list}>
         {values.map(({ label, ex }) => (

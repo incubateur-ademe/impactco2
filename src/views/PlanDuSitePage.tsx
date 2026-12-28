@@ -32,71 +32,73 @@ const PlanDuSitePage = () => {
             Budget
           </Link>
         </li>
-        <p>Contenus</p>
-        <ul className={styles.row}>
-          <li>
-            <Link prefetch={false} href='/contenu/comment-sensibiliser-vos-visiteurs-empreinte-carbone'>
-              Comment sensibiliser vos visiteurs à l’empreinte carbone ?
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/outils/detecteur'>
-              Le Détecteur CO₂
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/contenu/etiquette-carbone'>
-              L’étiquette carbone : présentation et tutoriel d’intégration
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/contenu/impact-carbone-hiver-station-ski'>
-              4 conseils pour réduire l’impact carbone des séjours au ski
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/contenu/nouveau-site'>
-              Le nouveau site “Impact CO2” est en ligne !
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/contenu/quiz-carbone'>
-              Quiz carbone : le nouveau jeu de cartes de l’ADEME est en ligne !
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/contenu/semaine-mobilite-simulateur-transport-ademe'>
-              Semaine européenne de la mobilité : découverte du calculateur Impact Transport de l’ADEME
-            </Link>
-          </li>
-        </ul>
+        <li>
+          <span>Contenus</span>
+          <ul className={styles.row}>
+            <li>
+              <Link prefetch={false} href='/contenu/comment-sensibiliser-vos-visiteurs-empreinte-carbone'>
+                Comment sensibiliser vos visiteurs à l’empreinte carbone ?
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/outils/detecteur'>
+                Le Détecteur CO₂
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/contenu/etiquette-carbone'>
+                L’étiquette carbone : présentation et tutoriel d’intégration
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/contenu/impact-carbone-hiver-station-ski'>
+                4 conseils pour réduire l’impact carbone des séjours au ski
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/contenu/nouveau-site'>
+                Le nouveau site “Impact CO2” est en ligne !
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/contenu/quiz-carbone'>
+                Quiz carbone : le nouveau jeu de cartes de l’ADEME est en ligne !
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/contenu/semaine-mobilite-simulateur-transport-ademe'>
+                Semaine européenne de la mobilité : découverte du calculateur Impact Transport de l’ADEME
+              </Link>
+            </li>
+          </ul>
+        </li>
         <li>
           <Link prefetch={false} href='/doc'>
             La doc
           </Link>
+          <ul className={styles.row}>
+            <li>
+              <Link prefetch={false} href='/doc/api'>
+                API Doc
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/doc/guide-utilisation'>
+                Guide d'utilisation
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/doc/questions-frequentes'>
+                Questions fréquentes
+              </Link>
+            </li>
+            <li>
+              <Link prefetch={false} href='/doc/usage-numerique/acv'>
+                Usage numérique
+              </Link>
+            </li>
+          </ul>
         </li>
-        <ul className={styles.row}>
-          <li>
-            <Link prefetch={false} href='/doc/api'>
-              API Doc
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/doc/guide-utilisation'>
-              Guide d'utilisation
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/doc/questions-frequentes'>
-              Questions fréquentes
-            </Link>
-          </li>
-          <li>
-            <Link prefetch={false} href='/doc/usage-numerique/acv'>
-              Usage numérique
-            </Link>
-          </li>
-        </ul>
         <li>
           <Link prefetch={false} href='/eco-conception'>
             Éco-conception
@@ -111,34 +113,34 @@ const PlanDuSitePage = () => {
           <Link prefetch={false} href='/outils'>
             Les outils
           </Link>
+          <ul className={styles.row}>
+            {tools
+              .filter((tool) => tool.slug !== 'caspratiques')
+              .map((tool) => (
+                <li key={tool.slug}>
+                  <Link prefetch={false} href={`/outils/${tool.slug}`}>
+                    {tool.name}
+                  </Link>
+                  {tool.equivalents && (
+                    <ul className={styles.row}>
+                      {tool.equivalents.map((equivalent) => (
+                        <li key={equivalent.slug}>
+                          <Link prefetch={false} href={equivalent.link}>
+                            {getName('fr', equivalent)}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ))}
+            <li>
+              <Link prefetch={false} href='/outils/comparateur'>
+                Comparateur
+              </Link>
+            </li>
+          </ul>
         </li>
-        <ul className={styles.row}>
-          {tools.map((tool) => (
-            <ul className={styles.row} key={tool.slug}>
-              <li>
-                <Link prefetch={false} href={`/outils/${tool.slug}`}>
-                  {tool.name}
-                </Link>
-              </li>
-              {tool.equivalents && (
-                <ul className={styles.row}>
-                  {tool.equivalents.map((equivalent) => (
-                    <li key={equivalent.slug}>
-                      <Link prefetch={false} href={equivalent.link}>
-                        {getName('fr', equivalent)}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </ul>
-          ))}
-          <li>
-            <Link prefetch={false} href='/outils/comparateur'>
-              Comparateur
-            </Link>
-          </li>
-        </ul>
         <li>
           <Link prefetch={false} href='/plan-du-site'>
             Plan du site

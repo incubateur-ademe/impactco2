@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import Block from 'components/layout/Block'
-import ToolCard, { ToolCardProps } from './ToolCard'
+import type { ToolCardProps } from './ToolCard'
+import ToolCard from './ToolCard'
 import styles from './ToolCards.module.css'
 
 const News = ({ tools }: { tools: ToolCardProps[] }) => {

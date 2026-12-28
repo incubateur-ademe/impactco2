@@ -1,7 +1,7 @@
 'use client'
 import Fuse from 'fuse.js'
 import { useEffect, useMemo, useState } from 'react'
-import { FAQ, FAQCategory } from 'types/faq'
+import type { FAQ, FAQCategory } from 'types/faq'
 import { track } from 'utils/matomo'
 import { faqCategoriesOrder } from './faqsOrder'
 

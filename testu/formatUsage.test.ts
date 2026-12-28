@@ -1,4 +1,4 @@
-import { Equivalent } from 'types/equivalent'
+import type { Equivalent } from 'types/equivalent'
 import formatUsage from 'utils/formatUsage'
 
 describe('formatUsage', () => {

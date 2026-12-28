@@ -1,4 +1,4 @@
-import { Language } from 'types/equivalent'
+import type { Language } from 'types/equivalent'
 import { getNumberPrecision } from 'utils/formatNumberPrecision'
 import LocalNumber from './LocalNumber'
 import styles from './CO2Quantity.module.css'

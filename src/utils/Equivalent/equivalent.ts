@@ -1,4 +1,4 @@
-import { ComputedEquivalent, Equivalent, Language } from 'types/equivalent'
+import type { ComputedEquivalent, Equivalent, Language } from 'types/equivalent'
 import formatName from 'utils/formatName'
 import values from './values.json'
 

@@ -2,10 +2,11 @@ import classNames from 'classnames'
 import { useMemo } from 'react'
 import useParamContext from 'src/providers/ParamProvider'
 import { computedEquivalents } from 'src/providers/equivalents'
-import { Equivalent } from 'types/equivalent'
+import type { Equivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import EquivalentIcon from 'components/base/EquivalentIcon'
-import Select, { SelectProps } from './Select'
+import type { SelectProps } from './Select'
+import Select from './Select'
 import styles from './SelectEquivalent.module.css'
 
 const SelectEquivalent = ({ equivalents, ...rest }: Omit<SelectProps, 'children'> & { equivalents: Equivalent[] }) => {

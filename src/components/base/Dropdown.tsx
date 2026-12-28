@@ -1,7 +1,8 @@
 'use client'
 
 import classNames from 'classnames'
-import { ReactNode, useEffect, useRef, useState } from 'react'
+import type { ReactNode } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import useParamContext from 'src/providers/ParamProvider'
 import PlusIcon from 'components/base/icons/plus'
 import MinusIcon from './icons/minus'

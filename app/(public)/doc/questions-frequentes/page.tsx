@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import FAQPage from 'src/views/FAQPage'
 import { getFAQs } from 'utils/faq'
 import Suggestion from 'components/layout/Suggestion'

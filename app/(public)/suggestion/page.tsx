@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import Breadcrumbs from 'components/breadcrumbs/Breadcrumbs'
 import SuggestionForm from 'components/contact/Suggestion'
 import FooterBanner from 'components/layout/FooterBanner'

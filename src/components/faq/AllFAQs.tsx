@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import { FAQ } from 'types/faq'
+import type { FAQ } from 'types/faq'
 import Button from 'components/base/buttons/Button'
 import SearchIcon from 'components/base/icons/search'
 import Card from 'components/cards/Card'
@@ -24,6 +24,7 @@ const AllFAQs = ({ faqs }: { faqs: FAQ[] }) => {
           onChange={(event) => setSearch(event.target.value)}
           placeholder='Rechercher un sujet, une question...'
           icon={<SearchIcon />}
+          iconAria='Rechercher dans la FAQ'
         />
         <p className={styles.searchExemples}>
           Par exemple :{' '}

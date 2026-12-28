@@ -2,7 +2,7 @@
 
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useEffect, useMemo, useState } from 'react'
-import { Example } from 'types/example'
+import type { Example } from 'types/example'
 import { track } from 'utils/matomo'
 import Card from 'components/cards/Card'
 import Select from 'components/form/Select'
