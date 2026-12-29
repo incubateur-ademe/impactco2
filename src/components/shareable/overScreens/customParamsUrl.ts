@@ -1,4 +1,4 @@
-import { CustomParamValue } from './CustomParam'
+import type { CustomParamValue } from './CustomParam'
 
 export const buildCustomParamsUrl = (
   params: Record<string, CustomParamValue> | undefined,

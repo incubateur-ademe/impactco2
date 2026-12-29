@@ -1,4 +1,4 @@
-import { Equivalent } from 'types/equivalent'
+import type { Equivalent } from 'types/equivalent'
 
 const usageIds = [6, 7, 8]
 export default function formatUsage(equivalent: Equivalent, years?: number) {

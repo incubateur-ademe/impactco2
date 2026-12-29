@@ -1,6 +1,8 @@
 'use client'
-import { ReadonlyURLSearchParams, usePathname, useSearchParams } from 'next/navigation'
-import React, { ReactNode, useCallback, useContext, useEffect, useRef, useState } from 'react'
+import type { ReadonlyURLSearchParams } from 'next/navigation'
+import { usePathname, useSearchParams } from 'next/navigation'
+import type { ReactNode } from 'react'
+import React, { useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { track } from 'utils/matomo'
 
 const TrackingContext = React.createContext<{

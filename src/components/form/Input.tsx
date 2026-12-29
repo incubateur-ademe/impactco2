@@ -1,17 +1,9 @@
 'use client'
 
 import classNames from 'classnames'
-import {
-  ForwardedRef,
-  InputHTMLAttributes,
-  ReactNode,
-  forwardRef,
-  useEffect,
-  useImperativeHandle,
-  useRef,
-  useState,
-} from 'react'
-import { ZodError } from 'zod'
+import type { ForwardedRef, InputHTMLAttributes, ReactNode } from 'react'
+import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react'
+import type { ZodError } from 'zod'
 import ErrorIcon from 'components/base/icons/error'
 import useError from './errors'
 import styles from './Input.module.css'
@@ -113,7 +105,6 @@ const Input = (
             [styles.large]: padding === 'lg',
             [styles.inputError]: !!error,
           })}
-          title={inputProps.placeholder}
           {...inputProps}
           ref={internalRef}
           id={`input-${id}`}
@@ -124,7 +115,7 @@ const Input = (
           }}
         />
         {icon && (
-          <button className={styles.icon} aria-label={iconAria} onClick={onIconClick}>
+          <button type='button' className={styles.icon} aria-label={iconAria} onClick={onIconClick}>
             {icon}
           </button>
         )}

@@ -1,6 +1,6 @@
 import Fuse from 'fuse.js'
 import { useMemo } from 'react'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { categories } from 'data/categories'
 import { getComparisonSlug, getName } from 'utils/Equivalent/equivalent'
 import { getEquivalentWithCarpool } from 'utils/carpool'

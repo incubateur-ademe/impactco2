@@ -1,4 +1,5 @@
-import { Page, chromium } from '@playwright/test'
+import type { Page } from '@playwright/test'
+import { chromium } from '@playwright/test'
 import fs from 'fs'
 import pdftk from 'node-pdftk'
 import { alimentation } from '../data/categories/alimentation'

@@ -1,6 +1,6 @@
 import 'dotenv/config'
 import { NotionAPI } from 'notion-client'
-import { FAQCategory } from 'types/faq'
+import type { FAQCategory } from 'types/faq'
 import { getAllNotionDBUncached, getNotionContent } from '../utils/notion'
 import { prismaClient } from '../utils/prismaClient'
 

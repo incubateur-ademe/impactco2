@@ -1,4 +1,4 @@
-import { FAQCategory } from 'types/faq'
+import type { FAQCategory } from 'types/faq'
 import { prismaClient } from './prismaClient'
 
 export const getFAQs = async (filter?: string, language?: string) => {

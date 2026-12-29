@@ -1,5 +1,5 @@
-import { Prisma } from '@prisma/client'
-import { DeplacementType } from 'types/equivalent'
+import type { Prisma } from '@prisma/client'
+import type { DeplacementType } from 'types/equivalent'
 import { z } from 'zod'
 import { prismaClient } from 'utils/prismaClient'
 

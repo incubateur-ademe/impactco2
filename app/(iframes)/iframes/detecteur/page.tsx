@@ -5,8 +5,10 @@ import Exemples from 'components/outils/detecteur/Exemples'
 const page = () => {
   return (
     <TranslationProvider>
-      <Exemples />
-      <DetecteurPage />
+      <main>
+        <Exemples />
+        <DetecteurPage />
+      </main>
     </TranslationProvider>
   )
 }

@@ -1,9 +1,10 @@
 'use client'
 
 import dynamic from 'next/dynamic'
-import { LinkProps } from 'next/link'
-import { ExtendedRecordMap } from 'notion-types'
-import { ReactNode, useEffect, useRef } from 'react'
+import type { LinkProps } from 'next/link'
+import type { ExtendedRecordMap } from 'notion-types'
+import type { ReactNode } from 'react'
+import { useEffect, useRef } from 'react'
 import { Collection } from 'react-notion-x/build/third-party/collection'
 import Breadcrumbs from 'components/breadcrumbs/Breadcrumbs'
 import Block from 'components/layout/Block'

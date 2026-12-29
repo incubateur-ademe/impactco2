@@ -1,4 +1,4 @@
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 
 export const getEquivalentWithCarpool = (equivalent: ComputedEquivalent) =>
   equivalent.withCarpool

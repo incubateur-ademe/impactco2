@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import ImpactMatrixPage from 'src/views/ImpactMatrixPage'
 import Suggestion from 'components/layout/Suggestion'
 

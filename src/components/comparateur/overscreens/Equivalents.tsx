@@ -1,5 +1,6 @@
-import { RefObject, useMemo } from 'react'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { RefObject } from 'react'
+import { useMemo } from 'react'
+import type { ComputedEquivalent } from 'types/equivalent'
 import Checkbox from './Checkbox'
 import SubCategoryEquivalent from './SubCategoryEquivalent'
 import { subCategories } from './equivalentCategories'

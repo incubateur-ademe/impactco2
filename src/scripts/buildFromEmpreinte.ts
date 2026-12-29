@@ -6,7 +6,7 @@ import { habillements } from '../data/categories/habillement'
 import { mobiliers } from '../data/categories/mobilier'
 import { numeriques } from '../data/categories/numerique'
 import { repas } from '../data/categories/repas'
-import { Equivalent } from '../../types/equivalent'
+import type { Equivalent } from '../../types/equivalent'
 
 type TransportSubEquivalent = {
   display?: { min?: number; max?: number }

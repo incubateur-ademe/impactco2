@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl'
 import { computedEquivalents } from 'src/providers/equivalents'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import SimpleEtiquette from 'components/comparateur/SimpleEtiquette'
 import styles from './EmptyItineraire.module.css'
 

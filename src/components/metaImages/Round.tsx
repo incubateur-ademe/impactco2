@@ -1,4 +1,4 @@
-import { Language, SimpleEquivalent } from 'types/equivalent'
+import type { Language, SimpleEquivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import { getEquivalentIcon } from 'utils/Equivalent/icons'
 import values from 'utils/Equivalent/values.json'

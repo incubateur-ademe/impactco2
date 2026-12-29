@@ -1,5 +1,6 @@
-import { NextRequest, NextResponse } from 'next/server'
-import { Language } from 'types/equivalent'
+import type { NextRequest } from 'next/server'
+import { NextResponse } from 'next/server'
+import type { Language } from 'types/equivalent'
 import { z } from 'zod'
 import { AlimentationCategories, equivalentsByCategory } from 'utils/alimentation'
 import { trackAPIRequest } from 'utils/middleware'

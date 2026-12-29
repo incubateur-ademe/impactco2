@@ -31,9 +31,21 @@ export const improveAccessibility = (
   for (const main of mains) {
     main.outerHTML = `<div>${main.innerHTML}</div>`
   }
+
+  const lists = [...ref.getElementsByTagName('ul'), ...ref.getElementsByTagName('ol')]
+  for (const list of lists) {
+    for (const child of Array.from(list.children)) {
+      if (child.tagName.toLowerCase() === 'br') {
+        child.remove()
+      }
+    }
+  }
+
   const lis = ref.getElementsByTagName('li')
   for (const li of lis) {
-    li.innerHTML = `<p>${li.innerHTML}</p>`
+    if (!li.firstElementChild || li.firstElementChild.tagName.toLowerCase() !== 'p') {
+      li.innerHTML = `<p>${li.innerHTML}</p>`
+    }
   }
   const texts = ref.getElementsByClassName('notion-text')
   for (const text of texts) {

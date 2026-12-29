@@ -1,4 +1,4 @@
-import { Category } from 'types/category'
+import type { Category } from 'types/category'
 import { alimentation } from './categories/alimentation'
 import { boissons } from './categories/boisson'
 import { casPratiques } from './categories/caspratiques'

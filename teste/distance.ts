@@ -1,4 +1,5 @@
-import { FrameLocator, Page, expect } from '@playwright/test'
+import type { FrameLocator, Page } from '@playwright/test'
+import { expect } from '@playwright/test'
 
 export const distanceComparisonTest = async (page: Page | FrameLocator, prod?: boolean) => {
   await expect(page.getByTestId('comparison-tile-0')).toHaveText('Voiture thermique2.56 kg CO₂e Modifier')

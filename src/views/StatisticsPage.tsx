@@ -1,5 +1,5 @@
 import classNames from 'classnames'
-import { Stats } from 'utils/stats'
+import type { Stats } from 'utils/stats'
 import Statistics from 'components/statistics/Statistics'
 import styles from './Page.module.css'
 

@@ -1,6 +1,6 @@
 import 'dotenv/config'
 import { NotionAPI } from 'notion-client'
-import { ExtendedRecordMap } from 'notion-types'
+import type { ExtendedRecordMap } from 'notion-types'
 import { getAllNotionDBUncached, getNotionContent } from '../utils/notion'
 import { prismaClient } from '../utils/prismaClient'
 import { checkFileExistsOnS3, uploadFileToS3 } from 'src/utils/s3/bucket'

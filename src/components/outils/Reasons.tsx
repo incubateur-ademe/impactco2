@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import CheckIcon from 'src/components/base/icons/check'
 import AddButton from './AddButton'
 import styles from './Reasons.module.css'
@@ -52,7 +52,7 @@ const Reasons = ({
         </div>
       </div>
 
-      <aside className={styles.rightColumn}>
+      <section className={styles.rightColumn}>
         <div className={styles.stickyPanel}>
           <h3 className={styles.featuresTitle}>Fonctionnalités</h3>
           <ul className={styles.featuresList}>
@@ -67,7 +67,7 @@ const Reasons = ({
             <AddButton slug={slug} name={name} />
           </div>
         </div>
-      </aside>
+      </section>
     </section>
   )
 }

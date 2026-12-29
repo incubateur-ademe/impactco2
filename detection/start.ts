@@ -1,6 +1,6 @@
 import React, { render } from 'preact/compat'
 import 'utils/variables.css'
-import { RandomCategory } from 'components/comparateur/randomEtiquetteConfig'
+import type { RandomCategory } from 'components/comparateur/randomEtiquetteConfig'
 import Detector, { regexs } from 'components/externalModules/detection/Detector'
 import './style.css'
 

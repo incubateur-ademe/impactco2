@@ -1,4 +1,5 @@
-import chauffageRules, { RuleName } from '@incubateur-ademe/publicodes-empreinte-carbone-chauffage'
+import type { RuleName } from '@incubateur-ademe/publicodes-empreinte-carbone-chauffage'
+import chauffageRules from '@incubateur-ademe/publicodes-empreinte-carbone-chauffage'
 import Engine from 'publicodes'
 import { chauffage } from 'data/categories/chauffage'
 

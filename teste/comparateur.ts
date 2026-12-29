@@ -1,4 +1,5 @@
-import { FrameLocator, Page, expect } from '@playwright/test'
+import type { FrameLocator, Page } from '@playwright/test'
+import { expect } from '@playwright/test'
 
 export const comparateurTest = async (page: Page | FrameLocator, prod?: boolean) => {
   await page.getByRole('button', { name: 'Ajouter un équivalent' }).click()

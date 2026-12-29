@@ -1,5 +1,5 @@
-import { ReactNode } from 'react'
-import { ComputedEquivalent } from './equivalent'
+import type { ReactNode } from 'react'
+import type { ComputedEquivalent } from './equivalent'
 
 export type Category = {
   id: number

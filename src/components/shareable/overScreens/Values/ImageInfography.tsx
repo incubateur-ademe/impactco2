@@ -1,5 +1,5 @@
-import { ComputedEquivalent } from 'types/equivalent'
-import { OverScreenInfo } from 'types/overscreen'
+import type { ComputedEquivalent } from 'types/equivalent'
+import type { OverScreenInfo } from 'types/overscreen'
 import { getName } from 'utils/Equivalent/equivalent'
 import Integrate from '../Integrate'
 import Share from '../Share'

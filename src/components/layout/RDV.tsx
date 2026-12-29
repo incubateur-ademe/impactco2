@@ -1,7 +1,7 @@
 'use client'
 
 import { usePathname } from 'next/navigation'
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import Link from 'components/base/buttons/Link'
 import styles from './RDV.module.css'
 

@@ -1,7 +1,8 @@
 'use server'
 
 import { getExamples } from 'utils/examples'
-import ExamplesList, { ExamplesListProps } from './ExamplesList'
+import type { ExamplesListProps } from './ExamplesList'
+import ExamplesList from './ExamplesList'
 
 const Examples = async ({
   filter,

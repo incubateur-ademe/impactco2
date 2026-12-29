@@ -1,7 +1,7 @@
 import classNames from 'classnames'
 import { Fragment, useMemo } from 'react'
 import { computedEquivalents } from 'src/providers/equivalents'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import EquivalentIcon from 'components/base/EquivalentIcon'
 import Logos from 'components/base/Logo/Logos'
 import EqualIcon from 'components/base/icons/equal'

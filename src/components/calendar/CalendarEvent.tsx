@@ -1,7 +1,7 @@
 'use client'
 
 import { createRoot } from 'react-dom/client'
-import { CalendarEvent as CalendarEventType } from 'src/serverFunctions/calendarEvent'
+import type { CalendarEvent as CalendarEventType } from 'src/serverFunctions/calendarEvent'
 import CopyNotionContent from '../Notion/CopyNotionContent'
 import DynamicNotion from '../Notion/DynamicNotion'
 import styles from '../Notion/Notion.module.css'

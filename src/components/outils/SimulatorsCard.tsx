@@ -3,7 +3,7 @@
 import classNames from 'classnames'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import { track } from 'utils/matomo'
 import FullArrowDownIcon from 'components/base/icons/full-arrow-down'
 import toolStyles from '../cards/ToolCard.module.css'

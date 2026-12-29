@@ -1,8 +1,9 @@
 'use client'
 
-import { ReactNode, useMemo } from 'react'
-import { Category } from 'types/category'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ReactNode } from 'react'
+import { useMemo } from 'react'
+import type { Category } from 'types/category'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import Shareable from 'components/shareable/Shareable'
 import { overScreenEquivalentValues } from 'components/shareable/overScreens/Values/Equivalent'

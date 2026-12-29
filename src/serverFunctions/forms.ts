@@ -2,7 +2,8 @@
 
 import axios from 'axios'
 import Crisp from 'crisp-api'
-import { NotionCommand, NotionCommandValidation } from 'utils/notion'
+import type { NotionCommand } from 'utils/notion'
+import { NotionCommandValidation } from 'utils/notion'
 
 const saveCrisp = async (feedback: NotionCommand) => {
   const websiteId = process.env.CRISP_WEBSITE_ID

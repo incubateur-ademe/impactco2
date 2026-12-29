@@ -3,7 +3,8 @@
 import { useMemo, useState } from 'react'
 import useParamContext from 'src/providers/ParamProvider'
 import ClipboardBox from 'components/base/ClipboardBox'
-import CustomParam, { CustomParamValue } from 'components/shareable/overScreens/CustomParam'
+import type { CustomParamValue } from 'components/shareable/overScreens/CustomParam'
+import CustomParam from 'components/shareable/overScreens/CustomParam'
 import IntegratePreview from 'components/shareable/overScreens/IntegratePreview'
 import styles from './DetectorScript.module.css'
 

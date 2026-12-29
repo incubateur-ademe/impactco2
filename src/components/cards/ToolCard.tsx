@@ -2,7 +2,8 @@
 
 import classNames from 'classnames'
 import Image from 'next/image'
-import { ReactNode, useMemo } from 'react'
+import type { ReactNode } from 'react'
+import { useMemo } from 'react'
 import { track } from 'utils/matomo'
 import Link from 'components/base/buttons/Link'
 import FullArrowRightIcon from 'components/base/icons/full-arrow-right'

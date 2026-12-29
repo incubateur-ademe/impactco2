@@ -16,7 +16,7 @@ export async function generateMetadata() {
 const ConnectPage = () => {
   return (
     <>
-      <Block title='Obtenir le Kit RSE' description='Accéder aux kits de communications pour l’année en cours'>
+      <Block as='h1' title='Obtenir le Kit RSE' description='Accéder aux kits de communications pour l’année en cours'>
         <IframeConnect src={process.env.CONNECT_IFRAME} title='Laisser votre email pour acceder au Kit RSE' />
       </Block>
       <Suggestion fromLabel='Connect' simulatorName='du formulaire Kit RSE' noRDV />

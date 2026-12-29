@@ -1,10 +1,11 @@
 'use client'
 
 import { useState } from 'react'
-import { Example as ExampleType } from 'types/example'
+import type { Example as ExampleType } from 'types/example'
 import DropdownArrowDownIcon from 'components/base/icons/dropdown-arrow-down'
 import DropdownArrowUpIcon from 'components/base/icons/dropdown-arrow-up'
-import Block, { BlockProps } from 'components/layout/Block'
+import type { BlockProps } from 'components/layout/Block'
+import Block from 'components/layout/Block'
 import Example from './Example'
 import styles from './ExamplesList.module.css'
 

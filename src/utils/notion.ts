@@ -1,7 +1,8 @@
-import axios, { AxiosResponse } from 'axios'
+import type { AxiosResponse } from 'axios'
+import axios from 'axios'
 import { unstable_cache } from 'next/cache'
-import { NotionAPI } from 'notion-client'
-import { ExtendedRecordMap } from 'notion-types'
+import type { NotionAPI } from 'notion-client'
+import type { ExtendedRecordMap } from 'notion-types'
 import { z } from 'zod'
 import { getRevalidate } from './revalidate'
 

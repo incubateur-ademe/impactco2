@@ -2,7 +2,7 @@
 
 import classNames from 'classnames'
 import { useTranslations } from 'next-intl'
-import { Dispatch } from 'react'
+import type { Dispatch } from 'react'
 import styles from './ScoreInput.module.css'
 
 const ScoreInput = ({

@@ -33,12 +33,10 @@ const EcoConceptionPage = () => {
           besoin de stockage et de transfert de données. Le but est d’économiser l’énergie nécessaire pour faire
           fonctionner le site et d’allonger la durée de vie du matériel.
         </li>
-        <br />
         <li>
           <b>Faciliter l’accès</b> à tous les utilisateurs en respectant les exigences d’accessibilité et de protection
           des données personnelles.
         </li>
-        <br />
         <li>
           Fournir un <b>site internet utile et pérenne</b> avec une navigation facilitée et non intrusive et surtout un
           site facile à entretenir.
@@ -70,11 +68,9 @@ const EcoConceptionPage = () => {
         <li>
           l'environnement (<b>74/100</b>)
         </li>
-        <br />
         <li>
           le social (<b>95/100</b>)
         </li>
-        <br />
         <li>
           et la sobriété (<b>96/100</b>)
         </li>
@@ -91,11 +87,8 @@ const EcoConceptionPage = () => {
       <br />
       <ul>
         <li>Simulateur Transport : 85/100 - 740kB</li>
-        <br />
         <li>Impact Alimentation : 85/100 - 743kB</li>
-        <br />
         <li>Quiz Carbone : 86/100 - 760kB</li>
-        <br />
         <li>Detecteur Carbone : 36.5kB</li>
       </ul>
       <h2>Leviers d’amélioration</h2>
@@ -113,13 +106,11 @@ const EcoConceptionPage = () => {
           contributeurs sur le web pour leur donner les bonnes pratiques sur le poids des médias et la pertinence à les
           utiliser.
         </li>
-        <br />
         <li>
           <b>Améliorer l’accessibilité numérique </b> afin de rendre notre site accessible à tous, nous vérifions les
           critères RGAA (Référentiel général d'amélioration de l'accessibilité) pour tous les nouveaux éléments publiés
           sur Impact CO2.
         </li>
-        <br />
         <li>
           <b>Réfléchir chaque nouveau composant du site pour qu’il soit le moins énergivore possible </b>
           les présentations animées sont très énergivores. Aussi, nous veillons à les utiliser avec parcimonie. Nous

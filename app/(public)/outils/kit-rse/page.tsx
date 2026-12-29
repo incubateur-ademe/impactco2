@@ -1,10 +1,10 @@
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import Outil from 'components/outils/Outil'
 import RedirectCalendar from 'src/components/outils/kitRse/RedirectCalendar'
 import { toolsJsonLd } from 'utils/jsonLd'
 import { sensibilisationTools } from 'components/cards/tools'
 import Suggestion from 'components/layout/Suggestion'
-import { ToolCardProps } from 'src/components/cards/ToolCard'
+import type { ToolCardProps } from 'src/components/cards/ToolCard'
 
 const rseTool = sensibilisationTools.find((tool) => tool.slug === 'kit-rse') as ToolCardProps & {
   content: ReactNode

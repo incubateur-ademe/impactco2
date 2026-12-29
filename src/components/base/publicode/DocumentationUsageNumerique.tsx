@@ -1,5 +1,6 @@
 import { RulePage } from '@publicodes/react-ui'
-import { Children, ReactNode } from 'react'
+import type { ReactNode } from 'react'
+import { Children } from 'react'
 import useUsageNumeriqueContext from 'src/providers/UsageNumeriqueProvider'
 import Markdown from '../Markdown'
 import Link from '../buttons/Link'

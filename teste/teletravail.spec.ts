@@ -1,4 +1,5 @@
-import { Page, expect, test } from '@playwright/test'
+import type { Page } from '@playwright/test'
+import { expect, test } from '@playwright/test'
 import { mockRoutesItinerary } from './mock-routes/mock-routes-itinerary'
 
 test.beforeEach(async ({ page }) => {

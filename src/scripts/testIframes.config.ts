@@ -1,4 +1,4 @@
-import { FrameLocator, Page } from '@playwright/test'
+import type { FrameLocator, Page } from '@playwright/test'
 import { expect } from '@playwright/test'
 import { distanceTest } from 'teste/distance'
 import { comparateurTest } from '../../teste/comparateur'

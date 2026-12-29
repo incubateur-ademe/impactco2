@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import AccessibilitePage from 'src/views/AccessibilitePage'
 import Suggestion from 'components/layout/Suggestion'
 

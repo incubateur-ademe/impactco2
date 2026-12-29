@@ -1,5 +1,6 @@
 import classNames from 'classnames'
-import React, { ReactNode } from 'react'
+import type { ReactNode } from 'react'
+import React from 'react'
 import styles from './Card.module.css'
 
 const Card = ({ children, className, colored }: { children: ReactNode; className?: string; colored?: boolean }) => {

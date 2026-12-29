@@ -1,4 +1,4 @@
-import { Category } from 'types/category'
+import type { Category } from 'types/category'
 import { categories } from 'data/categories'
 import { computedEquivalents } from 'data/categories/computedEquivalents'
 import { repas } from 'data/categories/repas'

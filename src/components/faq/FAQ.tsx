@@ -1,9 +1,10 @@
 'use client'
-import { ElementType, useEffect, useState } from 'react'
-import { FAQ as FAQType } from 'types/faq'
+import type { ElementType } from 'react'
+import { useEffect, useState } from 'react'
+import type { FAQ as FAQType } from 'types/faq'
 import { track } from 'utils/matomo'
 import Dropdown from 'components/base/Dropdown'
-import { DynamicNotionProps } from '../Notion/DynamicNotion'
+import type { DynamicNotionProps } from '../Notion/DynamicNotion'
 import styles from '../Notion/Notion.module.css'
 
 const FAQ = ({

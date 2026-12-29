@@ -1,4 +1,4 @@
-import z from 'zod'
+import type z from 'zod'
 
 export const normalizeZodErrorForTestExpect = (errors: { path: (string | number | symbol)[]; message: string }[]) =>
   Object.fromEntries(

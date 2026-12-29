@@ -1,4 +1,4 @@
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { categories } from 'data/categories'
 import { alimentation } from 'data/categories/alimentation'
 import { boissons } from 'data/categories/boisson'

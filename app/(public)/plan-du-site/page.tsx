@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import PlanDuSitePage from 'src/views/PlanDuSitePage'
 import Suggestion from 'components/layout/Suggestion'
 

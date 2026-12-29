@@ -1,7 +1,7 @@
 'use client'
 
 import classNames from 'classnames'
-import { SelectHTMLAttributes } from 'react'
+import type { SelectHTMLAttributes } from 'react'
 import styles from './Input.module.css'
 
 export type SelectProps = SelectHTMLAttributes<HTMLSelectElement> & {

@@ -2,7 +2,7 @@
 
 import classNames from 'classnames'
 import { useEffect, useState } from 'react'
-import { Language } from 'types/equivalent'
+import type { Language } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import formatNumber from 'utils/formatNumber'
 import { getNumberPrecision } from 'utils/formatNumberPrecision'

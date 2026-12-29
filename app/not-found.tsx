@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import NotFoundPage from 'src/views/NotFoundPage'
 import Footer from 'components/layout/Footer'
 import Header from 'components/layout/Header'
@@ -14,7 +14,7 @@ const NotFound = () => {
       <Header />
       <main id='contenu' role='main' tabIndex={-1}>
         <NotFoundPage />
-        <Suggestion fromLabel='Page non trouvée' simulatorName='du site' />
+        <Suggestion fromLabel='Page non trouvée' simulatorName='du site' noRDV />
       </main>
       <Footer />
     </>

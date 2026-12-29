@@ -2,7 +2,8 @@
 
 import classNames from 'classnames'
 import { useEffect, useRef, useState } from 'react'
-import { Stats, getMatomoStats } from 'utils/stats'
+import type { Stats } from 'utils/stats'
+import { getMatomoStats } from 'utils/stats'
 import LocalNumber from 'components/base/LocalNumber'
 import Link from 'components/base/buttons/Link'
 import HiddenLabel from 'components/form/HiddenLabel'
@@ -27,8 +28,8 @@ const Statistics = ({ defaultStats, defaultYear }: { defaultStats: Stats; defaul
   return (
     <>
       <div className={styles.title}>
-        En <HiddenLabel htmlFor='select-year'>Année des statistiques</HiddenLabel>
-        <Select value={year} id='select-year' onChange={(e) => setYear(e.target.value)} className={styles.select}>
+        En <HiddenLabel htmlFor='text-select-year'>Année des statistiques</HiddenLabel>
+        <Select value={year} id='year' onChange={(e) => setYear(e.target.value)} className={styles.select}>
           {Array.from({ length: new Date().getFullYear() - 2023 }, (_, i) => {
             const yearValue = 2024 + i
             return (

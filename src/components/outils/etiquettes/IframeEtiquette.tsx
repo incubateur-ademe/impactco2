@@ -3,7 +3,7 @@
 import { useSearchParams } from 'next/navigation'
 import { useMemo, useRef } from 'react'
 import { TrackingProvider } from 'src/providers/TrackingProvider'
-import { Language } from 'types/equivalent'
+import type { Language } from 'types/equivalent'
 import EtiquetteContent from 'components/comparateur/Etiquette'
 
 const IFrameEtiquette = ({ animated }: { animated?: boolean }) => {

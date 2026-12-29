@@ -1,7 +1,7 @@
 'use client'
 
-import { Category } from 'types/category'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { Category } from 'types/category'
+import type { ComputedEquivalent } from 'types/equivalent'
 import Detail from '../detail/Detail'
 import EquivalentHeader from './EquivalentHeader'
 import styles from './EquivalentSimulator.module.css'

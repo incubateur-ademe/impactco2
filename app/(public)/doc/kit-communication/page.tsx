@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import KitCommunication from 'components/kit/KitCommunication'
 import Suggestion from 'components/layout/Suggestion'
 
