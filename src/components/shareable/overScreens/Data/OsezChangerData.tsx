@@ -1,8 +1,8 @@
 'use client'
 
 import useParamContext from 'src/providers/ParamProvider'
-import { Category } from 'types/category'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { Category } from 'types/category'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { categories } from 'data/categories'
 import Link from 'components/base/buttons/Link'
 import EquivalentCard from 'components/home/EquivalentCard'

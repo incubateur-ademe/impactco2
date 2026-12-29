@@ -1,7 +1,7 @@
 import livraisonRules from '@incubateur-ademe/publicodes-impact-livraison'
 import Engine from 'publicodes'
 import { computedEquivalents } from 'src/providers/equivalents'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { livraison } from 'data/categories/livraison'
 import { livraisonData } from 'components/outils/livraison/LivraisonData'
 

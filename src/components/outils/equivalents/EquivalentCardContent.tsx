@@ -2,8 +2,8 @@
 
 import { useTranslations } from 'next-intl'
 import useParamContext from 'src/providers/ParamProvider'
-import { Category } from 'types/category'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { Category } from 'types/category'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import CO2Quantity from 'components/base/CO2Quantity'
 import EquivalentIcon from 'components/base/EquivalentIcon'

@@ -1,7 +1,8 @@
 'use client'
 
 import classNames from 'classnames'
-import React, { Dispatch, InputHTMLAttributes, ReactNode, SetStateAction } from 'react'
+import type { Dispatch, InputHTMLAttributes, ReactNode, SetStateAction } from 'react'
+import React from 'react'
 import styles from './RadioInput.module.css'
 
 const RadioInput = ({

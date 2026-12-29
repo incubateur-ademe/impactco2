@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import APIDocPage from 'src/views/APIDocPage'
 import Suggestion from 'components/layout/Suggestion'
 import { doc } from 'components/swagger/utils'

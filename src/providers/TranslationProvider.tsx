@@ -1,7 +1,9 @@
 'use client'
 
-import { IntlError, IntlErrorCode, NextIntlClientProvider } from 'next-intl'
-import React, { ReactNode } from 'react'
+import type { IntlError } from 'next-intl'
+import { IntlErrorCode, NextIntlClientProvider } from 'next-intl'
+import type { ReactNode } from 'react'
+import React from 'react'
 import useParamContext from './ParamProvider'
 import english from './locales/en.json'
 import spanish from './locales/es.json'

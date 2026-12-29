@@ -1,7 +1,7 @@
 'use client'
 
 import useParamContext from 'src/providers/ParamProvider'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getName, getPrefix } from 'utils/Equivalent/equivalent'
 import styles from './Name.module.css'
 

@@ -1,7 +1,8 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import React, { Dispatch, SetStateAction, useEffect, useState } from 'react'
+import type { Dispatch, SetStateAction } from 'react'
+import React, { useEffect, useState } from 'react'
 import formatName from 'utils/formatName'
 import { track } from 'utils/matomo'
 import Input from 'components/form/Input'

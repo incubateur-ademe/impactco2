@@ -1,5 +1,5 @@
 import { unstable_cache } from 'next/cache'
-import { GuideUtilisationRow } from 'types/guideUtilisation'
+import type { GuideUtilisationRow } from 'types/guideUtilisation'
 import { getNotionContentProps } from 'components/Notion/utils'
 import { getAllNotionDB } from './notion'
 import { getRevalidate } from './revalidate'

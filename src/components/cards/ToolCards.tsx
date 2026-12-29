@@ -1,4 +1,5 @@
-import ToolCard, { ToolCardProps } from './ToolCard'
+import type { ToolCardProps } from './ToolCard'
+import ToolCard from './ToolCard'
 import styles from './ToolCards.module.css'
 
 const ToolCards = ({ tools }: { tools: (ToolCardProps | undefined)[] }) => {

@@ -1,7 +1,8 @@
 'use client'
 
-import MarkdownToJsx, { MarkdownToJSX } from 'markdown-to-jsx'
-import { ReactNode } from 'react'
+import type { MarkdownToJSX } from 'markdown-to-jsx'
+import MarkdownToJsx from 'markdown-to-jsx'
+import type { ReactNode } from 'react'
 import Link from './buttons/Link'
 
 export default function Markdown({

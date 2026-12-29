@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import Doc from 'components/doc/Doc'
 import Suggestion from 'components/layout/Suggestion'
 

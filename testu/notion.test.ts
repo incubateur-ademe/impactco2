@@ -1,5 +1,6 @@
 /// <reference types="jest" />
-import { NotionCommand, NotionCommandValidation } from '../src/utils/notion'
+import type { NotionCommand } from '../src/utils/notion'
+import { NotionCommandValidation } from '../src/utils/notion'
 import { expectZodValidationToFail } from '../test-utils/zodValidationTest'
 
 describe('Notion api command', () => {

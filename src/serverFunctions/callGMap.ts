@@ -2,7 +2,8 @@
 import axios from 'axios'
 import { headers } from 'next/headers'
 import { z } from 'zod'
-import { CallGMapDistances, GMapCommand, GMapValidation, getCachedValue, insertCachedValue } from 'utils/gmaps'
+import type { CallGMapDistances, GMapCommand } from 'utils/gmaps'
+import { GMapValidation, getCachedValue, insertCachedValue } from 'utils/gmaps'
 
 type GMapDistance = { elements: { status: string; distance: { value: number } }[] }
 type GMapDistances = { rows: GMapDistance[] }

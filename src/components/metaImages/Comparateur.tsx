@@ -1,4 +1,4 @@
-import { Language } from 'types/equivalent'
+import type { Language } from 'types/equivalent'
 import EquivalentItems from './EquivalentItems'
 import Items from './Items'
 import { Logos } from './Logos'

@@ -1,5 +1,5 @@
-import { Params } from 'src/providers/ParamProvider'
-import { CustomParamValue } from './CustomParam'
+import type { Params } from 'src/providers/ParamProvider'
+import type { CustomParamValue } from './CustomParam'
 
 // Warning: Add values in Integrate.tsx also
 const values: Record<string, (params: Params) => Record<string, CustomParamValue>> = {

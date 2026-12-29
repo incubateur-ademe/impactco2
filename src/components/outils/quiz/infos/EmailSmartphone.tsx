@@ -2,8 +2,8 @@
 
 import { useTranslations } from 'next-intl'
 import { computedEquivalents } from 'src/providers/equivalents'
-import { Category } from 'types/category'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { Category } from 'types/category'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { categories } from 'data/categories'
 import EquivalentSimulator from 'components/outils/equivalents/simulators/EquivalentSimulator'
 import Icon from './Icon'

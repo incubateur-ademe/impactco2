@@ -1,4 +1,4 @@
-import { OverScreenInfo } from 'types/overscreen'
+import type { OverScreenInfo } from 'types/overscreen'
 import Integrate from '../Integrate'
 import Share from '../Share'
 

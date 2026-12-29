@@ -1,4 +1,5 @@
-import { FrameLocator, Page, expect } from '@playwright/test'
+import type { FrameLocator, Page } from '@playwright/test'
+import { expect } from '@playwright/test'
 
 export const itineraireTest = async (page: Page | FrameLocator, prod?: boolean, extraParams?: string) => {
   const baseUrl = prod ? 'https://impactco2.fr' : 'http://localhost:3000'

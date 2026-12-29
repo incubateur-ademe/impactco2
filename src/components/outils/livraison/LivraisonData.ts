@@ -1,4 +1,4 @@
-import { LivraisonType } from './Type'
+import type { LivraisonType } from './Type'
 
 export const livraisonData: Record<
   LivraisonType,

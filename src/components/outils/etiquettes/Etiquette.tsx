@@ -2,7 +2,7 @@
 
 import { useMemo, useRef } from 'react'
 import useParamContext from 'src/providers/ParamProvider'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import EtiquetteContent from 'components/comparateur/Etiquette'
 import Shareable from 'components/shareable/Shareable'

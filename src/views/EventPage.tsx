@@ -1,4 +1,4 @@
-import { CalendarEvent as CalendarEventType } from 'src/serverFunctions/calendarEvent'
+import type { CalendarEvent as CalendarEventType } from 'src/serverFunctions/calendarEvent'
 import Breadcrumbs from 'src/components/breadcrumbs/Breadcrumbs'
 import CalendarBanner from 'src/components/calendar/CalendarBanner'
 import CalendarEvent from 'src/components/calendar/CalendarEvent'

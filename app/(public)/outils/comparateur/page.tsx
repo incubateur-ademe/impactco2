@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import ComparateurPage from 'components/outils/comparateur/ComparateurPage'
 import RedirectEtiquette from 'src/components/outils/comparateur/RedirectEtiquette'
 import { toolsJsonLd } from 'utils/jsonLd'

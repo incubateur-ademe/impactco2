@@ -1,7 +1,8 @@
 import classNames from 'classnames'
-import { FAQ as FAQType } from 'types/faq'
+import type { FAQ as FAQType } from 'types/faq'
 import Link from 'components/base/buttons/Link'
-import Block, { BlockProps } from 'components/layout/Block'
+import type { BlockProps } from 'components/layout/Block'
+import Block from 'components/layout/Block'
 import FAQ from './FAQ'
 import styles from './FAQsList.module.css'
 

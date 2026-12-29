@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import StatisticsPage from 'src/views/StatisticsPage'
 import { getMatomoStats } from 'utils/stats'
 import Suggestion from 'components/layout/Suggestion'

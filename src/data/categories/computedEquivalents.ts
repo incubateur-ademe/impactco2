@@ -1,4 +1,4 @@
-import { ComputedEquivalent, Equivalent } from 'types/equivalent'
+import type { ComputedEquivalent, Equivalent } from 'types/equivalent'
 import { computeECV } from '../../utils/computeECV'
 
 export const computedEquivalents = (category: string, equivalents: Equivalent[]) =>

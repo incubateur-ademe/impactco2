@@ -1,6 +1,6 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import TransportPage from 'src/views/TransportPage'
-import { Category as CategoryType } from 'types/category'
+import type { Category as CategoryType } from 'types/category'
 import { categories } from 'data/categories'
 import { toolsJsonLd } from 'src/utils/jsonLd'
 import { metaDescriptions, metaTitles } from 'utils/meta'

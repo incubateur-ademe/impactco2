@@ -1,7 +1,8 @@
-import { FontStyle, FontWeight } from 'next/dist/compiled/@vercel/og/satori'
+import type { FontStyle, FontWeight } from 'next/dist/compiled/@vercel/og/satori'
 import { ImageResponse } from 'next/og'
-import { NextRequest, NextResponse } from 'next/server'
-import { Language } from 'types/equivalent'
+import type { NextRequest } from 'next/server'
+import { NextResponse } from 'next/server'
+import type { Language } from 'types/equivalent'
 import Comparateur from 'components/metaImages/Comparateur'
 
 export const runtime = 'edge'

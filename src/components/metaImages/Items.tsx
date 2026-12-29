@@ -1,4 +1,4 @@
-import { Language } from 'types/equivalent'
+import type { Language } from 'types/equivalent'
 import Round from './Round'
 
 const Items = ({ value, comparisons, language }: { value: number; comparisons: string[]; language: Language }) => {

@@ -1,5 +1,5 @@
 import { computedEquivalents } from 'src/providers/equivalents'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 
 export enum AlimentationCategories {
   Group = 'group',

@@ -3,7 +3,7 @@ import fs from 'fs'
 import { alimentation } from '../data/categories/alimentation'
 import { boissons } from '../data/categories/boisson'
 import { fruitsEtLegumes } from '../data/categories/fruitsetlegumes'
-import { Equivalent, EquivalentValue } from '../../types/equivalent'
+import type { Equivalent, EquivalentValue } from '../../types/equivalent'
 
 enum AgrybalisePrefixEnum {
   ChangementClimatique = 'Changement_climatique_-_',

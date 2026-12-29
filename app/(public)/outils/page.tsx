@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import Outils from 'components/outils/Outils'
 import { outilsJsonLd } from 'utils/jsonLd'
 import Suggestion from 'components/layout/Suggestion'

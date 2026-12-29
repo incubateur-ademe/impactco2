@@ -1,4 +1,4 @@
-import { Equivalent } from 'types/equivalent'
+import type { Equivalent } from 'types/equivalent'
 
 export const filterByDistance = (display: Equivalent['display'], value: number) => {
   if (!display || (!display.min && !display.max)) {

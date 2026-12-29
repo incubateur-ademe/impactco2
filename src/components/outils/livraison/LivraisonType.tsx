@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl'
 import useParamContext from 'src/providers/ParamProvider'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import { track } from 'utils/matomo'
 import HiddenLabel from 'components/form/HiddenLabel'

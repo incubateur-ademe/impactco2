@@ -1,4 +1,4 @@
-import { FAQ } from 'types/faq'
+import type { FAQ } from 'types/faq'
 import Breadcrumbs from 'components/breadcrumbs/Breadcrumbs'
 import ToolCard from 'components/cards/ToolCard'
 import AllFAQs from 'components/faq/AllFAQs'

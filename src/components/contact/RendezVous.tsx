@@ -1,9 +1,10 @@
 'use client'
 
 import { useSearchParams } from 'next/navigation'
-import { FormEvent, useEffect, useMemo, useState } from 'react'
+import type { FormEvent } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { saveFeedback } from 'src/serverFunctions/forms'
-import { ZodError } from 'zod'
+import type { ZodError } from 'zod'
 import { NotionCommandValidation } from 'utils/notion'
 import Button from 'components/base/buttons/Button'
 import Link from 'components/base/buttons/Link'

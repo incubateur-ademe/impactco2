@@ -1,5 +1,5 @@
 import { Suspense } from 'react'
-import { CalendarEvents } from 'src/serverFunctions/calendarEvent'
+import type { CalendarEvents } from 'src/serverFunctions/calendarEvent'
 import { formatCalendarDates } from 'src/utils/dates'
 import Breadcrumbs from 'src/components/breadcrumbs/Breadcrumbs'
 import ToolCards from 'src/components/cards/ToolCards'

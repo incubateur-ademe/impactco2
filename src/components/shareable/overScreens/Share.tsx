@@ -2,9 +2,10 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import useParamContext from 'src/providers/ParamProvider'
-import { Category } from 'types/category'
+import type { Category } from 'types/category'
 import { buildCurrentUrlFor } from 'utils/urls'
-import CustomParam, { CustomParamValue } from './CustomParam'
+import type { CustomParamValue } from './CustomParam'
+import CustomParam from './CustomParam'
 import CustomParams from './CustomParams'
 import { getComparateurParams, getComparateurURLParams, getCustomParams } from './CustomParamsValues'
 import ShareKit from './ShareKit'

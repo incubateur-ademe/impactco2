@@ -1,5 +1,5 @@
 import { computedEquivalents } from 'src/providers/equivalents'
-import { ComputedEquivalent, EquivalentValue } from 'types/equivalent'
+import type { ComputedEquivalent, EquivalentValue } from 'types/equivalent'
 import { imageInfographies } from 'src/components/outils/equivalents/infographies/list'
 import { livraisonData } from 'src/components/outils/livraison/LivraisonData'
 

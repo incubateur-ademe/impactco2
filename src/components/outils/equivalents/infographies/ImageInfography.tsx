@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import Shareable from 'components/shareable/Shareable'
 import { overScreenEquivalentImageInfographyValues } from 'components/shareable/overScreens/Values/ImageInfography'

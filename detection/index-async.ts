@@ -1,4 +1,4 @@
-import { RandomCategory } from 'components/comparateur/randomEtiquetteConfig'
+import type { RandomCategory } from 'components/comparateur/randomEtiquetteConfig'
 import { initMatomo, start } from './start'
 
 initMatomo()

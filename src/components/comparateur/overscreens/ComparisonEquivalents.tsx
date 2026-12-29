@@ -1,6 +1,6 @@
 import classNames from 'node_modules/classnames'
 import useParamContext from 'src/providers/ParamProvider'
-import { Equivalent } from 'types/equivalent'
+import type { Equivalent } from 'types/equivalent'
 import { getName } from 'utils/Equivalent/equivalent'
 import { track } from 'utils/matomo'
 import EquivalentIcon from 'components/base/EquivalentIcon'

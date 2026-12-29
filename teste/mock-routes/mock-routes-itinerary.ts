@@ -1,4 +1,4 @@
-import { Page } from '@playwright/test'
+import type { Page } from '@playwright/test'
 
 const isPhotonApi = (url: URL) => url.hostname === 'photon.komoot.io' && url.pathname === '/api/'
 const getSearchQuery = (url: URL) => url.searchParams.get('q')?.replaceAll('"', '').toLowerCase() ?? ''

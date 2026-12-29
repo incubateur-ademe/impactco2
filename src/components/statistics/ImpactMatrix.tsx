@@ -1,5 +1,5 @@
 import classNames from 'classnames'
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import Link from '../base/buttons/Link'
 import Card from '../cards/Card'
 import styles from './ImpactMatrix.module.css'

@@ -1,4 +1,5 @@
-import React, { ForwardedRef, ReactNode, forwardRef, useEffect, useState } from 'react'
+import type { ForwardedRef, ReactNode } from 'react'
+import React, { forwardRef, useEffect, useState } from 'react'
 import HiddenLabel from './HiddenLabel'
 import Input from './Input'
 

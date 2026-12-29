@@ -1,4 +1,4 @@
-import { ComputedEquivalent } from 'types/equivalent'
+import type { ComputedEquivalent } from 'types/equivalent'
 import { getEquivalentIcon } from 'utils/Equivalent/icons'
 
 const EquivalentIcon = ({

@@ -1,4 +1,4 @@
-import Engine from 'publicodes'
+import type Engine from 'publicodes'
 
 export const evaluateNumber = (engine: Engine, value: string) => {
   const result = engine.evaluate(value).nodeValue
